@@ -1,0 +1,118 @@
+{
+  "id": "introduction-to-devops",
+  "source": "Introduction to DevOps.pdf",
+  "pages": 54,
+  "title": {
+    "en": "Introduction to DevOps",
+    "mk": "Вовед во DevOps"
+  },
+  "description": {
+    "en": "Connect team ownership, delivery pipelines and production feedback.",
+    "mk": "Поврзете ги тимската одговорност, автоматизираната испорака и повратните информации од продукција."
+  },
+  "sections": [
+    {
+      "id": "flow",
+      "pages": "4–15"
+    },
+    {
+      "id": "pipeline",
+      "pages": "16–25"
+    },
+    {
+      "id": "reliability",
+      "pages": "26–32"
+    },
+    {
+      "id": "improve",
+      "pages": "33–54"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "budget",
+      "term": {
+        "en": "Error budget",
+        "mk": "Буџет на грешки"
+      },
+      "definition": {
+        "en": "The amount of unreliability permitted by a service objective over its measurement window.",
+        "mk": "Дозволениот обем на неуспешна услуга според целта за сигурност во мерниот период."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "reliability",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "language": "en",
+      "title": {
+        "en": "DORA delivery metrics",
+        "mk": "Метрики на испорака од DORA"
+      },
+      "description": {
+        "en": "Compare the lecture’s four measures with DORA’s evolving definitions.",
+        "mk": "Споредете ги четирите мерки од лекцијата со дефинициите што ги развива DORA."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "approval",
+      "section": "pipeline",
+      "pages": "21–22",
+      "origin": "authored",
+      "prompt": {
+        "en": "A tested release waits for manual approval. Which practice does this illustrate?",
+        "mk": "Проверено издание чека рачно одобрување. Која практика ја илустрира тоа?"
+      },
+      "answer": {
+        "en": "Continuous delivery keeps the artifact ready for production.",
+        "mk": "Континуираната испорака го одржува артефактот подготвен за продукција."
+      },
+      "options": [
+        {
+          "en": "Continuous delivery",
+          "mk": "Континуирана испорака"
+        },
+        {
+          "en": "Continuous deployment",
+          "mk": "Континуирано распоредување"
+        },
+        {
+          "en": "Incident response",
+          "mk": "Одговор на инцидент"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "budget-use",
+      "section": "reliability",
+      "pages": "30–32",
+      "origin": "authored",
+      "prompt": {
+        "en": "What should a team discuss when its error budget is almost exhausted?",
+        "mk": "Што треба да разгледа тимот кога буџетот на грешки е речиси потрошен?"
+      },
+      "answer": {
+        "en": "Assess user impact and prioritize reliability work before changes likely to cause further failures.",
+        "mk": "Проценете го влијанието врз корисниците и дадете предност на стабилизирање пред ризични промени."
+      }
+    },
+    {
+      "id": "queue",
+      "section": "improve",
+      "pages": "41–43",
+      "origin": "authored",
+      "prompt": {
+        "en": "A review queue takes days but the build takes minutes. What improvement would you test?",
+        "mk": "Се чека со денови за преглед, а градењето трае минути. Какво подобрување би провериле?"
+      },
+      "answer": {
+        "en": "Reduce review waiting or batch size and remeasure total lead time.",
+        "mk": "Намалете го чекањето за преглед или големината на промените и повторно измерете го вкупното време."
+      }
+    }
+  ]
+}

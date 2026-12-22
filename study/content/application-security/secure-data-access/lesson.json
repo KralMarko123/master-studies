@@ -1,0 +1,158 @@
+{
+  "id": "secure-data-access",
+  "source": "L02_Injection_and_Secure_Data_Access.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Injection and Secure Data Access",
+    "mk": "Инјекција и безбеден пристап до податоци"
+  },
+  "description": {
+    "en": "Keep data separate from instructions when searching, sorting and logging product records.",
+    "mk": "Одвојте ги податоците од наредбите при пребарување, сортирање и евидентирање производи."
+  },
+  "sections": [
+    {
+      "id": "interpreters",
+      "pages": "4–13"
+    },
+    {
+      "id": "queries",
+      "pages": "14–20"
+    },
+    {
+      "id": "layers",
+      "pages": "21–28"
+    },
+    {
+      "id": "model-output",
+      "pages": "29–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "binding",
+      "term": {
+        "en": "Parameter binding",
+        "mk": "Врзување параметри"
+      },
+      "definition": {
+        "en": "Providing a value through a query API that keeps it separate from statement syntax.",
+        "mk": "Предавање вредност преку API што ја одвојува од синтаксата на наредбата."
+      }
+    },
+    {
+      "id": "allowlist",
+      "term": {
+        "en": "Allow-list",
+        "mk": "Листа на дозволени вредности"
+      },
+      "definition": {
+        "en": "An explicit set of accepted choices, such as supported sorting fields.",
+        "mk": "Изречно наведено множество прифатени избори, на пример поддржани полиња за сортирање."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "queries",
+      "url": "https://docs.oracle.com/javase/tutorial/jdbc/basics/prepared.html",
+      "language": "en",
+      "title": {
+        "en": "JDBC prepared statements",
+        "mk": "Подготвени наредби во JDBC"
+      },
+      "description": {
+        "en": "Follow how the statement is prepared and values are supplied before execution.",
+        "mk": "Проследете како се подготвува наредбата и како се задаваат вредностите пред извршување."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sort",
+      "section": "queries",
+      "pages": "19",
+      "origin": "authored",
+      "prompt": {
+        "en": "How should a product API support a choice between sorting by price and name?",
+        "mk": "Како API за производи треба да понуди избор за сортирање по цена или име?"
+      },
+      "answer": {
+        "en": "Map the two allowed choices to known query fields. Column names belong to query structure.",
+        "mk": "Пресликајте ги двата дозволени избора во познати полиња. Имињата на колоните се дел од структурата."
+      },
+      "options": [
+        {
+          "en": "Accept any client-supplied column",
+          "mk": "Прифатете која било колона зададена од клиентот"
+        },
+        {
+          "en": "Map allowed choices to fixed fields",
+          "mk": "Пресликајте дозволени избори во утврдени полиња"
+        },
+        {
+          "en": "Sort by a bound string literal for every row",
+          "mk": "Сортирајте по иста врзана текстуална вредност за секој ред"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stored",
+      "section": "interpreters",
+      "pages": "6–9",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why inspect a reporting query that uses only saved names?",
+        "mk": "Зошто се прегледува барање за извештај што користи само зачувани имиња?"
+      },
+      "answer": {
+        "en": "Saved names may still be user-controlled. Bind them when the report queries the database, regardless of how they were originally stored.",
+        "mk": "Зачуваните имиња може да потекнуваат од корисници. Врзете ги при барањето за извештај, без оглед како биле зачувани."
+      }
+    },
+    {
+      "id": "evidence",
+      "section": "layers",
+      "pages": "24–27",
+      "origin": "authored",
+      "prompt": {
+        "en": "What is the most useful check for a legitimate product name containing an apostrophe?",
+        "mk": "Која е најкорисната проверка за легитимно име на производ со апостроф?"
+      },
+      "answer": {
+        "en": "Use the real repository to save or find the literal name and check the returned record.",
+        "mk": "Користете го вистинскиот слој за податоци за да го зачувате или пронајдете буквалното име и проверете го вратениот запис."
+      },
+      "options": [
+        {
+          "en": "Check only the search page colour",
+          "mk": "Проверете ја само бојата на страницата"
+        },
+        {
+          "en": "Remove punctuation from all names",
+          "mk": "Отстранете ја интерпункцијата од сите имиња"
+        },
+        {
+          "en": "Verify literal lookup in the repository",
+          "mk": "Проверете буквално пребарување во слојот за податоци"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ai-report",
+      "section": "model-output",
+      "pages": "29–32",
+      "origin": "authored",
+      "prompt": {
+        "en": "What should the assistant return when choosing a sales report, and what should the app decide?",
+        "mk": "Што треба да врати асистентот при избор на продажен извештај и за што решава апликацијата?"
+      },
+      "answer": {
+        "en": "Return a report choice and filter values. The app validates them, authorizes the request and runs an approved parameterized query.",
+        "mk": "Асистентот враќа избор на извештај и вредности за филтри. Апликацијата ги проверува, го одобрува пристапот и извршува дозволено параметризирано барање."
+      }
+    }
+  ]
+}

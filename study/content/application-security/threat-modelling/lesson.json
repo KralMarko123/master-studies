@@ -1,0 +1,158 @@
+{
+  "id": "threat-modelling",
+  "source": "L01_Introduction_and_Threat_Modelling.pdf",
+  "pages": 34,
+  "title": {
+    "en": "Introduction and Threat Modelling",
+    "mk": "Вовед и моделирање закани"
+  },
+  "description": {
+    "en": "Follow an order through a shop and turn security goals into controls with observable outcomes.",
+    "mk": "Проследете нарачка низ продавница и претворете ги безбедносните цели во мерки со проверлив исход."
+  },
+  "sections": [
+    {
+      "id": "request",
+      "pages": "7–11"
+    },
+    {
+      "id": "goals",
+      "pages": "12–17"
+    },
+    {
+      "id": "model",
+      "pages": "18–23"
+    },
+    {
+      "id": "review",
+      "pages": "24–33"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "mediation",
+      "term": {
+        "en": "Complete mediation",
+        "mk": "Проверка на секој пристап"
+      },
+      "definition": {
+        "en": "Checking permission for each requested resource and action at the point of access.",
+        "mk": "Проверка на дозволата за секој баран ресурс и дејство во моментот на пристап."
+      }
+    },
+    {
+      "id": "boundary",
+      "term": {
+        "en": "Trust boundary",
+        "mk": "Граница на доверба"
+      },
+      "definition": {
+        "en": "A point at which data passes between components with different assumptions or authority.",
+        "mk": "Место каде што податоците преминуваат меѓу компоненти со различни претпоставки или овластувања."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "model",
+      "url": "https://community.owasp.org/Threat_Modeling",
+      "language": "en",
+      "title": {
+        "en": "OWASP threat modelling overview",
+        "mk": "Преглед на моделирањето закани од OWASP"
+      },
+      "description": {
+        "en": "Use the four questions to review the shop diagram and document a mitigation.",
+        "mk": "Со четирите прашања разгледајте го дијаграмот на продавницата и запишете една мерка."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "tls",
+      "section": "request",
+      "pages": "10, 15–16",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which decision remains with the shop after establishing TLS?",
+        "mk": "Која одлука ја носи продавницата по воспоставувањето TLS?"
+      },
+      "answer": {
+        "en": "The application checks ownership before returning the order.",
+        "mk": "Апликацијата ја проверува сопственоста пред да ја врати нарачката."
+      },
+      "options": [
+        {
+          "en": "Which session may read the order",
+          "mk": "Која сесија смее да ја прочита нарачката"
+        },
+        {
+          "en": "Which cipher protects the connection",
+          "mk": "Која шифра ја штити врската"
+        },
+        {
+          "en": "Whether the server certificate matches the host",
+          "mk": "Дали сертификатот одговара на серверот"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "audit",
+      "section": "model",
+      "pages": "22",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which STRIDE category does an order audit trail most directly address?",
+        "mk": "Која категорија од STRIDE најдиректно ја опфаќа ревизиската трага за нарачки?"
+      },
+      "answer": {
+        "en": "Repudiation. Recording who did what and when supports later verification.",
+        "mk": "Оспорување дејство. Записот кој, што и кога направил овозможува подоцнежна проверка."
+      },
+      "options": [
+        {
+          "en": "Tampering",
+          "mk": "Измена на податоци"
+        },
+        {
+          "en": "Repudiation",
+          "mk": "Оспорување дејство"
+        },
+        {
+          "en": "Denial of service",
+          "mk": "Недостапност на услуга"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ownership",
+      "section": "goals",
+      "pages": "14–17",
+      "origin": "authored",
+      "prompt": {
+        "en": "The ownership check is temporarily unavailable. Give a secure outcome and its trade-off.",
+        "mk": "Проверката на сопственоста е привремено недостапна. Наведете безбеден исход и неговата цена."
+      },
+      "answer": {
+        "en": "Withhold the order and return a generic failure. This preserves confidentiality while some legitimate requests cannot be served.",
+        "mk": "Задржете ја нарачката и вратете општа порака. Се зачувува доверливоста, но дел од легитимните барања привремено нема да се услужат."
+      }
+    },
+    {
+      "id": "model-change",
+      "section": "review",
+      "pages": "19–23, 29–31",
+      "origin": "authored",
+      "prompt": {
+        "en": "A team adds an AI order-summary service. What changes in its threat model?",
+        "mk": "Тимот додава сервис со ВИ за резиме на нарачки. Што се менува во моделот на закани?"
+      },
+      "answer": {
+        "en": "Add the service, input and output flows, and its trust boundary. Identify sensitive fields, limit data and permissions, and verify that each summary reaches only the authorized customer.",
+        "mk": "Додајте ги сервисот, влезниот и излезниот тек и границата на доверба. Утврдете ги чувствителните полиња, ограничете ги податоците и дозволите и проверете дали секое резиме стигнува само до овластениот купувач."
+      }
+    }
+  ]
+}

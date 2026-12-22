@@ -1,0 +1,154 @@
+{
+  "id": "structural-patterns",
+  "title": {
+    "en": "Structural Patterns Overview",
+    "mk": "Преглед на структурните шаблони"
+  },
+  "description": {
+    "en": "Choose among seven patterns by identifying the relationship that needs to change.",
+    "mk": "Изберете меѓу седум шаблони според односот што треба да се промени."
+  },
+  "source": "SDS-26.27-Structural-Intro.pdf",
+  "pages": 17,
+  "sections": [
+    {
+      "id": "structure",
+      "pages": "1–5, 12"
+    },
+    {
+      "id": "intents",
+      "pages": "6–8, 13–14"
+    },
+    {
+      "id": "cost",
+      "pages": "9–11, 15–17"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "composition",
+      "term": {
+        "en": "Object composition",
+        "mk": "Објектна композиција"
+      },
+      "definition": {
+        "en": "Building a larger behavior by connecting collaborating object instances.",
+        "mk": "Составување посложено однесување со поврзување објекти што соработуваат."
+      }
+    },
+    {
+      "id": "intrinsic",
+      "term": {
+        "en": "Intrinsic state",
+        "mk": "Внатрешна состојба кај Flyweight"
+      },
+      "definition": {
+        "en": "Context-independent data that many flyweight uses can safely share.",
+        "mk": "Податоци независни од контекстот кои може безбедно да се споделуваат при повеќе употреби на Flyweight."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "cost",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/InputStreamReader.html",
+      "language": "en",
+      "title": {
+        "en": "Java’s byte-to-character reader",
+        "mk": "Читач од бајти во знаци во Java"
+      },
+      "description": {
+        "en": "Identify the input type, output operations and character set used for translation.",
+        "mk": "Утврдете ги влезниот тип, излезните операции и множеството знаци за преведувањето."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "scope",
+      "section": "structure",
+      "pages": "5, 12",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which structural pattern appears with both class and object scope in the GoF table?",
+        "mk": "Кој структурен шаблон во табелата на GoF има и класен и објектен опсег?"
+      },
+      "answer": {
+        "en": "Adapter can use inheritance or delegate to an adapted object.",
+        "mk": "Adapter може да користи наследување или делегирање до приспособуваниот објект."
+      },
+      "options": [
+        {
+          "en": "Facade",
+          "mk": "Facade"
+        },
+        {
+          "en": "Adapter",
+          "mk": "Adapter"
+        },
+        {
+          "en": "Flyweight",
+          "mk": "Flyweight"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "wrappers",
+      "section": "intents",
+      "pages": "13–14",
+      "origin": "authored",
+      "prompt": {
+        "en": "A wrapper delays loading an image until first display and exposes the original image interface. Which intent fits?",
+        "mk": "Обвивка го одложува вчитувањето слика до првото прикажување и го задржува интерфејсот на сликата. Која намера одговара?"
+      },
+      "answer": {
+        "en": "Proxy controls when the client reaches the expensive underlying object.",
+        "mk": "Proxy контролира кога клиентот ќе пристапи до скапиот основен објект."
+      },
+      "options": [
+        {
+          "en": "Proxy",
+          "mk": "Proxy"
+        },
+        {
+          "en": "Bridge",
+          "mk": "Bridge"
+        },
+        {
+          "en": "Composite",
+          "mk": "Composite"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "axes",
+      "section": "intents",
+      "pages": "6–8, 13",
+      "origin": "authored",
+      "prompt": {
+        "en": "How would Bridge reduce the number of shape–renderer combinations implemented as subclasses?",
+        "mk": "Како Bridge го намалува бројот на комбинации форма–исцртувач имплементирани како поткласи?"
+      },
+      "answer": {
+        "en": "A shape holds a renderer interface and delegates drawing. New shapes and new renderer implementations can be added independently.",
+        "mk": "Формата чува интерфејс кон исцртувач и му го делегира цртањето. Нови форми и нови исцртувачи може да се додаваат независно."
+      }
+    },
+    {
+      "id": "glyph",
+      "section": "cost",
+      "pages": "7–11, 15",
+      "origin": "authored",
+      "prompt": {
+        "en": "In a glyph cache, which data could be shared and which belongs to each occurrence?",
+        "mk": "Во кеш за глифови, кои податоци би се споделувале и кои припаѓаат на секое појавување?"
+      },
+      "answer": {
+        "en": "Share the reusable glyph shape for a given font and character; keep its position in the document outside the shared object.",
+        "mk": "Споделете го обликот за дадениот фонт и знак. Положбата во документот чувајте ја надвор од споделениот објект."
+      }
+    }
+  ]
+}

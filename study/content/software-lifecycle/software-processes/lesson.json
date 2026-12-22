@@ -1,0 +1,304 @@
+{
+  "id": "software-processes",
+  "source": "SDLCM26-03.SoftwareProcess.pdf",
+  "pages": 77,
+  "title": {
+    "en": "Software Processes",
+    "mk": "Софтверски процеси"
+  },
+  "description": {
+    "en": "Compare process models by following requirements, changes, risks and releases through a student registration project.",
+    "mk": "Спореди модели на процеси преку барањата, промените, ризиците и испораките во проект за запишување предмети."
+  },
+  "sections": [
+    {
+      "id": "framework",
+      "pages": "1–13"
+    },
+    {
+      "id": "models",
+      "pages": "14–23"
+    },
+    {
+      "id": "activities",
+      "pages": "24–37, 71–73"
+    },
+    {
+      "id": "change",
+      "pages": "38–44"
+    },
+    {
+      "id": "increments",
+      "pages": "45–51"
+    },
+    {
+      "id": "reuse-risk",
+      "pages": "52–59"
+    },
+    {
+      "id": "rup",
+      "pages": "60–70, 74–77"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "process-model",
+      "term": {
+        "en": "Process model",
+        "mk": "Модел на процес"
+      },
+      "definition": {
+        "en": "An abstract view of how development work is organised, such as the order of activities.",
+        "mk": "Апстрактен приказ на организацијата на развојот, на пример редоследот на активностите."
+      }
+    },
+    {
+      "id": "acceptance",
+      "term": {
+        "en": "Acceptance testing",
+        "mk": "Прифатно тестирање"
+      },
+      "definition": {
+        "en": "Evaluation with customer scenarios and data to decide whether a system meets operational needs.",
+        "mk": "Оценување со кориснички сценарија и податоци за да се утврди дали системот ги задоволува потребите при употреба."
+      }
+    },
+    {
+      "id": "prototype",
+      "term": {
+        "en": "Prototype",
+        "mk": "Прототип"
+      },
+      "definition": {
+        "en": "An early implementation built to explore an uncertain requirement or design decision.",
+        "mk": "Рана изработка за испитување нејасно барање или одлука за дизајнот."
+      }
+    },
+    {
+      "id": "spiral",
+      "term": {
+        "en": "Spiral model",
+        "mk": "Спирален модел"
+      },
+      "definition": {
+        "en": "A risk-driven process in which the objectives and risks of each loop determine the next work.",
+        "mk": "Процес во кој целите и ризиците во секој циклус определуваат што ќе се работи понатаму."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "models",
+      "url": "https://software-engineering-book.com/videos/",
+      "language": "en",
+      "title": {
+        "en": "Software engineering videos",
+        "mk": "Видеа за софтверско инженерство"
+      },
+      "description": {
+        "en": "Open the chapter 1–2 collection and relate the process models to the handoffs in the lecture.",
+        "mk": "Отвори ја збирката за поглавјата 1–2 и поврзи ги моделите со предавањето на работата меѓу фазите."
+      }
+    },
+    {
+      "section": "change",
+      "url": "https://www.gov.uk/service-manual/design/making-prototypes",
+      "language": "en",
+      "title": {
+        "en": "Making prototypes",
+        "mk": "Изработка на прототипи"
+      },
+      "description": {
+        "en": "Compare the types of prototype with the question your team wants users to answer.",
+        "mk": "Спореди ги видовите прототипи според прашањето што тимот сака да го испита со корисниците."
+      }
+    },
+    {
+      "section": "reuse-risk",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "language": "en",
+      "title": {
+        "en": "AI Risk Management Framework",
+        "mk": "Рамка за управување со ризици од ВИ"
+      },
+      "description": {
+        "en": "Follow the link to AI RMF 1.0 and connect its four functions to the lecture’s risk-review loop.",
+        "mk": "Отвори ја AI RMF 1.0 и поврзи ги нејзините четири функции со циклусот за преглед на ризиците во предавањето."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "review-output",
+      "section": "framework",
+      "pages": "5–9",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which item is a work product of a requirements review?",
+        "mk": "Што е работен производ од прегледот на барањата?"
+      },
+      "answer": {
+        "en": "The revised specification records the review outcome and becomes an input for later work.",
+        "mk": "Ажурираната спецификација го бележи исходот од прегледот и станува влез за понатамошната работа."
+      },
+      "options": [
+        {
+          "en": "The reviewer",
+          "mk": "Лицето кое го врши прегледот"
+        },
+        {
+          "en": "The revised specification",
+          "mk": "Ажурираната спецификација"
+        },
+        {
+          "en": "The act of convening a meeting",
+          "mk": "Свикувањето состанок"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "stakeholder-map",
+      "section": "models",
+      "pages": "20–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "A sponsor approves the budget while clerks handle unusual enrolment cases. Why involve both?",
+        "mk": "Спонзорот го одобрува буџетот, а службениците ги решаваат исклучоците при запишување. Зошто да се вклучат и двете страни?"
+      },
+      "answer": {
+        "en": "Decision power and knowledge of daily work are distinct. The sponsor can settle scope and resource trade-offs. The clerks can uncover missing requirements and check realistic workflows.",
+        "mk": "Моќта за одлучување и познавањето на секојдневната работа се различни. Спонзорот одлучува за опфатот и средствата. Службениците откриваат пропуштени барања и проверуваат реални работни текови."
+      }
+    },
+    {
+      "id": "acceptance-case",
+      "section": "activities",
+      "pages": "31–35",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which evidence best supports operational acceptance?",
+        "mk": "Кој доказ најдобро го поткрепува прифаќањето за употреба?"
+      },
+      "answer": {
+        "en": "Representative users exercising the complete workflow can show whether the delivered service supports their real tasks.",
+        "mk": "Кога репрезентативни корисници го изведуваат целиот тек, може да се утврди дали услугата ги поддржува нивните вистински задачи."
+      },
+      "options": [
+        {
+          "en": "All methods compile",
+          "mk": "Сите методи се компајлираат"
+        },
+        {
+          "en": "A component mock returns the expected value",
+          "mk": "Симулирана компонента ја враќа очекуваната вредност"
+        },
+        {
+          "en": "Users complete realistic enrolments with representative data",
+          "mk": "Корисници успешно запишуваат предмети во реалистични сценарија со соодветни податоци"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "discard-demo",
+      "section": "change",
+      "pages": "40–44",
+      "origin": "authored",
+      "prompt": {
+        "en": "A waiting-list demo settled the interface design. What should transfer into production?",
+        "mk": "Демонстрацијата за листата на чекање ја разреши дилемата за интерфејсот. Што треба да се пренесе во продукција?"
+      },
+      "answer": {
+        "en": "Carry forward the validated interaction and the evidence from users. Reassess the implementation against reliability, error handling, documentation and other production requirements before using any prototype code.",
+        "mk": "Задржи ги проверената интеракција и сознанијата од корисниците. Пред преземање прототипски код, оцени ја имплементацијата според барањата за доверливост, обработка на грешки, документација и другите услови за продукција."
+      }
+    },
+    {
+      "id": "live-delivery",
+      "section": "increments",
+      "pages": "45–49",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which event makes the first increment an incremental delivery?",
+        "mk": "Кој настан значи дека првиот инкремент е испорачан?"
+      },
+      "answer": {
+        "en": "Actual availability to end users distinguishes delivery from internal development and evaluation.",
+        "mk": "Достапноста за крајните корисници ја разликува испораката од внатрешниот развој и оценувањето."
+      },
+      "options": [
+        {
+          "en": "Students can use the released course search",
+          "mk": "Студентите можат да ја користат објавената услуга за пребарување предмети"
+        },
+        {
+          "en": "A proxy sees a development demo",
+          "mk": "Претставник следи интерна демонстрација"
+        },
+        {
+          "en": "The team estimates the feature",
+          "mk": "Тимот го проценува обемот на функцијата"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "reuse-mismatch",
+      "section": "reuse-risk",
+      "pages": "52–54",
+      "origin": "authored",
+      "prompt": {
+        "en": "A purchased timetable package cannot express one requested room constraint. What decision follows component analysis?",
+        "mk": "Купениот пакет за распоред не поддржува едно барано ограничување за просториите. Која одлука следува по анализата на компонентата?"
+      },
+      "answer": {
+        "en": "Review the mismatch with stakeholders. Decide whether to adjust the requirement, choose a different component or implement the missing capability. Design and validate the integration against the resulting agreement.",
+        "mk": "Разгледај го несовпаѓањето со засегнатите страни. Договорете дали да се измени барањето, да се избере друга компонента или да се изработи функцијата. Според тој договор дизајнирајте ја и проверете ја интеграцијата."
+      }
+    },
+    {
+      "id": "spiral-plan",
+      "section": "reuse-risk",
+      "pages": "55–59",
+      "origin": "authored",
+      "prompt": {
+        "en": "What determines the engineering work in a spiral cycle?",
+        "mk": "Што ја одредува инженерската работа во еден спирален циклус?"
+      },
+      "answer": {
+        "en": "The cycle’s objectives and unresolved risks drive the choice of evaluation or development activities.",
+        "mk": "Целите и неразрешените ризици во циклусот го водат изборот на активности за оценување или развој."
+      },
+      "options": [
+        {
+          "en": "A fixed sequence for every cycle",
+          "mk": "Ист однапред зададен редослед за секој циклус"
+        },
+        {
+          "en": "The objectives and risks under review",
+          "mk": "Целите и ризиците што се разгледуваат"
+        },
+        {
+          "en": "The number of features already delivered",
+          "mk": "Бројот на веќе испорачани функции"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "rup-axes",
+      "section": "rup",
+      "pages": "60–70",
+      "origin": "authored",
+      "prompt": {
+        "en": "Can testing occur during elaboration in RUP? Explain using phase and discipline.",
+        "mk": "Може ли да се тестира во фазата на елаборација во RUP? Објасни преку поимите фаза и дисциплина."
+      },
+      "answer": {
+        "en": "Yes. Elaboration identifies the phase objective, including a credible architecture. Testing is a discipline that can occur across phases. Testing a small implementation during elaboration can resolve an architectural risk.",
+        "mk": "Да. Елаборацијата ја определува целта на фазата, меѓу другото поткрепена архитектура. Тестирањето е дисциплина што се применува низ фазите. Со тестирање мала имплементација во елаборацијата може да се разреши архитектонски ризик."
+      }
+    }
+  ]
+}

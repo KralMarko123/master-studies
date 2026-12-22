@@ -1,0 +1,114 @@
+{
+  "id": "adapter",
+  "title": {
+    "en": "Adapter",
+    "mk": "Adapter — адаптер"
+  },
+  "description": {
+    "en": "Connect incompatible interfaces through a deliberate translation.",
+    "mk": "Поврзете некомпатибилни интерфејси преку прецизно пресликување."
+  },
+  "source": "SDS-2026.27-Adapter.pdf",
+  "pages": 41,
+  "sections": [
+    {
+      "id": "roles",
+      "pages": "1–13"
+    },
+    {
+      "id": "variation",
+      "pages": "14–26"
+    },
+    {
+      "id": "boundary",
+      "pages": "27–41"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "adaptee",
+      "term": {
+        "en": "Adaptee",
+        "mk": "Приспособуван објект"
+      },
+      "definition": {
+        "en": "Existing implementation whose interface needs translation.",
+        "mk": "Постојна имплементација чиј интерфејс треба да се приспособи."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "target",
+      "section": "roles",
+      "pages": "1–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which interface should TextShape present to the editor?",
+        "mk": "Кој интерфејс треба TextShape да му го понуди на уредувачот?"
+      },
+      "answer": {
+        "en": "Shape is the contract already used by the editor.",
+        "mk": "Shape е договорот што веќе го користи уредувачот."
+      },
+      "options": [
+        {
+          "en": "Shape",
+          "mk": "Shape"
+        },
+        {
+          "en": "The internal text API",
+          "mk": "Внатрешното текстуално API"
+        },
+        {
+          "en": "The registry API",
+          "mk": "API на регистарот"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "subtypes",
+      "section": "variation",
+      "pages": "14–26",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why can an object adapter support several subclasses of a legacy printer?",
+        "mk": "Зошто објектен адаптер може да поддржи повеќе поткласи на стар печатач?"
+      },
+      "answer": {
+        "en": "Its reference can point to any compatible printer and calls are delegated to that instance.",
+        "mk": "Референцата може да покажува кон секој компатибилен печатач, а повиците се делегираат на таа инстанција."
+      }
+    },
+    {
+      "id": "bidirectional",
+      "section": "boundary",
+      "pages": "27–41",
+      "origin": "authored",
+      "prompt": {
+        "en": "When does a two-way adapter need more than a reverse method name?",
+        "mk": "Кога на двонасочен адаптер му треба повеќе од обратно име на методот?"
+      },
+      "answer": {
+        "en": "When input, output or operation semantics differ, both directions need an explicit meaningful conversion.",
+        "mk": "Кога влезот, излезот или значењето се разликуваат, за двете насоки треба експлицитна смислена конверзија."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "boundary",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/InputStreamReader.html",
+      "language": "en",
+      "title": {
+        "en": "Java InputStreamReader",
+        "mk": "InputStreamReader во Java"
+      },
+      "description": {
+        "en": "Identify the byte input and character output at this boundary.",
+        "mk": "Утврдете каде се примаат бајти и се враќаат знаци."
+      }
+    }
+  ]
+}

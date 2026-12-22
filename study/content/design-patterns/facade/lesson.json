@@ -1,0 +1,158 @@
+{
+  "id": "facade",
+  "title": {
+    "en": "Facade",
+    "mk": "Facade — фасада"
+  },
+  "description": {
+    "en": "Design a task-oriented entry point and decide what work remains in the subsystem.",
+    "mk": "Обликувајте влез за конкретна задача и утврдете која работа останува во подсистемот."
+  },
+  "source": "SDS-26.27-Facade.pdf",
+  "pages": 34,
+  "sections": [
+    {
+      "id": "boundary",
+      "pages": "1–13"
+    },
+    {
+      "id": "workflow",
+      "pages": "14–25"
+    },
+    {
+      "id": "compare",
+      "pages": "26–29"
+    },
+    {
+      "id": "scale",
+      "pages": "30–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "facade",
+      "term": {
+        "en": "Facade",
+        "mk": "Фасада"
+      },
+      "definition": {
+        "en": "A higher-level interface that offers convenient operations over a subsystem.",
+        "mk": "Интерфејс на повисоко ниво што нуди погодни операции над подсистем."
+      }
+    },
+    {
+      "id": "orchestration",
+      "term": {
+        "en": "Orchestration",
+        "mk": "Оркестрација"
+      },
+      "definition": {
+        "en": "Coordinating collaborators and their calls to complete a task.",
+        "mk": "Координирање соработници и повици за да се заврши задача."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "scale",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends",
+      "language": "en",
+      "title": {
+        "en": "Backends for Frontends architecture",
+        "mk": "Архитектура Backends for Frontends"
+      },
+      "description": {
+        "en": "Inspect the diagram for distinct client interfaces and the shared services behind them.",
+        "mk": "На дијаграмот пронајдете ги различните клиентски интерфејси и заедничките услуги зад нив."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "direction",
+      "section": "boundary",
+      "pages": "8–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which participant knows which subsystem objects handle a common client request?",
+        "mk": "Кој учесник знае кои објекти од подсистемот обработуваат вообичаено барање на клиентот?"
+      },
+      "answer": {
+        "en": "The facade delegates work to the relevant objects. Subsystem objects can remain independent of it.",
+        "mk": "Фасадата им ја делегира работата на соодветните објекти. Објектите од подсистемот можат да останат независни од неа."
+      },
+      "options": [
+        {
+          "en": "Every client separately",
+          "mk": "Секој клиент поединечно"
+        },
+        {
+          "en": "Every subsystem object",
+          "mk": "Секој објект од подсистемот"
+        },
+        {
+          "en": "The facade",
+          "mk": "Фасадата"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "movie",
+      "section": "workflow",
+      "pages": "17–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "A new projector requires a different startup sequence. How does a home-theater facade reduce rework?",
+        "mk": "Нов проектор бара изменет редослед за стартување. Како фасадата ја намалува доработката?"
+      },
+      "answer": {
+        "en": "Update the delegated startup sequence in the facade. Clients can keep calling watchMovie if its promised behavior is preserved.",
+        "mk": "Променете ја координираната низа во фасадата. Клиентите може да продолжат со watchMovie ако се зачува ветеното однесување."
+      }
+    },
+    {
+      "id": "role",
+      "section": "compare",
+      "pages": "28–29",
+      "origin": "authored",
+      "prompt": {
+        "en": "A wrapper keeps the original interface and postpones an expensive call. Which intent is strongest?",
+        "mk": "Обвивка го задржува првичниот интерфејс и одложува скап повик. Која намера е најизразена?"
+      },
+      "answer": {
+        "en": "Proxy controls access to an underlying object. A facade organizes a simpler interface for a subsystem task.",
+        "mk": "Proxy го контролира пристапот до објект. Фасадата организира поедноставен интерфејс за задача во подсистем."
+      },
+      "options": [
+        {
+          "en": "Proxy",
+          "mk": "Proxy"
+        },
+        {
+          "en": "Facade",
+          "mk": "Facade"
+        },
+        {
+          "en": "Abstract Factory",
+          "mk": "Abstract Factory"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enrollment",
+      "section": "scale",
+      "pages": "31–34",
+      "origin": "authored",
+      "prompt": {
+        "en": "In the exam-enrolment example, where should the payment policy live and what should the facade do?",
+        "mk": "Каде треба да биде политиката за наплата при пријавување испит и што треба да прави фасадата?"
+      },
+      "answer": {
+        "en": "The payment service owns the policy. The facade requests payment as part of the sequence that coordinates enrolment, scheduling and notification.",
+        "mk": "Услугата за плаќање ја поседува политиката. Фасадата бара наплата како дел од координацијата на пријавувањето, терминот и известувањето."
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "browser-security",
+  "source": "L03_Browser_Side_Security_XSS_CSRF_CORS_CSP.pdf",
+  "pages": 34,
+  "title": {
+    "en": "Browser-Side Security",
+    "mk": "Безбедност во прелистувачот"
+  },
+  "description": {
+    "en": "Separate reading a response, sending a request, rendering text and confirming the user’s intent.",
+    "mk": "Разликувајте читање одговор, испраќање барање, прикажување текст и потврдување на намерата на корисникот."
+  },
+  "sections": [
+    {
+      "id": "origin",
+      "pages": "4–7"
+    },
+    {
+      "id": "render",
+      "pages": "8–17"
+    },
+    {
+      "id": "intent",
+      "pages": "18–22"
+    },
+    {
+      "id": "sharing",
+      "pages": "23–33"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "origin",
+      "term": {
+        "en": "Same-origin policy",
+        "mk": "Политика за исто потекло"
+      },
+      "definition": {
+        "en": "Browser isolation between origins defined by scheme, host and port.",
+        "mk": "Изолација во прелистувачот меѓу потекла определени со шема, име на сервер и порта."
+      }
+    },
+    {
+      "id": "csp",
+      "term": {
+        "en": "Content Security Policy",
+        "mk": "Политика за безбедност на содржината"
+      },
+      "definition": {
+        "en": "A browser-enforced policy declared by the application to constrain resources and selected page behaviors.",
+        "mk": "Правила што ги задава апликацијата и ги спроведува прелистувачот за ресурси и одредени однесувања на страницата."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "origin",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "language": "en",
+      "title": {
+        "en": "How browsers handle cookies",
+        "mk": "Како прелистувачите постапуваат со колачиња"
+      },
+      "description": {
+        "en": "Compare Secure, HttpOnly and SameSite and identify the different protection each supplies.",
+        "mk": "Споредете ги Secure, HttpOnly и SameSite и определете ја заштитата што ја дава секој атрибут."
+      }
+    },
+    {
+      "section": "render",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent",
+      "language": "en",
+      "title": {
+        "en": "DOM textContent reference",
+        "mk": "Својството textContent во DOM"
+      },
+      "description": {
+        "en": "Check what assigning textContent does to the contents of an element.",
+        "mk": "Проверете што се случува со содржината на елементот кога му се задава textContent."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "subdomains",
+      "section": "origin",
+      "pages": "5",
+      "origin": "authored",
+      "prompt": {
+        "en": "Two HTTPS subdomains share a registrable domain. Which classification fits?",
+        "mk": "Два HTTPS-поддомени имаат ист регистрибилен домен. Која класификација одговара?"
+      },
+      "answer": {
+        "en": "They have different hosts and thus different origins. With the same scheme and registrable domain they share a site.",
+        "mk": "Имињата на серверите се различни, па и потеклата се различни. Со иста шема и регистрибилен домен припаѓаат на ист сајт."
+      },
+      "options": [
+        {
+          "en": "Same origin and site",
+          "mk": "Исто потекло и сајт"
+        },
+        {
+          "en": "Different origins, same site",
+          "mk": "Различни потекла, ист сајт"
+        },
+        {
+          "en": "Different sites solely because the hosts differ",
+          "mk": "Различни сајтови само поради различните имиња"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "review-text",
+      "section": "render",
+      "pages": "10–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "A plain product review is inserted into an existing element. Which API fits?",
+        "mk": "Обична текстуална рецензија се внесува во постоен елемент. Кое API одговара?"
+      },
+      "answer": {
+        "en": "textContent inserts text without asking the browser to parse it as markup.",
+        "mk": "textContent внесува текст без прелистувачот да го обработува како ознаки."
+      },
+      "options": [
+        {
+          "en": "DOM textContent",
+          "mk": "DOM textContent"
+        },
+        {
+          "en": "A rich HTML parser",
+          "mk": "Парсер за богат HTML"
+        },
+        {
+          "en": "A JavaScript evaluator",
+          "mk": "Извршувач на JavaScript"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "csrf",
+      "section": "intent",
+      "pages": "19–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why verify a form token if the customer already has a session cookie?",
+        "mk": "Зошто да се провери токенот од образецот ако купувачот веќе има сесиско колаче?"
+      },
+      "answer": {
+        "en": "The browser can attach the cookie automatically. Checking the token helps confirm the expected application flow before accepting a state change.",
+        "mk": "Прелистувачот може автоматски да го приложи колачето. Проверката на токенот помага да се потврди предвидениот тек пред промена на состојбата."
+      }
+    },
+    {
+      "id": "cors",
+      "section": "sharing",
+      "pages": "24–26",
+      "origin": "authored",
+      "prompt": {
+        "en": "An approved frontend can read a response via CORS. What must the server still decide before returning an invoice?",
+        "mk": "Одобрен клиент може да прочита одговор преку CORS. Што треба да одлучи серверот пред да врати фактура?"
+      },
+      "answer": {
+        "en": "Authenticate the user and verify permission for that invoice. CORS controls browser sharing across origins.",
+        "mk": "Да го потврди корисникот и да ја провери дозволата за конкретната фактура. CORS го регулира споделувањето меѓу потекла во прелистувачот."
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "observer",
+  "title": {
+    "en": "Observer",
+    "mk": "Observer — набљудувач"
+  },
+  "description": {
+    "en": "Synchronize independent subscribers with changes to a shared subject.",
+    "mk": "Усогласете независни набљудувачи со промените кај заеднички објект."
+  },
+  "source": "SDS26-04-4.BehavioralPatterns-Observer.pdf",
+  "pages": 42,
+  "sections": [
+    {
+      "id": "subscribe",
+      "pages": "1–14"
+    },
+    {
+      "id": "protocol",
+      "pages": "15–30"
+    },
+    {
+      "id": "clocks",
+      "pages": "31–42"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "push",
+      "term": {
+        "en": "Push notification",
+        "mk": "Известување со испраќање податоци"
+      },
+      "definition": {
+        "en": "An update carrying changed information to the observer.",
+        "mk": "Известување што ги носи променетите податоци до набљудувачот."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "link",
+      "section": "subscribe",
+      "pages": "1–14",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which dependency lets a new sale view register without editing the Sale class?",
+        "mk": "Која зависност овозможува нов приказ да се пријави без измена на Sale?"
+      },
+      "answer": {
+        "en": "Sale notifies observers through their common interface.",
+        "mk": "Sale ги известува набљудувачите преку заедничкиот интерфејс."
+      },
+      "options": [
+        {
+          "en": "Dependency on the concrete window",
+          "mk": "Зависност од конкретен прозорец"
+        },
+        {
+          "en": "Dependency on the observer interface",
+          "mk": "Зависност од интерфејсот за набљудувачи"
+        },
+        {
+          "en": "Dependency on every display class",
+          "mk": "Зависност од секоја класа за приказ"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "consistency",
+      "section": "protocol",
+      "pages": "15–30",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why should a sale finish recalculating its total before notifying listeners?",
+        "mk": "Зошто продажбата треба да ја заврши пресметката пред известување?"
+      },
+      "answer": {
+        "en": "Listeners may immediately query the subject. They must see a total consistent with the updated items.",
+        "mk": "Слушателите може веднаш да побараат податоци. Треба да добијат износ усогласен со ажурираните ставки."
+      }
+    },
+    {
+      "id": "several",
+      "section": "clocks",
+      "pages": "31–42",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can octal and hexadecimal displays update from one number?",
+        "mk": "Како осмичен и шеснаесеттичен приказ се ажурираат од ист број?"
+      },
+      "answer": {
+        "en": "Both register for changes. Each receives or retrieves the new number and formats it in its own base.",
+        "mk": "И двата се пријавуваат за промени. Секој го добива или го чита новиот број и го форматира во својот броен систем."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "clocks",
+      "url": "https://learn.microsoft.com/en-us/dotnet/standard/events/observer-design-pattern",
+      "language": "en",
+      "title": {
+        "en": "Observer in .NET",
+        "mk": "Observer во .NET"
+      },
+      "description": {
+        "en": "Trace registration and disposal of the subscription in the provider and observer example.",
+        "mk": "Проследете ги пријавувањето и ослободувањето на претплатата во примерот со давател и набљудувач."
+      }
+    }
+  ]
+}

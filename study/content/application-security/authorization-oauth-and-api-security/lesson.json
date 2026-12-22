@@ -1,0 +1,185 @@
+{
+  "id": "authorization-oauth-and-api-security",
+  "source": "L06_Authorization_OAuth_and_API_Security.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Authorization, OAuth and API security",
+    "mk": "Авторизација, OAuth и безбедност на API"
+  },
+  "description": {
+    "en": "Decide who can act on each record, interpret tokens and limit the authority delegated to services.",
+    "mk": "Одреди кој смее да работи со секој запис, протолкувај ги токените и ограничи ги овластувањата делегирани на сервисите."
+  },
+  "sections": [
+    {
+      "id": "policy",
+      "pages": "4–7"
+    },
+    {
+      "id": "enforcement",
+      "pages": "8–17"
+    },
+    {
+      "id": "delegation",
+      "pages": "18–23"
+    },
+    {
+      "id": "api-boundaries",
+      "pages": "24–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "mediation",
+      "term": {
+        "en": "Complete mediation",
+        "mk": "Проверка при секој пристап"
+      },
+      "definition": {
+        "en": "Checking the applicable permission for each attempted operation on a protected resource.",
+        "mk": "Проверка на соодветната дозвола при секоја побарана операција врз заштитен ресурс."
+      }
+    },
+    {
+      "id": "pkce",
+      "term": {
+        "en": "Proof Key for Code Exchange (PKCE)",
+        "mk": "Доказ при размена на код (PKCE)"
+      },
+      "definition": {
+        "en": "A mechanism binding code redemption to the client instance that started the authorization request.",
+        "mk": "Механизам што ја врзува размената на кодот со клиентската инстанца што го започнала барањето."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "policy",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "language": "en",
+      "title": {
+        "en": "OWASP authorization guidance",
+        "mk": "Насоки на OWASP за авторизација"
+      },
+      "description": {
+        "en": "Compare least privilege, default denial and checking permissions on each request.",
+        "mk": "Спореди ги минималните привилегии, стандардното одбивање и проверката на секое барање."
+      }
+    },
+    {
+      "section": "delegation",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "language": "en",
+      "title": {
+        "en": "OpenID Connect Core",
+        "mk": "Основи на OpenID Connect"
+      },
+      "description": {
+        "en": "Read the introduction to identify the client, the identity provider and the purpose of an ID token.",
+        "mk": "Во воведот пронајди ги клиентот, давателот на идентитет и намената на ID-токенот."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "teacher-access",
+      "section": "policy",
+      "pages": "6–7",
+      "origin": "authored",
+      "prompt": {
+        "en": "What extra fact is needed to let a teacher grade only their classes?",
+        "mk": "Кој дополнителен податок е потребен за наставникот да оценува само во своите групи?"
+      },
+      "answer": {
+        "en": "The service needs a verified relationship between the teacher and the class. The role grants the general function.",
+        "mk": "Сервисот треба да има потврдена врска меѓу наставникот и групата. Улогата го дозволува општото дејство."
+      },
+      "correct": 1,
+      "options": [
+        {
+          "en": "Browser language",
+          "mk": "Јазикот на прелистувачот"
+        },
+        {
+          "en": "Teaching assignment",
+          "mk": "Распределбата на наставата"
+        },
+        {
+          "en": "Token length",
+          "mk": "Должината на токенот"
+        }
+      ]
+    },
+    {
+      "id": "edit-policy",
+      "section": "enforcement",
+      "pages": "9–17",
+      "origin": "authored",
+      "prompt": {
+        "en": "How would you enforce and verify permission to edit a student’s submission?",
+        "mk": "Како би го спровел и проверил правото на измена на студентска задача?"
+      },
+      "answer": {
+        "en": "Check the operation and the owner in the service, scope the query to the authorized student and accept only editable fields. Test permitted and denied cases, including unchanged data after denial.",
+        "mk": "Провери ги операцијата и сопственикот во сервисот, ограничи го пребарувањето на овластениот студент и прифати ги само дозволените полиња. Провери дозволени и одбиени случаи, вклучувајќи ја состојбата на записот по одбивање."
+      }
+    },
+    {
+      "id": "api-token",
+      "section": "delegation",
+      "pages": "19–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which credential is meant to authorize a call to a resource server?",
+        "mk": "Кој акредитив служи за авторизирање повик до ресурсен сервер?"
+      },
+      "answer": {
+        "en": "An access token is issued for the target API. Its validity and scope must be checked before the API applies its resource policy.",
+        "mk": "Пристапниот токен се издава за целното API. По проверката на неговата важност и опфат, API ја применува политиката за ресурсот."
+      },
+      "correct": 2,
+      "options": [
+        {
+          "en": "ID token",
+          "mk": "ID-токен"
+        },
+        {
+          "en": "Refresh token",
+          "mk": "Токен за обновување"
+        },
+        {
+          "en": "Access token",
+          "mk": "Пристапен токен"
+        }
+      ]
+    },
+    {
+      "id": "scope-limit",
+      "section": "delegation",
+      "pages": "20–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why does a valid read scope leave an ownership decision for the API?",
+        "mk": "Зошто и по проверка на важечки опфат за читање, API мора да ја провери сопственоста?"
+      },
+      "answer": {
+        "en": "The scope describes the type of delegated action. The API checks whether this user may read this particular object in the relevant tenant.",
+        "mk": "Опфатот го опишува видот на делегираното дејство. API проверува дали овој корисник смее да го прочита конкретниот објект во соодветната организација."
+      }
+    },
+    {
+      "id": "agent-limit",
+      "section": "api-boundaries",
+      "pages": "25–27, 32",
+      "origin": "authored",
+      "prompt": {
+        "en": "An assistant can summarize orders for a customer. What boundaries should its API enforce?",
+        "mk": "Асистент подготвува преглед на нарачките за клиент. Кои ограничувања треба да ги примени API?"
+      },
+      "answer": {
+        "en": "Use narrow read access, validate the token audience and the customer’s ownership of each order, and bound how much data may be requested.",
+        "mk": "Користи ограничен пристап за читање, провери ги примателот на токенот и сопственоста на секоја нарачка и ограничи го количеството побарани податоци."
+      }
+    }
+  ]
+}

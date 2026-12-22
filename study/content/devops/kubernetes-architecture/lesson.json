@@ -1,0 +1,118 @@
+{
+  "id": "kubernetes-architecture",
+  "source": "Week 2 – Kubernetes Architecture Core Objects.pdf",
+  "pages": 57,
+  "title": {
+    "en": "Kubernetes Architecture and Core Objects",
+    "mk": "Архитектура и основни објекти на Kubernetes"
+  },
+  "description": {
+    "en": "Trace a Deployment from declaration to healthy, reachable Pods.",
+    "mk": "Проследете Deployment од декларација до здрави и достапни подови."
+  },
+  "sections": [
+    {
+      "id": "control",
+      "pages": "4–15"
+    },
+    {
+      "id": "workloads",
+      "pages": "16–33"
+    },
+    {
+      "id": "route",
+      "pages": "34–45"
+    },
+    {
+      "id": "diagnosis",
+      "pages": "46–57"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "reconcile",
+      "term": {
+        "en": "Reconciliation",
+        "mk": "Усогласување"
+      },
+      "definition": {
+        "en": "A controller observes current state and acts to bring it toward the declared state.",
+        "mk": "Контролер ја набљудува тековната состојба и дејствува за да ја приближи до декларираната."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "workloads",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "language": "en",
+      "title": {
+        "en": "Kubernetes Deployment reference",
+        "mk": "Референца за Kubernetes Deployment"
+      },
+      "description": {
+        "mk": "Проследете тековно ажурирање низ стариот и новиот ReplicaSet.",
+        "en": "Follow a rolling update across the old and new ReplicaSets."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "node",
+      "section": "control",
+      "pages": "9–14",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which component assigns a new Pod to a node?",
+        "mk": "Која компонента одредува јазол за нов под?"
+      },
+      "answer": {
+        "en": "The scheduler chooses a suitable node. The kubelet then manages execution there.",
+        "mk": "Распоредувачот избира соодветен јазол, а kubelet управува со извршувањето на него."
+      },
+      "options": [
+        {
+          "en": "Scheduler",
+          "mk": "Распоредувач"
+        },
+        {
+          "en": "etcd",
+          "mk": "etcd"
+        },
+        {
+          "en": "Service",
+          "mk": "Service"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "probe",
+      "section": "route",
+      "pages": "42–45",
+      "origin": "authored",
+      "prompt": {
+        "en": "An API is alive but temporarily unable to serve. Which probe should stop traffic?",
+        "mk": "API е активно, но привремено не услужува барања. Која проверка треба да го запре сообраќајот?"
+      },
+      "answer": {
+        "en": "Readiness removes that instance from ready backends while leaving its process running.",
+        "mk": "Readiness ја отстранува инстанцата од подготвените крајни точки, а процесот продолжува да работи."
+      }
+    },
+    {
+      "id": "selector",
+      "section": "diagnosis",
+      "pages": "34–36, 49",
+      "origin": "authored",
+      "prompt": {
+        "en": "Healthy Pods exist but the Service has no endpoints. What should you compare?",
+        "mk": "Има здрави подови, но Service нема крајни точки. Што треба да споредите?"
+      },
+      "answer": {
+        "en": "Compare the Service selector with Pod labels in the same namespace and check readiness.",
+        "mk": "Споредете го селекторот на Service со ознаките на подовите во истиот именски простор и проверете ја подготвеноста."
+      }
+    }
+  ]
+}

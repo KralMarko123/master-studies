@@ -1,0 +1,114 @@
+{
+  "id": "decorator",
+  "title": {
+    "en": "Decorator",
+    "mk": "Decorator — декоратор"
+  },
+  "description": {
+    "en": "Extend individual objects by composing compatible wrappers.",
+    "mk": "Проширете поединечни објекти со составување компатибилни обвивки."
+  },
+  "source": "SDS-2026.27-Decorator.pdf",
+  "pages": 39,
+  "sections": [
+    {
+      "id": "problem",
+      "pages": "1–10"
+    },
+    {
+      "id": "flow",
+      "pages": "11–23"
+    },
+    {
+      "id": "examples",
+      "pages": "24–39"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "wrapper",
+      "term": {
+        "en": "Decorator",
+        "mk": "Декоратор"
+      },
+      "definition": {
+        "en": "An object that implements its wrapped component’s interface and augments an operation.",
+        "mk": "Објект што го реализира интерфејсот на обвитканата компонента и дополнува операција."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "scope",
+      "section": "problem",
+      "pages": "1–10",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which change can be made by wrapping a single TextView?",
+        "mk": "Која промена може да се направи со обвиткување еден TextView?"
+      },
+      "answer": {
+        "en": "The selected view gains a border without changing other views.",
+        "mk": "Избраниот приказ добива рамка без измени кај другите прикази."
+      },
+      "options": [
+        {
+          "en": "Change every view’s class",
+          "mk": "Промена на класата на сите прикази"
+        },
+        {
+          "en": "Add a border to this view",
+          "mk": "Додавање рамка на овој приказ"
+        },
+        {
+          "en": "Create a global drawing service",
+          "mk": "Создавање глобална услуга за цртање"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "order",
+      "section": "flow",
+      "pages": "11–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "If two decorators log after delegation, which logs first?",
+        "mk": "Ако два декоратори запишуваат по делегирањето, кој запишува прв?"
+      },
+      "answer": {
+        "en": "The inner decorator resumes first after the component returns. The outer decorator resumes last.",
+        "mk": "Внатрешниот декоратор продолжува прв по завршување на компонентата. Надворешниот продолжува последен."
+      }
+    },
+    {
+      "id": "price",
+      "section": "examples",
+      "pages": "24–39",
+      "origin": "authored",
+      "prompt": {
+        "en": "Trace the price of Sugar(Milk(Coffee)).",
+        "mk": "Проследете ја цената на Sugar(Milk(Coffee))."
+      },
+      "answer": {
+        "en": "Coffee supplies the base price. Milk adds its charge to that value and Sugar adds its charge to the returned sum.",
+        "mk": "Coffee ја дава основната цена. Milk ја додава својата цена, а Sugar ја додава својата на вратениот збир."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "examples",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/BufferedInputStream.html",
+      "language": "en",
+      "title": {
+        "en": "BufferedInputStream",
+        "mk": "BufferedInputStream"
+      },
+      "description": {
+        "en": "Identify the wrapped stream and the buffering behavior.",
+        "mk": "Утврдете кој тек е обвиткан и што додава баферирањето."
+      }
+    }
+  ]
+}

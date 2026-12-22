@@ -1,0 +1,354 @@
+{
+  "id": "software-engineering",
+  "source": "SDLCM26-01.SEIntroduction.pdf",
+  "pages": 89,
+  "title": {
+    "en": "Introduction to Software Engineering",
+    "mk": "Вовед во софтверско инженерство"
+  },
+  "description": {
+    "en": "Follow a software product from requirements to maintenance, and examine the decisions that make a system trustworthy.",
+    "mk": "Проследете го производот од барањата до одржувањето и разгледајте ги одлуките од кои зависи довербата во системот."
+  },
+  "sections": [
+    {
+      "id": "profession",
+      "pages": "1–19"
+    },
+    {
+      "id": "quality",
+      "pages": "20–36"
+    },
+    {
+      "id": "process",
+      "pages": "37–39"
+    },
+    {
+      "id": "methods",
+      "pages": "40–43"
+    },
+    {
+      "id": "economics",
+      "pages": "44–53"
+    },
+    {
+      "id": "requirements",
+      "pages": "54–60"
+    },
+    {
+      "id": "systems",
+      "pages": "61–69"
+    },
+    {
+      "id": "ethics",
+      "pages": "70–79"
+    },
+    {
+      "id": "failures",
+      "pages": "80–89"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "maintainability",
+      "term": {
+        "en": "Maintainability",
+        "mk": "Погодност за одржување"
+      },
+      "definition": {
+        "en": "The ease with which software can be understood, corrected and adapted as needs change.",
+        "mk": "Степенот до кој софтверот лесно се разбира, поправа и приспособува при промена на потребите."
+      }
+    },
+    {
+      "id": "process",
+      "term": {
+        "en": "Software process",
+        "mk": "Софтверски процес"
+      },
+      "definition": {
+        "en": "An organized set of activities for developing or evolving software.",
+        "mk": "Организирана целина од активности за развој или менување софтвер."
+      }
+    },
+    {
+      "id": "case",
+      "term": {
+        "en": "Computer-aided software engineering",
+        "mk": "Компјутерски потпомогнато софтверско инженерство"
+      },
+      "definition": {
+        "en": "The use of software tools to support engineering activities such as modeling, debugging or testing.",
+        "mk": "Употреба на софтверски алатки за поддршка на инженерски активности како моделирање, откривање грешки и тестирање."
+      }
+    },
+    {
+      "id": "traceability",
+      "term": {
+        "en": "Traceability",
+        "mk": "Следливост"
+      },
+      "definition": {
+        "en": "Recorded links that let a team follow a requirement into design, implementation and evidence of verification and back again.",
+        "mk": "Запишани врски преку кои барањето може да се следи до дизајнот, имплементацијата и доказите од проверката, и во обратна насока."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "profession",
+      "url": "https://software-engineering-book.com/web/",
+      "language": "en",
+      "title": {
+        "en": "Sommerville’s textbook companion",
+        "mk": "Придружни материјали на Сомервил"
+      },
+      "description": {
+        "en": "Use the introductory sample chapter to compare professional software with a program written for personal use.",
+        "mk": "Во примерокот од воведното поглавје споредете професионален софтвер со програма за лична употреба."
+      }
+    },
+    {
+      "section": "process",
+      "url": "https://agilemanifesto.org/principles.html",
+      "language": "en",
+      "title": {
+        "en": "Principles behind the Agile Manifesto",
+        "mk": "Принципи на Агилниот манифест"
+      },
+      "description": {
+        "en": "Find the principles about delivery frequency and changing requirements, then relate them to iteration.",
+        "mk": "Пронајдете ги принципите за честа испорака и променливи барања и поврзете ги со итеративниот развој."
+      }
+    },
+    {
+      "section": "failures",
+      "url": "https://science.nasa.gov/mission/mars-climate-orbiter/",
+      "language": "en",
+      "title": {
+        "en": "NASA’s Mars Climate Orbiter mission",
+        "mk": "Мисијата Mars Climate Orbiter на NASA"
+      },
+      "description": {
+        "en": "Read NASA’s account of the loss and identify the interface assumption that verification needed to catch.",
+        "mk": "Прочитајте го описот на NASA и утврдете која претпоставка за интерфејсот требало да се открие при проверка."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "product",
+      "section": "profession",
+      "pages": "8–12, 21",
+      "origin": "authored",
+      "prompt": {
+        "en": "What belongs to a professional software product besides its executable?",
+        "mk": "Што содржи професионален софтверски производ покрај извршната програма?"
+      },
+      "answer": {
+        "en": "Configuration, requirements, design descriptions and user documentation allow other people to deploy, understand and maintain the system.",
+        "mk": "Конфигурацијата, барањата, описите на дизајнот и корисничката документација им овозможуваат на други луѓе да го постават, разберат и одржуваат системот."
+      }
+    },
+    {
+      "id": "aging",
+      "section": "quality",
+      "pages": "30–36",
+      "origin": "authored",
+      "prompt": {
+        "en": "Explain two ways a software product can age without physical wear.",
+        "mk": "Објаснете два начина на стареење на софтвер без физичко трошење."
+      },
+      "answer": {
+        "en": "An unchanged system falls behind evolving needs. Repeated poorly integrated changes can also degrade its structure, introduce regressions and increase resource demands.",
+        "mk": "Непроменет систем заостанува зад новите потреби. Повторуваните неусогласени измени можат да ја нарушат структурата, да внесат регресии и да ја зголемат потрошувачката на ресурси."
+      }
+    },
+    {
+      "id": "process-definition",
+      "section": "process",
+      "pages": "37",
+      "origin": "source",
+      "prompt": {
+        "en": "What is a software process?",
+        "mk": "Што е софтверски процес?"
+      },
+      "answer": {
+        "en": "It is a set of activities for developing or evolving software. The common activities are specification, development, validation and evolution.",
+        "mk": "Тоа е целина од активности за развој или менување софтвер. Заедничките активности се спецификација, развој, валидација и еволуција."
+      }
+    },
+    {
+      "id": "model",
+      "section": "process",
+      "pages": "37–39",
+      "origin": "authored",
+      "prompt": {
+        "en": "A team knows its users’ goal but is uncertain which workflow users will adopt. Which approach gives it early evidence?",
+        "mk": "Тимот ја знае целта, но не знае кој работен тек ќе го прифатат корисниците. Кој пристап рано обезбедува докази?"
+      },
+      "answer": {
+        "en": "Delivering a working increment allows users to try a workflow and the team to revise the requirements using feedback.",
+        "mk": "Со испорака на функционална целина корисниците го пробуваат текот, а тимот ги доработува барањата врз основа на повратните информации."
+      },
+      "options": [
+        {
+          "en": "Freeze all workflows before any user trial",
+          "mk": "Фиксирање на сите текови пред корисничка проба"
+        },
+        {
+          "en": "Deliver and evaluate small increments",
+          "mk": "Испорака и оценување мали функционални целини"
+        },
+        {
+          "en": "Select tools without studying the workflow",
+          "mk": "Избор на алатки без проучување на текот"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "tools",
+      "section": "methods",
+      "pages": "40–43",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which activity is an example of upper-CASE support?",
+        "mk": "Која активност е пример за поддршка со upper-CASE?"
+      },
+      "answer": {
+        "en": "Checking consistency in a requirements model supports early analysis and design. Debugging and test execution support later implementation work.",
+        "mk": "Проверката на усогласеноста на модел на барања ги поддржува раните анализа и дизајн. Отстранувањето грешки и извршувањето тестови ја поддржуваат подоцнежната имплементација."
+      },
+      "options": [
+        {
+          "en": "Debug a memory error",
+          "mk": "Откривање грешка во меморијата"
+        },
+        {
+          "en": "Execute system tests",
+          "mk": "Извршување системски тестови"
+        },
+        {
+          "en": "Check a requirements model",
+          "mk": "Проверка на модел на барања"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "late",
+      "section": "economics",
+      "pages": "46–50",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why can a correction after release cost more than clarifying the same requirement early?",
+        "mk": "Зошто поправка по испораката може да чини повеќе од рано појаснување на истото барање?"
+      },
+      "answer": {
+        "en": "A late change affects existing code, integrations, data, tests and deployed users. Each dependency adds rework and verification.",
+        "mk": "Доцната промена влијае врз постојниот код, интеграциите, податоците, тестовите и корисниците на испорачаниот систем. Секоја зависност бара доработка и проверка."
+      }
+    },
+    {
+      "id": "customer",
+      "section": "requirements",
+      "pages": "55–58",
+      "origin": "authored",
+      "prompt": {
+        "en": "Who normally owns the specification for a generic market product?",
+        "mk": "Кој обично е одговорен за спецификацијата на општ пазарен производ?"
+      },
+      "answer": {
+        "en": "The developing organization owns it and uses evidence from many potential customers to decide which features to build.",
+        "mk": "Организацијата што го развива производот одлучува кои функции ќе ги изработи врз основа на сознанија од повеќе потенцијални клиенти."
+      },
+      "options": [
+        {
+          "en": "The product supplier",
+          "mk": "Производителот"
+        },
+        {
+          "en": "The first buyer alone",
+          "mk": "Само првиот купувач"
+        },
+        {
+          "en": "Every buyer separately by contract",
+          "mk": "Секој купувач одделно со договор"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "stakeholders",
+      "section": "requirements",
+      "pages": "59–60",
+      "origin": "authored",
+      "prompt": {
+        "en": "A hospital changes its session timeout. What should the team trace and negotiate?",
+        "mk": "Болница го менува времето до автоматска одјава. Што треба да се проследи и договори?"
+      },
+      "answer": {
+        "en": "Trace security and clinical workflow requirements to the design and tests. Negotiate access speed and protection with the stakeholders and record the authorized decision.",
+        "mk": "Поврзете ги барањата за безбедност и клиничкиот тек со дизајнот и тестовите. Договорете го односот меѓу брз пристап и заштита со засегнатите страни и запишете ја одобрената одлука."
+      }
+    },
+    {
+      "id": "suitability",
+      "section": "systems",
+      "pages": "61–69",
+      "origin": "authored",
+      "prompt": {
+        "en": "Give one reason why a payroll batch and an embedded controller need different validation strategies.",
+        "mk": "Зошто сериска обработка на плати и вграден контролер бараат различни стратегии за валидација?"
+      },
+      "answer": {
+        "en": "Payroll needs correct outputs for many records. The controller must respond correctly within physical timing limits, so hardware interaction and timing are central to validation.",
+        "mk": "За платите се проверува точен излез за многу записи. Контролерот мора правилно да реагира во физички временски граници, па интеракцијата со хардверот и времето се клучни за валидација."
+      }
+    },
+    {
+      "id": "release",
+      "section": "ethics",
+      "pages": "70–79",
+      "origin": "authored",
+      "prompt": {
+        "en": "A required safety test is unfinished on release day. What professional responsibilities apply?",
+        "mk": "На денот на испорака не е завршен задолжителен безбедносен тест. Кои професионални обврски важат?"
+      },
+      "answer": {
+        "en": "Protect the public interest, report the missing evidence honestly, document the risk and involve the responsible decision-makers before release.",
+        "mk": "Заштитете го јавниот интерес, искрено пријавете кои докази недостигаат, документирајте го ризикот и вклучете ги одговорните за одлуката пред испорака."
+      }
+    },
+    {
+      "id": "units",
+      "section": "failures",
+      "pages": "83–84",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which check directly addresses the Mars Climate Orbiter interface failure?",
+        "mk": "Која проверка директно се однесува на проблемот со интерфејсот кај Mars Climate Orbiter?"
+      },
+      "answer": {
+        "en": "Specify physical units at both ends and verify the exchange with known values. The same numeric type can represent incompatible units.",
+        "mk": "Задајте ги мерните единици на двата краја и проверете ја размената со познати вредности. Истиот бројчен тип може да претставува различни единици."
+      },
+      "options": [
+        {
+          "en": "Measure source code length",
+          "mk": "Мерење на должината на кодот"
+        },
+        {
+          "en": "Validate units across the interface",
+          "mk": "Проверка на мерните единици на интерфејсот"
+        },
+        {
+          "en": "Compare screen layouts",
+          "mk": "Споредба на распоредот на екранот"
+        }
+      ],
+      "correct": 1
+    }
+  ]
+}

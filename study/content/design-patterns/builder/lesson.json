@@ -1,0 +1,154 @@
+{
+  "id": "builder",
+  "title": {
+    "en": "Builder",
+    "mk": "Builder — градител"
+  },
+  "description": {
+    "en": "Separate a construction sequence from the representation it produces.",
+    "mk": "Одвојте го редоследот на градење од претставата на готовиот производ."
+  },
+  "source": "SDS26-02-4.Creational Patterns-Builder.pdf",
+  "pages": 31,
+  "sections": [
+    {
+      "id": "problem",
+      "pages": "1–7"
+    },
+    {
+      "id": "roles",
+      "pages": "8–17"
+    },
+    {
+      "id": "pizza",
+      "pages": "18–31"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "director",
+      "term": {
+        "en": "Director",
+        "mk": "Директор"
+      },
+      "definition": {
+        "en": "An optional participant that performs a reusable sequence of builder steps.",
+        "mk": "Незадолжителен учесник што спроведува повторно употреблива низа од чекори на градителот."
+      }
+    },
+    {
+      "id": "fluent",
+      "term": {
+        "en": "Fluent interface",
+        "mk": "Интерфејс со верижење"
+      },
+      "definition": {
+        "en": "An API whose operations can be chained to express a sequence of choices.",
+        "mk": "API чии операции може да се поврзат во низа за да се изразат последователни избори."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "pizza",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.net.http/java/net/http/HttpRequest.Builder.html",
+      "language": "en",
+      "title": {
+        "en": "Java HTTP request builder",
+        "mk": "Градител на HTTP-барања во Java"
+      },
+      "description": {
+        "en": "Follow the example from the first configuration call through build and identify the returned product.",
+        "mk": "Проследете го примерот од првиот повик за конфигурација до build и утврдете кој производ се враќа."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "recipe",
+      "section": "roles",
+      "pages": "8–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "In the pizza example, who decides the order of construction steps?",
+        "mk": "Кој го определува редоследот на градење во примерот со пица?"
+      },
+      "answer": {
+        "en": "The waiter is the director and calls the builder steps in order.",
+        "mk": "Келнерот е директорот и ги повикува чекорите на градителот по ред."
+      },
+      "options": [
+        {
+          "en": "The pizza",
+          "mk": "Пицата"
+        },
+        {
+          "en": "The ingredient fields",
+          "mk": "Полињата за состојки"
+        },
+        {
+          "en": "The waiter",
+          "mk": "Келнерот"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "variation",
+      "section": "roles",
+      "pages": "12–17",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why can two builders used by one director return products of unrelated types?",
+        "mk": "Зошто два градители со ист директор може да вратат производи од различни типови?"
+      },
+      "answer": {
+        "en": "The director relies on shared construction steps. Each concrete builder owns its representation and can expose an appropriate result operation.",
+        "mk": "Директорот зависи од заедничките чекори за градење. Секој конкретен градител ја чува својата претстава и може да понуди соодветна операција за резултатот."
+      }
+    },
+    {
+      "id": "reset",
+      "section": "pizza",
+      "pages": "19–26",
+      "origin": "authored",
+      "prompt": {
+        "en": "A second pizza inherits toppings from the first. Which responsibility was missed?",
+        "mk": "Втората пица ги задржала додатоците од првата. Која одговорност е пропуштена?"
+      },
+      "answer": {
+        "en": "Start a fresh product for each order or reset the intermediate construction state before taking new steps.",
+        "mk": "Започнете нов производ за секоја нарачка или исчистете ја меѓусостојбата пред новите чекори."
+      }
+    },
+    {
+      "id": "choose",
+      "section": "problem",
+      "pages": "4–7",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which change most strongly motivates Builder?",
+        "mk": "Која промена најсилно ја оправдува примената на Builder?"
+      },
+      "answer": {
+        "en": "Complex products can share an assembly sequence while builders choose different representations.",
+        "mk": "Сложени производи може да ја споделат постапката за составување, додека градителите одбираат различни претстави."
+      },
+      "options": [
+        {
+          "en": "Several representations share construction steps",
+          "mk": "Повеќе претстави делат чекори за градење"
+        },
+        {
+          "en": "Only one instance may exist",
+          "mk": "Дозволена е само една инстанција"
+        },
+        {
+          "en": "Every client needs the same static constant",
+          "mk": "На секој клиент му треба иста статичка константа"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

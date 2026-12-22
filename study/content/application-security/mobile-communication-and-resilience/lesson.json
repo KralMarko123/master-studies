@@ -1,0 +1,185 @@
+{
+  "id": "mobile-communication-and-resilience",
+  "source": "L09_Mobile_Communication_Testing_and_Resilience.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Mobile communication, testing and resilience",
+    "mk": "Мобилна комуникација, тестирање и отпорност"
+  },
+  "description": {
+    "en": "Set trust boundaries for network traffic, links and sign-in. Connect mobile security requirements to review evidence.",
+    "mk": "Постави граници на доверба за мрежниот сообраќај, врските и најавата. Поврзи ги безбедносните барања со докази од прегледот."
+  },
+  "sections": [
+    {
+      "id": "transport",
+      "pages": "4–10"
+    },
+    {
+      "id": "entry-points",
+      "pages": "11–16"
+    },
+    {
+      "id": "shipped-code",
+      "pages": "17–21"
+    },
+    {
+      "id": "evidence",
+      "pages": "22–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pinning",
+      "term": {
+        "en": "Public-key pinning",
+        "mk": "Врзување за јавен клуч"
+      },
+      "definition": {
+        "en": "An extra trust constraint that requires an expected public key in the validated certificate chain.",
+        "mk": "Дополнителна проверка што бара очекуван јавен клуч во потврдениот синџир на сертификати."
+      }
+    },
+    {
+      "id": "verified-link",
+      "term": {
+        "en": "Verified app link",
+        "mk": "Потврдена врска до апликација"
+      },
+      "definition": {
+        "en": "A web link routed to an app after the platform checks the association published by the domain owner.",
+        "mk": "Веб-врска што платформата ја насочува кон апликација откако ќе ја провери поврзаноста објавена од сопственикот на доменот."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "transport",
+      "url": "https://developer.android.com/privacy-and-security/security-config",
+      "language": "en",
+      "title": {
+        "en": "Android network security configuration",
+        "mk": "Мрежна безбедносна конфигурација на Android"
+      },
+      "description": {
+        "en": "Compare the general policy, domain policy and development-only configuration.",
+        "mk": "Спореди ги општата политика, политиката за домен и поставките наменети само за развој."
+      }
+    },
+    {
+      "section": "evidence",
+      "url": "https://mas.owasp.org/MASVS/",
+      "language": "en",
+      "title": {
+        "en": "OWASP mobile verification standard",
+        "mk": "Стандардот на OWASP за проверка на мобилни апликации"
+      },
+      "description": {
+        "en": "Find the network, platform and privacy control groups and map a finding to its objective.",
+        "mk": "Пронајди ги групите за мрежа, платформа и приватност и поврзи го наодот со соодветната цел."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "pin-plan",
+      "section": "transport",
+      "pages": "9–10",
+      "origin": "authored",
+      "prompt": {
+        "en": "What makes pinning an availability decision as well as a trust decision?",
+        "mk": "Зошто врзувањето за клуч е одлука и за достапноста и за довербата?"
+      },
+      "answer": {
+        "en": "Installed clients must still accept a legitimate replacement key. Plan backup pins, staged rotation and recovery before the old key expires or is retired.",
+        "mk": "Инсталираните клиенти мора да можат да прифатат легитимен заменски клуч. Планирај резервни отпечатоци, постепена замена и обновување пред стариот клуч да истече или да се повлече."
+      }
+    },
+    {
+      "id": "link-association",
+      "section": "entry-points",
+      "pages": "12–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "What does a verified app link establish?",
+        "mk": "Што докажува потврдена врска до апликација?"
+      },
+      "answer": {
+        "en": "It establishes the domain-to-app association. The app still validates its inputs and obtains authorization for protected operations.",
+        "mk": "Ја докажува поврзаноста на доменот и апликацијата. Апликацијата ги проверува влезовите и бара овластување за заштитените операции."
+      },
+      "correct": 1,
+      "options": [
+        {
+          "en": "Permission to edit the linked record",
+          "mk": "Дозвола за измена на поврзаниот запис"
+        },
+        {
+          "en": "Association between domain and app",
+          "mk": "Поврзаност меѓу доменот и апликацијата"
+        },
+        {
+          "en": "The current user’s identity",
+          "mk": "Идентитетот на тековниот корисник"
+        }
+      ]
+    },
+    {
+      "id": "payment-confirm",
+      "section": "entry-points",
+      "pages": "15–16",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where should the final decision on a sensitive account change be made, and what should be checked?",
+        "mk": "Каде се носи конечната одлука за чувствителна промена на сметка и што се проверува?"
+      },
+      "answer": {
+        "en": "The backend validates token, audience, scope and rights to that account. Require fresh authentication or verify a fresh signed challenge when policy calls for step-up.",
+        "mk": "Серверот ги проверува токенот, примателот, опфатот и правата за сметката. Ако политиката бара дополнителна потврда, побарај нова најава или провери потпис на нов предизвик."
+      }
+    },
+    {
+      "id": "sdk-review",
+      "section": "shipped-code",
+      "pages": "18–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which evidence best supports the app’s privacy disclosure after adding an analytics SDK?",
+        "mk": "Кој доказ најдобро ја поткрепува изјавата за приватност по додавање библиотека за аналитика?"
+      },
+      "answer": {
+        "en": "Review the SDK and app configuration, actual data flows and purpose of collection. Include what the SDK collects with the app’s privileges.",
+        "mk": "Прегледај ги библиотеката, конфигурацијата, вистинските текови и намената на собирањето. Вклучи ги податоците што библиотеката ги собира со правата на апликацијата."
+      },
+      "correct": 2,
+      "options": [
+        {
+          "en": "The icon on the store page",
+          "mk": "Иконата во продавницата"
+        },
+        {
+          "en": "A smaller binary size",
+          "mk": "Помалата големина на апликацијата"
+        },
+        {
+          "en": "A verified inventory of collected and transmitted data",
+          "mk": "Потврден попис на собраните и испратените податоци"
+        }
+      ]
+    },
+    {
+      "id": "finding-close",
+      "section": "evidence",
+      "pages": "23–26, 28–30",
+      "origin": "authored",
+      "prompt": {
+        "en": "A review flags a broad network exception. What evidence would close the finding?",
+        "mk": "Прегледот открил премногу широк мрежен исклучок. Со кој доказ може да се затвори наодот?"
+      },
+      "answer": {
+        "en": "Identify the affected build and policy, explain the expected boundary, document the narrowed or removed exception and confirm in the corrected release that traffic obeys the intended policy.",
+        "mk": "Утврди ги засегнатото издание и политиката, објасни ја очекуваната граница, документирај го ограничувањето или отстранувањето на исклучокот и потврди дека исправеното издание ја почитува предвидената политика."
+      }
+    }
+  ]
+}

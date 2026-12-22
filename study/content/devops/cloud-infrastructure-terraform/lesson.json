@@ -1,0 +1,118 @@
+{
+  "id": "cloud-infrastructure-terraform",
+  "source": "Week 3 – Cloud Infrastructure Terraform.pdf",
+  "pages": 56,
+  "title": {
+    "en": "Cloud Infrastructure and Terraform",
+    "mk": "Облачна инфраструктура и Terraform"
+  },
+  "description": {
+    "en": "Plan infrastructure, review state changes and operate a managed cluster.",
+    "mk": "Планирајте инфраструктура, прегледајте промени на состојбата и управувајте со кластер."
+  },
+  "sections": [
+    {
+      "id": "cloud",
+      "pages": "4–15"
+    },
+    {
+      "id": "state",
+      "pages": "16–25"
+    },
+    {
+      "id": "reuse",
+      "pages": "26–41"
+    },
+    {
+      "id": "operate",
+      "pages": "42–56"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "state",
+      "term": {
+        "en": "Terraform state",
+        "mk": "Состојба во Terraform"
+      },
+      "definition": {
+        "en": "A record associating resource addresses in configuration with the real objects Terraform manages.",
+        "mk": "Евиденција што ги поврзува адресите на ресурсите во конфигурацијата со вистинските управувани објекти."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "state",
+      "url": "https://developer.hashicorp.com/terraform/language/state",
+      "language": "en",
+      "title": {
+        "en": "Terraform state documentation",
+        "mk": "Документација за состојбата во Terraform"
+      },
+      "description": {
+        "en": "Follow the mapping from a resource address to a remote object.",
+        "mk": "Проследете ја врската од адреса на ресурс до оддалечен објект."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "locking",
+      "section": "state",
+      "pages": "24–25",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why enable locking on shared state?",
+        "mk": "Зошто се вклучува заклучување на споделената состојба?"
+      },
+      "answer": {
+        "en": "It prevents concurrent writers from changing the same state simultaneously.",
+        "mk": "Спречува истовремени операции да ја менуваат истата состојба."
+      },
+      "options": [
+        {
+          "en": "To reduce cloud prices",
+          "mk": "За намалување на облачните цени"
+        },
+        {
+          "en": "To coordinate writes",
+          "mk": "За координација на запишувањето"
+        },
+        {
+          "en": "To select a region",
+          "mk": "За избор на регион"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "import",
+      "section": "reuse",
+      "pages": "37–38",
+      "origin": "authored",
+      "prompt": {
+        "en": "How would you adopt a manually provisioned network without creating a duplicate?",
+        "mk": "Како би презеле рачно создадена мрежа без да создадете дупликат?"
+      },
+      "answer": {
+        "en": "Describe the network, import its existing identity at the resource address and review the plan for unintended changes.",
+        "mk": "Опишете ја мрежата, увезете го постојниот идентитет на адресата на ресурсот и проверете дали планот содржи несакани промени."
+      }
+    },
+    {
+      "id": "cost",
+      "section": "operate",
+      "pages": "47–48",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why can a test cluster with no application traffic still incur costs?",
+        "mk": "Зошто тест-кластер без апликациски сообраќај сепак може да создава трошоци?"
+      },
+      "answer": {
+        "en": "Provisioned nodes, storage and networking may still be billable. Review retained resources and assign cleanup ownership.",
+        "mk": "Обезбедени јазли, складирање и мрежни ресурси сè уште може да се наплаќаат. Проверете што останало и одредете одговорно лице за отстранувањето."
+      }
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "id": "application-lifecycle-management",
+  "title": {
+    "en": "Application Lifecycle Management",
+    "mk": "Управување со животниот циклус на апликациите"
+  },
+  "description": {
+    "en": "Follow an application from a business idea to retirement. Study software evolution, delivery trade-offs and evidence about AI-assisted development.",
+    "mk": "Проследи го патот на една апликација од деловна идеја до повлекување од употреба. Проучи ги еволуцијата на софтверот, одлуките при испорака и сознанијата за развој со ВИ."
+  },
+  "source": "SDLCM26-02.ALM.pdf",
+  "pages": 49,
+  "sections": [
+    {
+      "id": "evolution",
+      "pages": "2–11"
+    },
+    {
+      "id": "process",
+      "pages": "12–20"
+    },
+    {
+      "id": "lifecycle",
+      "pages": "21–30"
+    },
+    {
+      "id": "value",
+      "pages": "31–38"
+    },
+    {
+      "id": "management",
+      "pages": "39, 41–42"
+    },
+    {
+      "id": "ai-evidence",
+      "pages": "40, 43–48"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "e-system",
+      "term": {
+        "en": "E-type program",
+        "mk": "Програма од тип E"
+      },
+      "definition": {
+        "en": "Software whose requirements evolve through its interaction with its operating environment and users.",
+        "mk": "Софтвер чии барања се менуваат поради неговото заемно дејство со работната средина и корисниците."
+      }
+    },
+    {
+      "id": "code-and-fix",
+      "term": {
+        "en": "Code-and-fix",
+        "mk": "Кодирај и поправај"
+      },
+      "definition": {
+        "en": "An approach that starts coding immediately and reacts to defects or requests as they appear, with little prior planning or design.",
+        "mk": "Пристап во кој кодирањето започнува веднаш, со малку претходно планирање и дизајнирање, а на дефектите и барањата се реагира кога ќе се појават."
+      }
+    },
+    {
+      "id": "alm",
+      "term": {
+        "en": "Application lifecycle management (ALM)",
+        "mk": "Управување со животниот циклус на апликацијата (ALM)"
+      },
+      "definition": {
+        "en": "Coordination of governance, development and maintenance from the initial application idea through retirement.",
+        "mk": "Усогласување на управувањето, развојот и одржувањето од првичната идеја за апликацијата до нејзиното повлекување од употреба."
+      }
+    },
+    {
+      "id": "sdlc",
+      "term": {
+        "en": "Software development life cycle (SDLC)",
+        "mk": "Животен циклус на развој на софтвер (SDLC)"
+      },
+      "definition": {
+        "en": "The activities used to plan, analyze, design, implement, test and deliver software. Some usages also include maintenance.",
+        "mk": "Активностите за планирање, анализа, дизајн, изработка, тестирање и испорака на софтвер. Во некои толкувања се вклучува и одржувањето."
+      }
+    },
+    {
+      "id": "devops",
+      "term": {
+        "en": "DevOps",
+        "mk": "DevOps"
+      },
+      "definition": {
+        "en": "A way for development and operations to share responsibility, automate delivery and use operational feedback to improve end-user outcomes.",
+        "mk": "Начин на работа во кој развојниот и оперативниот тим ја споделуваат одговорноста, ја автоматизираат испораката и користат сознанија од продукција за да ја подобрат услугата за корисниците."
+      }
+    },
+    {
+      "id": "business-rule",
+      "term": {
+        "en": "Business rule",
+        "mk": "Деловно правило"
+      },
+      "definition": {
+        "en": "An organizational definition, obligation or constraint that governs how decisions are made or work is carried out.",
+        "mk": "Организациска дефиниција, обврска или ограничување што одредува како се носат одлуки или како се извршува работата."
+      }
+    },
+    {
+      "id": "drift",
+      "term": {
+        "en": "Data drift and concept drift",
+        "mk": "Промена на податоците и на зависноста што се моделира"
+      },
+      "definition": {
+        "en": "Data drift changes the distribution of inputs seen by a model. Concept drift changes the relationship between those inputs and the target outcome.",
+        "mk": "Кај data drift се менува распределбата на влезните податоци. Кај concept drift се менува зависноста меѓу влезните податоци и исходот што моделот го предвидува."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "lifecycle",
+      "url": "https://learn.microsoft.com/en-us/power-platform/alm/overview-alm",
+      "language": "en",
+      "title": {
+        "en": "The application lifecycle in practice",
+        "mk": "Животниот циклус на апликацијата во практика"
+      },
+      "description": {
+        "en": "Follow the lifecycle diagram and find where operation and monitoring feed the next planning decision.",
+        "mk": "Проследи го дијаграмот и одреди каде работењето и следењето на апликацијата влијаат врз следната одлука за планирање."
+      }
+    },
+    {
+      "section": "ai-evidence",
+      "url": "https://arxiv.org/abs/2302.06590",
+      "language": "en",
+      "title": {
+        "en": "The controlled coding experiment",
+        "mk": "Контролираниот експеримент со програмирање"
+      },
+      "description": {
+        "en": "Check the assigned task and comparison group before interpreting the reported speed gain.",
+        "mk": "Провери ги зададената задача и споредбената група пред да го протолкуваш пријавеното забрзување."
+      }
+    },
+    {
+      "section": "ai-evidence",
+      "url": "https://dora.dev/research/2024/dora-report/",
+      "language": "en",
+      "title": {
+        "en": "DORA’s 2024 delivery research",
+        "mk": "Истражувањето на DORA за испораката во 2024 година"
+      },
+      "description": {
+        "en": "Compare individual developer experience with measures of team delivery stability and throughput.",
+        "mk": "Спореди го искуството на поединечниот програмер со мерките за стабилноста и пропусноста на тимската испорака."
+      }
+    },
+    {
+      "section": "ai-evidence",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "language": "en",
+      "title": {
+        "en": "NIST AI Risk Management Framework",
+        "mk": "Рамката на NIST за управување со ризиците од ВИ"
+      },
+      "description": {
+        "en": "Use the framework to connect decisions about acceptable use with ongoing measurement and risk management.",
+        "mk": "Поврзи ги одлуките за дозволена употреба со континуираното мерење и управувањето со ризикот."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "inventory-evolution",
+      "section": "evolution",
+      "pages": "8–9",
+      "origin": "authored",
+      "prompt": {
+        "en": "A stock system enables a business to add warehouses, creating demand for transfer tracking. Which classification best explains the new requirement?",
+        "mk": "Системот за залихи ѝ овозможува на фирмата да отвори нови магацини, па станува потребно следење на преносите. Која категорија најдобро го објаснува новото барање?"
+      },
+      "answer": {
+        "en": "The software changed the organization, which in turn changed what the software must do. This feedback characterizes E-type programs.",
+        "mk": "Софтверот ја променил организацијата, а организацијата потоа добила нови барања за софтверот. Оваа повратна врска е карактеристична за типот E."
+      },
+      "options": [
+        {
+          "en": "S-program",
+          "mk": "Програма од тип S"
+        },
+        {
+          "en": "P-program",
+          "mk": "Програма од тип P"
+        },
+        {
+          "en": "E-program",
+          "mk": "Програма од тип E"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "fixed-and-heuristic",
+      "section": "evolution",
+      "pages": "5–7",
+      "origin": "authored",
+      "prompt": {
+        "en": "Compare how you judge a sorting routine and a chess engine that selects moves.",
+        "mk": "Спореди како се оценуваат алгоритам за сортирање и шаховска програма што избира потези."
+      },
+      "answer": {
+        "en": "For sorting there is a precise condition to check, such as preserving all elements and arranging them in order. Legal moves are checkable too, but a chess engine's choice among them is judged by the quality of its heuristic strategy.",
+        "mk": "За сортирањето има прецизен услов, на пример сите елементи да се зачуваат и да се подредат. И дозволеноста на потегот може да се провери, но изборот меѓу дозволените потези се цени според квалитетот на хеуристичката стратегија."
+      }
+    },
+    {
+      "id": "laws-of-evolution",
+      "section": "evolution",
+      "pages": "10–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "How do increasing complexity and conservation of familiarity influence the size of a release?",
+        "mk": "Како растечката сложеност и зачувувањето на познавањето на системот влијаат врз обемот на изданието?"
+      },
+      "answer": {
+        "en": "Each addition can make interactions harder to understand unless the team simplifies the design. A release also needs to stay small enough for maintainers and users to master its changed behavior.",
+        "mk": "Секоја доработка може да ги усложни заемните дејства ако тимот не го поедноставува дизајнот. Изданието треба да биде доволно мало за одржувачите и корисниците да ги совладаат промените во однесувањето."
+      }
+    },
+    {
+      "id": "process-cost",
+      "section": "process",
+      "pages": "13–20",
+      "origin": "authored",
+      "prompt": {
+        "en": "A prototype initially advances quickly. Why can the same code-and-fix approach slow delivery when several teams join?",
+        "mk": "Прототипот напредува брзо на почеток. Зошто пристапот „кодирај и поправај“ може да ја забави испораката кога ќе се приклучат повеќе тимови?"
+      },
+      "answer": {
+        "en": "Unclear scope and handoffs allow incompatible choices to accumulate. Rework and coordination consume increasing effort. Early agreements about interfaces, ownership and checks reduce late thrashing.",
+        "mk": "Нејасниот опфат и недоговореното предавање на работата дозволуваат да се натрупаат неусогласени решенија. Повторната работа и координацијата одземаат сè повеќе труд. Раните договори за интерфејсите, одговорноста и проверките ги намалуваат доцните поправки."
+      }
+    },
+    {
+      "id": "retire-app",
+      "section": "lifecycle",
+      "pages": "22–30",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which decision most clearly illustrates the full scope of ALM?",
+        "mk": "Која одлука најјасно го покажува целосниот опфат на ALM?"
+      },
+      "answer": {
+        "en": "ALM follows an application throughout its useful life. Decisions about investment, continuing support and retirement involve both business and technical stakeholders.",
+        "mk": "ALM ја следи апликацијата низ целиот период на употреба. Во одлуките за вложување, понатамошна поддршка и повлекување учествуваат и деловни и технички засегнати страни."
+      },
+      "options": [
+        {
+          "en": "Choosing an algorithm for one feature",
+          "mk": "Избор на алгоритам за една функција"
+        },
+        {
+          "en": "Deciding whether continued support justifies investment or the application should be retired",
+          "mk": "Одлука дали понатамошната поддршка го оправдува вложувањето или апликацијата треба да се повлече"
+        },
+        {
+          "en": "Choosing a unit-test framework",
+          "mk": "Избор на рамка за единечно тестирање"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "value-delivery",
+      "section": "lifecycle",
+      "pages": "24–30",
+      "origin": "authored",
+      "prompt": {
+        "en": "A feature passes all tests but stays in staging for a month. What DevOps issue does this expose?",
+        "mk": "Функција ги поминува сите тестови, но останува во претпродукција еден месец. На кој проблем со DevOps укажува ова?"
+      },
+      "answer": {
+        "en": "The release path fails to deliver value to end users. Development and operations should examine the handoff, approval or deployment constraint together and verify the change works in production.",
+        "mk": "Процесот на испорака не им носи корист на крајните корисници. Развојниот и оперативниот тим заедно треба да ги проверат предавањето, одобрувањето или поставувањето и да потврдат дека промената работи во продукција."
+      }
+    },
+    {
+      "id": "approval-rule",
+      "section": "value",
+      "pages": "31–34",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which item is a business rule in a purchasing system?",
+        "mk": "Што е деловно правило во систем за набавки?"
+      },
+      "answer": {
+        "en": "An approval threshold constrains which actions are permitted. The amount is information, while receiving and routing an order is a process.",
+        "mk": "Прагот за одобрување ограничува кои дејства се дозволени. Износот е информација, а примањето и проследувањето на нарачката се процес."
+      },
+      "options": [
+        {
+          "en": "Orders above the threshold require a second approval",
+          "mk": "За нарачките над прагот е потребно второ одобрение"
+        },
+        {
+          "en": "The amount on yesterday’s order",
+          "mk": "Износот на вчерашната нарачка"
+        },
+        {
+          "en": "Receiving and routing an order",
+          "mk": "Примање и проследување на нарачката"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "success-criteria",
+      "section": "value",
+      "pages": "35–38",
+      "origin": "authored",
+      "prompt": {
+        "en": "An application ships on time and under budget. What additional evidence would show that the project met its goal?",
+        "mk": "Апликацијата е испорачана навреме и со помал трошок од планираниот. Кој дополнителен доказ би покажал дека проектот ја остварил целта?"
+      },
+      "answer": {
+        "en": "Measure the intended change for the customer, such as fewer transfer errors or shorter order processing time. Schedule and cost describe delivery constraints. Customer outcomes show whether the application was worth delivering.",
+        "mk": "Измери ја очекуваната промена за клиентот, на пример помал број погрешни преноси или пократко време за обработка на нарачка. Рокот и трошокот ги опишуваат ограничувањата на испораката. Резултатите за клиентот ја покажуваат нејзината вредност."
+      }
+    },
+    {
+      "id": "test-cycle",
+      "section": "management",
+      "pages": "41",
+      "origin": "authored",
+      "prompt": {
+        "en": "A team plans test cases, executes them and analyzes failures. Which lifecycle describes this work most precisely?",
+        "mk": "Тим подготвува тест-случаи, ги извршува и ги анализира неуспесите. Кој животен циклус најпрецизно ја опишува работата?"
+      },
+      "answer": {
+        "en": "The STLC concentrates on planning, designing, running and evaluating tests within the broader development process.",
+        "mk": "STLC се однесува на планирањето, дизајнирањето, извршувањето и оценувањето на тестовите во поширокиот развоен процес."
+      },
+      "options": [
+        {
+          "en": "PDLC",
+          "mk": "PDLC"
+        },
+        {
+          "en": "ALM",
+          "mk": "ALM"
+        },
+        {
+          "en": "STLC",
+          "mk": "STLC"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "ai-task-inference",
+      "section": "ai-evidence",
+      "pages": "40, 43–46",
+      "origin": "authored",
+      "prompt": {
+        "en": "An assistant reduced the time to implement a small HTTP server. What can the team conclude from this result alone?",
+        "mk": "Асистент го скратил времето за изработка на мал HTTP-сервер. Што може да заклучи тимот само од овој резултат?"
+      },
+      "answer": {
+        "en": "Task-level evidence supports a claim about performance under the tested conditions. Delivery stability, maintenance effort and production performance require their own evidence.",
+        "mk": "Доказот на ниво на задача поддржува заклучок за испитаните услови. За стабилноста на испораката, трудот за одржување и работата во продукција се потребни посебни докази."
+      },
+      "options": [
+        {
+          "en": "All future releases will reach users faster",
+          "mk": "Сите идни изданија побрзо ќе стигнуваат до корисниците"
+        },
+        {
+          "en": "The measured task was completed more quickly in the experiment",
+          "mk": "Мерената задача била завршена побрзо во експериментот"
+        },
+        {
+          "en": "The code is secure in every deployment",
+          "mk": "Кодот е безбеден при секое поставување"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "ai-controls",
+      "section": "ai-evidence",
+      "pages": "39–40",
+      "origin": "authored",
+      "prompt": {
+        "en": "Give one governance, one engineering and one delivery control for an AI-assisted change.",
+        "mk": "Наведи по една управувачка, инженерска и испорачна контрола за промена изработена со ВИ."
+      },
+      "answer": {
+        "en": "Governance assigns a responsible owner and defines what data the tool may access. Engineering checks a small change against specific acceptance criteria. Delivery requires passing automated checks and human review before release.",
+        "mk": "При управувањето се назначува одговорно лице и се одредува со кои податоци смее да работи алатката. При инженерската работа мала промена се проверува според конкретни критериуми за прифаќање. Пред испораката се бараат успешни автоматски проверки и човечки преглед."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "software-lifecycle",
+  "title": {
+    "en": "Software Development Life Cycle Management",
+    "mk": "Управување со животниот циклус на софтверот"
+  },
+  "overview": {
+    "en": "The course connects writing code with managing a team that specifies, models, builds, tests and maintains a large system. It covers lifecycle models, agile methods, requirements, design, operations, governance, estimation and process automation (Technical Introduction, PDF pp. 2–4).\n\nAssessment in the supplied course introduction combines a written exam (30–40%) with a documented application project and a mandatory presentation (60–70%). About one third of the exam questions are multiple choice and two thirds require a written response (p. 12).\n\nStart with Sommerville’s Software Engineering or Pressman and Maxim’s Software Engineering: A Practitioner’s Approach. For lifecycle management, see Rossberg or Aiello and Sachs. Moodle carries course announcements, slides and results (pp. 5–11, 13).",
+    "mk": "Предметот го поврзува пишувањето код со раководењето тим кој специфицира, моделира, изработува, тестира и одржува голем систем. Темите опфаќаат модели на животен циклус, агилни методи, барања, дизајн, операции, управување, процена на трошоци и автоматизација на процесите (Технички вовед, стр. 2–4 во PDF).\n\nСпоред приложениот вовед, писмениот испит носи 30–40%, а проектот со документација, изработена апликација и задолжителна презентација носи 60–70%. Околу една третина од испитните прашања се со избор на одговор, а две третини бараат писмен одговор (стр. 12).\n\nЗа почеток прочитајте го учебникот Software Engineering од Сомервил или Software Engineering: A Practitioner’s Approach од Пресман и Максим. За управување со животниот циклус погледнете ги Росберг или Ајело и Сакс. Објавите, материјалите и резултатите се достапни на Moodle (стр. 5–11, 13)."
+  }
+}

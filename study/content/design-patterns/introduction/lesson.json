@@ -1,0 +1,262 @@
+{
+  "id": "introduction",
+  "title": {
+    "en": "Introduction to Design Patterns",
+    "mk": "Вовед во дизајнерски шаблони"
+  },
+  "description": {
+    "en": "Read a pattern, trace its participants in MVC, and decide how an object-oriented design can accommodate change.",
+    "mk": "Прочитајте опис на шаблон, проследете ги учесниците во MVC и определете како објектно ориентираниот дизајн поддржува промени."
+  },
+  "source": "SDS26-01.DT.Introduction.pdf",
+  "pages": 89,
+  "sections": [
+    {
+      "id": "experience",
+      "pages": "1–19"
+    },
+    {
+      "id": "anatomy",
+      "pages": "20–30"
+    },
+    {
+      "id": "mvc",
+      "pages": "31–34"
+    },
+    {
+      "id": "catalog",
+      "pages": "35–46"
+    },
+    {
+      "id": "objects",
+      "pages": "47–65"
+    },
+    {
+      "id": "reuse",
+      "pages": "66–80"
+    },
+    {
+      "id": "change",
+      "pages": "81–89"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pattern",
+      "term": {
+        "en": "Design pattern",
+        "mk": "Дизајнерски шаблон"
+      },
+      "definition": {
+        "en": "A documented arrangement of roles and relationships that addresses a recurring design problem in a given context.",
+        "mk": "Документиран распоред на улоги и односи за решавање повторлив дизајнерски проблем во одреден контекст."
+      }
+    },
+    {
+      "id": "observer",
+      "term": {
+        "en": "Observer",
+        "mk": "Observer"
+      },
+      "definition": {
+        "en": "A notification arrangement in which dependents subscribe to changes in a subject through a common protocol.",
+        "mk": "Начин на известување при кој зависните објекти се пријавуваат за промени кај набљудуваниот објект преку заеднички протокол."
+      }
+    },
+    {
+      "id": "polymorphism",
+      "term": {
+        "en": "Polymorphism",
+        "mk": "Полиморфизам"
+      },
+      "definition": {
+        "en": "The ability of different receiver types to respond to the same operation through a shared interface.",
+        "mk": "Можноста различни типови примачи да одговорат на иста операција преку заеднички интерфејс."
+      }
+    },
+    {
+      "id": "delegation",
+      "term": {
+        "en": "Delegation",
+        "mk": "Делегирање"
+      },
+      "definition": {
+        "en": "A receiver asks another object to carry out part of its responsibility.",
+        "mk": "Примачот му препушта дел од својата одговорност на друг објект."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "experience",
+      "url": "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610",
+      "language": "en",
+      "title": {
+        "en": "The original Gang of Four catalog",
+        "mk": "Оригиналниот каталог на Gang of Four"
+      },
+      "description": {
+        "en": "Look at the publisher’s table of contents to locate the introduction, case study and three pattern groups.",
+        "mk": "Во содржината од издавачот пронајдете ги воведот, студијата на случај и трите групи шаблони."
+      }
+    },
+    {
+      "section": "objects",
+      "url": "https://docs.oracle.com/javase/tutorial/java/IandI/polymorphism.html",
+      "language": "en",
+      "title": {
+        "en": "Polymorphism in a Java example",
+        "mk": "Полиморфизам во пример со Java"
+      },
+      "description": {
+        "en": "Follow the Bicycle example and predict which implementation of printDescription each receiver executes.",
+        "mk": "Во примерот Bicycle предвидете која имплементација на printDescription ќе се изврши за секој примач."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "roles",
+      "section": "experience",
+      "pages": "4–6, 12–17",
+      "origin": "authored",
+      "prompt": {
+        "en": "What would two applications reuse if they adopted the same pattern in different languages?",
+        "mk": "Што би употребиле повторно две апликации што применуваат ист шаблон на различни јазици?"
+      },
+      "answer": {
+        "en": "They reuse the arrangement of responsibilities and collaborations for a recurring problem. Each application supplies its own classes and implementation.",
+        "mk": "Тие ја користат истата распределба на одговорности и соработка за повторлив проблем. Секоја апликација има свои класи и имплементација."
+      }
+    },
+    {
+      "id": "cost",
+      "section": "anatomy",
+      "pages": "22–28",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where should a catalog entry discuss an extra layer of indirection and its maintenance cost?",
+        "mk": "Каде во описот на шаблон треба да се разгледаат дополнителниот посреднички слој и трошокот за одржување?"
+      },
+      "answer": {
+        "en": "The consequences describe the costs as well as the benefits of applying the solution.",
+        "mk": "Последиците ги опфаќаат трошоците и придобивките од примената на решението."
+      },
+      "options": [
+        {
+          "en": "Name",
+          "mk": "Име"
+        },
+        {
+          "en": "Consequences",
+          "mk": "Последици"
+        },
+        {
+          "en": "Participants",
+          "mk": "Учесници"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "refresh",
+      "section": "mvc",
+      "pages": "31–34",
+      "origin": "authored",
+      "prompt": {
+        "en": "A chart and a table must refresh when a model changes. How does Observer avoid naming either view in the model?",
+        "mk": "Графикон и табела треба да се освежуваат при промена на моделот. Како Observer го избегнува именувањето на секој приказ во моделот?"
+      },
+      "answer": {
+        "en": "Each view subscribes through the observer interface. The model notifies its subscribers through that interface when the state changes.",
+        "mk": "Секој приказ се пријавува преку интерфејсот за набљудувачи. При промена моделот ги известува пријавените преку истиот интерфејс."
+      }
+    },
+    {
+      "id": "classification",
+      "section": "catalog",
+      "pages": "39–42",
+      "origin": "authored",
+      "prompt": {
+        "en": "A context delegates its algorithm to an interchangeable Strategy object. Which GoF category fits?",
+        "mk": "Контекстот му препушта алгоритам на заменлив Strategy-објект. Во која категорија на GoF припаѓа шаблонот?"
+      },
+      "answer": {
+        "en": "The purpose is behavioral and the scope is object, since collaborating instances determine the behavior.",
+        "mk": "Целта е однесување, а опсегот е објектен, бидејќи однесувањето го определуваат инстанции што соработуваат."
+      },
+      "options": [
+        {
+          "en": "Creational class",
+          "mk": "Креационен класен"
+        },
+        {
+          "en": "Structural object",
+          "mk": "Структурен објектен"
+        },
+        {
+          "en": "Behavioral object",
+          "mk": "Објектен шаблон на однесување"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "diagram",
+      "section": "objects",
+      "pages": "61–64",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which diagram would show whether a view sends a request before or after another object is created?",
+        "mk": "Кој дијаграм покажува дали приказот праќа барање пред или по создавањето друг објект?"
+      },
+      "answer": {
+        "en": "An interaction diagram shows the temporal ordering of requests and the point where an instance starts participating.",
+        "mk": "Дијаграм на интеракција го покажува временскиот редослед на барањата и моментот кога инстанцијата почнува да учествува."
+      },
+      "options": [
+        {
+          "en": "Interaction diagram",
+          "mk": "Дијаграм на интеракција"
+        },
+        {
+          "en": "Class diagram",
+          "mk": "Класен дијаграм"
+        },
+        {
+          "en": "Static object snapshot",
+          "mk": "Статичен приказ на објекти"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "window",
+      "section": "reuse",
+      "pages": "71–76",
+      "origin": "authored",
+      "prompt": {
+        "en": "How does a Window reuse a Rectangle’s area operation through delegation, and what does this choice cost?",
+        "mk": "Како Window ја користи операцијата за плоштина на Rectangle преку делегирање и што чини таквиот избор?"
+      },
+      "answer": {
+        "en": "Window holds a Rectangle and forwards the request. Its implementation can change collaborators independently, at the cost of another reference and call to trace.",
+        "mk": "Window чува Rectangle и му го препраќа барањето. Соработникот може да се менува независно, а при следење на извршувањето има дополнителна референца и повик."
+      }
+    },
+    {
+      "id": "flow",
+      "section": "change",
+      "pages": "83–87",
+      "origin": "authored",
+      "prompt": {
+        "en": "Who owns the main flow when a program uses a toolkit, and who owns it when the program extends a framework?",
+        "mk": "Кој го контролира главниот тек при употреба на toolkit, а кој кога програмата проширува framework?"
+      },
+      "answer": {
+        "en": "Application code calls a toolkit. A framework runs the common flow and calls application-defined extension points.",
+        "mk": "Апликацијата ги повикува компонентите од toolkit. Рамката го извршува заедничкиот тек и ги повикува проширувањата што ги дефинирала апликацијата."
+      }
+    }
+  ]
+}

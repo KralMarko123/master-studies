@@ -1,0 +1,158 @@
+{
+  "id": "composite",
+  "title": {
+    "en": "Composite",
+    "mk": "Composite — составен објект"
+  },
+  "description": {
+    "en": "Model a part–whole tree and trace one operation through its leaves and groups.",
+    "mk": "Моделирајте дрво дел–целина и проследете операција низ неговите листови и групи."
+  },
+  "source": "SDS-26.27-Composite.pdf",
+  "pages": 46,
+  "sections": [
+    {
+      "id": "tree",
+      "pages": "1–11"
+    },
+    {
+      "id": "aggregate",
+      "pages": "12–23"
+    },
+    {
+      "id": "constraints",
+      "pages": "24–30"
+    },
+    {
+      "id": "examples",
+      "pages": "31–46"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "leaf",
+      "term": {
+        "en": "Leaf",
+        "mk": "Лист"
+      },
+      "definition": {
+        "en": "A terminal participant implementing the component operation without children.",
+        "mk": "Краен учесник без деца што ја имплементира операцијата на компонентата."
+      }
+    },
+    {
+      "id": "composite",
+      "term": {
+        "en": "Composite node",
+        "mk": "Составен јазол"
+      },
+      "definition": {
+        "en": "A component containing other components and delegating appropriate operations to them.",
+        "mk": "Компонента која содржи други компоненти и им ги делегира соодветните операции."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "examples",
+      "url": "https://dom.spec.whatwg.org/#trees",
+      "language": "en",
+      "title": {
+        "en": "The DOM tree model",
+        "mk": "Моделот на DOM-дрво"
+      },
+      "description": {
+        "en": "Compare the standard’s definitions of parent, child and descendant with the lecture’s component hierarchy.",
+        "mk": "Споредете ги дефинициите за родител, дете и потомок со хиерархијата на компоненти од предавањето."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "base",
+      "section": "tree",
+      "pages": "2–4, 10–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "What naturally ends a recursive update in the lecture’s widget tree?",
+        "mk": "Што природно го завршува рекурзивното ажурирање во дрвото со елементи?"
+      },
+      "answer": {
+        "en": "A leaf performs its operation locally and has no children to update.",
+        "mk": "Листот ја извршува операцијата локално и нема деца што треба да ги ажурира."
+      },
+      "options": [
+        {
+          "en": "A leaf",
+          "mk": "Лист"
+        },
+        {
+          "en": "An explicit type test at the root",
+          "mk": "Експлицитна проверка на типот во коренот"
+        },
+        {
+          "en": "A second client loop for panels",
+          "mk": "Втора клиентска јамка за панели"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sum",
+      "section": "aggregate",
+      "pages": "15–18",
+      "origin": "authored",
+      "prompt": {
+        "en": "A folder contains a 12-byte file and a subfolder containing files of 4 and 9 bytes. Trace size().",
+        "mk": "Папка има датотека од 12 бајти и потпапка со датотеки од 4 и 9 бајти. Проследете го size()."
+      },
+      "answer": {
+        "en": "The leaves return 4 and 9, the subfolder returns 13, and the outer folder combines 12 and 13 to return 25 bytes.",
+        "mk": "Листовите враќаат 4 и 9, потпапката враќа 13, а надворешната папка ги собира 12 и 13 и враќа 25 бајти."
+      }
+    },
+    {
+      "id": "safe-edit",
+      "section": "constraints",
+      "pages": "27–30",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which interface design limits child insertion to components that can contain children?",
+        "mk": "Со кој дизајн на интерфејсот додавањето деца е ограничено на компоненти што ги поддржуваат?"
+      },
+      "answer": {
+        "en": "Expose the structural mutation operations on the container subtype and keep shared operations on Component.",
+        "mk": "Изложете ги операциите за промена на структурата на подтипот за контејнери, а заедничките операции задржете ги на Component."
+      },
+      "options": [
+        {
+          "en": "Give every leaf an empty add method",
+          "mk": "Празен метод add кај секој лист"
+        },
+        {
+          "en": "Expose add on the container subtype",
+          "mk": "Метод add на подтипот за контејнери"
+        },
+        {
+          "en": "Allow leaves to contain their parent",
+          "mk": "Листот да може да го содржи својот родител"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "identify",
+      "section": "examples",
+      "pages": "31–37, 41–45",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why can an organizational chart use one Employee class while still exhibiting Composite behavior?",
+        "mk": "Зошто организациска шема може да користи една класа Employee и сепак да има однесување на Composite?"
+      },
+      "answer": {
+        "en": "Every node can implement the same operation and delegate to its reports. A node with an empty reports list acts as a leaf.",
+        "mk": "Секој јазол може да ја има истата операција и да ја делегира до своите подредени. Јазол со празна листа на подредени има улога на лист."
+      }
+    }
+  ]
+}

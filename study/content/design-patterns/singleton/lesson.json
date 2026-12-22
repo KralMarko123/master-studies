@@ -1,0 +1,158 @@
+{
+  "id": "singleton",
+  "title": {
+    "en": "Singleton",
+    "mk": "Singleton — единствена инстанција"
+  },
+  "description": {
+    "en": "Evaluate uniqueness, lifetime, initialization and shared state in a singleton.",
+    "mk": "Проценете ги единственоста, животниот век, иницијализацијата и споделената состојба кај Singleton."
+  },
+  "source": "SDS26-02-5.Creational Patterns-Singleton.pdf",
+  "pages": 62,
+  "sections": [
+    {
+      "id": "identity",
+      "pages": "1–16"
+    },
+    {
+      "id": "lifetime",
+      "pages": "17–35"
+    },
+    {
+      "id": "concurrency",
+      "pages": "36–44, 52–60"
+    },
+    {
+      "id": "design",
+      "pages": "45–51, 61–62"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "singleton",
+      "term": {
+        "en": "Singleton",
+        "mk": "Singleton"
+      },
+      "definition": {
+        "en": "A design that controls creation of one instance within a specified scope and exposes an access point.",
+        "mk": "Дизајн што контролира создавање една инстанција во утврден опсег и обезбедува пристап до неа."
+      }
+    },
+    {
+      "id": "lazy",
+      "term": {
+        "en": "Lazy initialization",
+        "mk": "Одложена иницијализација"
+      },
+      "definition": {
+        "en": "Deferring object construction until a caller first needs it.",
+        "mk": "Одложување на создавањето на објектот до првата потреба од него."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "concurrency",
+      "url": "https://learn.microsoft.com/en-us/dotnet/framework/performance/lazy-initialization",
+      "language": "en",
+      "title": {
+        "en": "Lazy initialization in .NET",
+        "mk": "Одложена иницијализација во .NET"
+      },
+      "description": {
+        "en": "Compare the timing of construction and the thread-safety choices provided by Lazy<T>.",
+        "mk": "Споредете го моментот на создавање и опциите за безбедна работа со нишки кај Lazy<T>."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "alias",
+      "section": "identity",
+      "pages": "8–16",
+      "origin": "authored",
+      "prompt": {
+        "en": "Two clients call the same singleton accessor. Why can both observe one client’s update?",
+        "mk": "Два клиенти го повикуваат истиот пристапен метод. Зошто и двата ја гледаат измената од едниот?"
+      },
+      "answer": {
+        "en": "Both references identify the same instance and therefore reach the same state.",
+        "mk": "Двете референци ја означуваат истата инстанција и пристапуваат до истата состојба."
+      }
+    },
+    {
+      "id": "dispose",
+      "section": "lifetime",
+      "pages": "17–31",
+      "origin": "authored",
+      "prompt": {
+        "en": "What can happen if one client destroys a singleton while another retains a reference?",
+        "mk": "Што може да се случи ако еден клиент ја уништи инстанцијата додека друг чува референца?"
+      },
+      "answer": {
+        "en": "The second client retains a reference to an object whose lifetime has ended.",
+        "mk": "Вториот клиент задржува референца кон објект чиј животен век завршил."
+      },
+      "options": [
+        {
+          "en": "The reference starts owning a new copy",
+          "mk": "Референцата станува сопственик на нова копија"
+        },
+        {
+          "en": "The reference can become invalid",
+          "mk": "Референцата може да стане неважечка"
+        },
+        {
+          "en": "The constructor becomes public",
+          "mk": "Конструкторот станува јавен"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "race",
+      "section": "concurrency",
+      "pages": "36–44, 52–55",
+      "origin": "authored",
+      "prompt": {
+        "en": "Explain why two checks of an empty reference without synchronization cannot ensure uniqueness.",
+        "mk": "Зошто две проверки на празна референца без синхронизација не гарантираат единственост?"
+      },
+      "answer": {
+        "en": "Both threads may see the empty reference before either publishes a constructed object. Initialization and publication need an agreed synchronization mechanism.",
+        "mk": "Двете нишки може да ја видат празната референца пред некоја да го објави конструираниот објект. Потребна е синхронизација за иницијализацијата и објавувањето."
+      }
+    },
+    {
+      "id": "dependency",
+      "section": "design",
+      "pages": "61",
+      "origin": "authored",
+      "prompt": {
+        "en": "What design change makes a shared logger easier to replace in a test?",
+        "mk": "Со која измена полесно се заменува споделениот дневник при тестирање?"
+      },
+      "answer": {
+        "en": "Pass the logger explicitly so the test can supply its own implementation and state.",
+        "mk": "Предадете го дневникот експлицитно за тестот да може да обезбеди своја имплементација и состојба."
+      },
+      "options": [
+        {
+          "en": "Pass it as a dependency",
+          "mk": "Предавање како зависност"
+        },
+        {
+          "en": "Hide another global lookup",
+          "mk": "Додавање уште еден скриен глобален пристап"
+        },
+        {
+          "en": "Give every test the same mutable state",
+          "mk": "Делење иста променлива состојба меѓу сите тестови"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "authentication-and-sessions",
+  "source": "L05_Authentication_and_Session_Management.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Authentication and Session Management",
+    "mk": "Автентикација и управување со сесии"
+  },
+  "description": {
+    "en": "Follow a sign-in from proof of identity to session expiry, passkeys and recovery.",
+    "mk": "Проследете најава од докажување идентитет до истек на сесија, пристапни клучеви и обновување пристап."
+  },
+  "sections": [
+    {
+      "id": "identity",
+      "pages": "4–10"
+    },
+    {
+      "id": "sessions",
+      "pages": "11–16"
+    },
+    {
+      "id": "passkeys",
+      "pages": "17–21"
+    },
+    {
+      "id": "framework",
+      "pages": "22–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "bearer",
+      "term": {
+        "en": "Bearer credential",
+        "mk": "Акредитив на носителот"
+      },
+      "definition": {
+        "en": "A credential whose possession is sufficient for presentation to a service.",
+        "mk": "Акредитив за кој поседувањето е доволно за приложување пред сервисот."
+      }
+    },
+    {
+      "id": "passkey",
+      "term": {
+        "en": "Passkey",
+        "mk": "Пристапен клуч"
+      },
+      "definition": {
+        "en": "A public-key credential scoped to a relying party and used for sign-in.",
+        "mk": "Акредитив со јавен клуч, врзан за определен сервис и наменет за најава."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "identity",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "language": "en",
+      "title": {
+        "en": "NIST authentication guidance",
+        "mk": "Насоки за автентикација од NIST"
+      },
+      "description": {
+        "en": "Compare password verifier requirements, authentication factors and session requirements.",
+        "mk": "Споредете ги барањата за проверувачи на лозинки, фактори за автентикација и сесии."
+      }
+    },
+    {
+      "section": "passkeys",
+      "url": "https://www.w3.org/TR/webauthn-3/",
+      "language": "en",
+      "title": {
+        "en": "Web Authentication ceremonies",
+        "mk": "Постапки во Web Authentication"
+      },
+      "description": {
+        "en": "Identify the relying party, browser and authenticator in registration and authentication.",
+        "mk": "Пронајдете ги сервисот, прелистувачот и автентикаторот при регистрација и автентикација."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "salt",
+      "section": "identity",
+      "pages": "7–8",
+      "origin": "authored",
+      "prompt": {
+        "en": "What is the primary reason for a unique salt per stored password?",
+        "mk": "Која е главната причина за единствен salt за секоја зачувана лозинка?"
+      },
+      "answer": {
+        "en": "Equal passwords have different stored hashes. The password hashing function also needs an appropriate work factor.",
+        "mk": "Исти лозинки добиваат различни запишани хеш-вредности. Потребен е и соодветен работен фактор на функцијата за хеширање."
+      },
+      "options": [
+        {
+          "en": "Allow the site to recover plaintext",
+          "mk": "За сајтот да ја врати изворната лозинка"
+        },
+        {
+          "en": "Replace multi-factor authentication",
+          "mk": "За да се замени повеќефакторската автентикација"
+        },
+        {
+          "en": "Give equal passwords different hashes",
+          "mk": "За исти лозинки да имаат различни хеш-вредности"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "rotation",
+      "section": "sessions",
+      "pages": "12–14",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which action belongs at the transition from anonymous session to login?",
+        "mk": "Кое дејство припаѓа на преминот од анонимна во најавена сесија?"
+      },
+      "answer": {
+        "en": "Rotate the identifier and retire its old value to separate pre-login and authenticated sessions.",
+        "mk": "Обновете го идентификаторот и поништете ја старата вредност за да ги одделите анонимната и потврдената сесија."
+      },
+      "options": [
+        {
+          "en": "Issue a new session ID",
+          "mk": "Издајте нов сесиски идентификатор"
+        },
+        {
+          "en": "Publish the session ID in the URL",
+          "mk": "Ставете го сесискиот идентификатор во URL"
+        },
+        {
+          "en": "Remove the absolute timeout",
+          "mk": "Отстранете го крајното временско ограничување"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "recovery",
+      "section": "passkeys",
+      "pages": "19–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "How would you maintain assurance if a learner loses the only device holding a key?",
+        "mk": "Како би ја зачувале сигурноста ако студентот го изгуби единствениот уред со клуч?"
+      },
+      "answer": {
+        "en": "Arrange a separately registered authenticator or securely kept recovery codes in advance. Verify recovery through the established process and notify the owner.",
+        "mk": "Однапред обезбедете одделно регистриран автентикатор или безбедно чувани кодови. Потврдете го обновувањето според утврдената постапка и известете го сопственикот."
+      }
+    },
+    {
+      "id": "chain",
+      "section": "framework",
+      "pages": "23–25",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why place a dedicated API filter chain before a general chain in Spring Security?",
+        "mk": "Зошто посебниот синџир филтри за API се става пред општиот во Spring Security?"
+      },
+      "answer": {
+        "en": "The first matching chain processes the request. A general matcher placed first could prevent the intended API configuration from being selected.",
+        "mk": "Барањето го обработува првиот соодветен синџир. Општо правило поставено прво може да го спречи изборот на предвидената конфигурација за API."
+      }
+    }
+  ]
+}

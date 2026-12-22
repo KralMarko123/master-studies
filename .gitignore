@@ -1,0 +1,11 @@
+# Original teaching materials are local authoring inputs.
+materials/
+
+study/node_modules/
+study/dist/
+study/.openai/
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example

@@ -1,0 +1,114 @@
+{
+  "id": "template-method",
+  "title": {
+    "en": "Template Method",
+    "mk": "Template Method — шаблонски метод"
+  },
+  "description": {
+    "en": "Separate the invariant algorithm sequence from its customizable steps.",
+    "mk": "Одвојте ја непроменливата постапка од нејзините приспособливи чекори."
+  },
+  "source": "SDS26-04-1.BehavioralPatterns-TemplateMethod.pdf",
+  "pages": 34,
+  "sections": [
+    {
+      "id": "skeleton",
+      "pages": "1–10"
+    },
+    {
+      "id": "steps",
+      "pages": "11–20"
+    },
+    {
+      "id": "examples",
+      "pages": "21–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hook",
+      "term": {
+        "en": "Hook",
+        "mk": "Точка за проширување"
+      },
+      "definition": {
+        "en": "An overridable operation with default behavior called by a template.",
+        "mk": "Операција со стандардно однесување која шаблонот ја повикува, а поткласа може да ја предефинира."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "ownership",
+      "section": "skeleton",
+      "pages": "1–10",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where does the common opening sequence belong?",
+        "mk": "Каде припаѓа заедничката постапка за отворање?"
+      },
+      "answer": {
+        "en": "The base application defines the sequence and calls specialized operations.",
+        "mk": "Базната апликација ја дефинира постапката и ги повикува специјализираните операции."
+      },
+      "options": [
+        {
+          "en": "In each client",
+          "mk": "Кај секој клиент"
+        },
+        {
+          "en": "In the base application",
+          "mk": "Во базната апликација"
+        },
+        {
+          "en": "In a global registry",
+          "mk": "Во глобален регистар"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "optional",
+      "section": "steps",
+      "pages": "11–20",
+      "origin": "authored",
+      "prompt": {
+        "en": "What distinguishes a hook from a required primitive operation?",
+        "mk": "По што се разликува точка за проширување од задолжителна примитивна операција?"
+      },
+      "answer": {
+        "en": "A hook already has a usable default. A concrete subclass must implement a required abstract primitive.",
+        "mk": "Точката за проширување веќе има стандардно однесување. Конкретната поткласа мора да ја реализира задолжителната апстрактна операција."
+      }
+    },
+    {
+      "id": "turn",
+      "section": "examples",
+      "pages": "21–34",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can the game loop stay shared when games end under different conditions?",
+        "mk": "Како јамката останува заедничка кога игрите имаат различни услови за крај?"
+      },
+      "answer": {
+        "en": "The template queries a game-specific termination operation after turns. Each subclass implements that operation.",
+        "mk": "Шаблонот по потезите повикува операција за проверка на крајот. Секоја поткласа ја реализира за својата игра."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "examples",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/AbstractList.html",
+      "language": "en",
+      "title": {
+        "en": "AbstractList skeletal implementation",
+        "mk": "Скелетна имплементација AbstractList"
+      },
+      "description": {
+        "en": "Look for the operations a subclass must supply and the operations it inherits.",
+        "mk": "Утврдете кои операции мора да ги обезбеди поткласата и кои ги наследува."
+      }
+    }
+  ]
+}

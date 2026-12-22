@@ -1,0 +1,118 @@
+{
+  "id": "docker-foundations",
+  "source": "Week 1 – Docker Foundations.pdf",
+  "pages": 65,
+  "title": {
+    "en": "Docker Foundations",
+    "mk": "Основи на Docker"
+  },
+  "description": {
+    "en": "Build a reproducible image and trace a multi-service application through networking and storage.",
+    "mk": "Изградете повторлива слика и проследете апликација со повеќе сервиси низ мрежата и складирањето."
+  },
+  "sections": [
+    {
+      "id": "runtime",
+      "pages": "4–18"
+    },
+    {
+      "id": "build",
+      "pages": "19–31"
+    },
+    {
+      "id": "compose",
+      "pages": "32–48"
+    },
+    {
+      "id": "operate",
+      "pages": "49–65"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "volume",
+      "term": {
+        "en": "Volume",
+        "mk": "Волумен"
+      },
+      "definition": {
+        "en": "Docker-managed storage with a lifecycle independent of an individual container.",
+        "mk": "Складиште управувано од Docker чиј животен век е независен од поединечен контејнер."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "runtime",
+      "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+      "language": "en",
+      "title": {
+        "en": "Docker’s container guide",
+        "mk": "Водич за контејнери од Docker"
+      },
+      "description": {
+        "en": "Compare the kernel and isolation boundaries of containers and virtual machines.",
+        "mk": "Споредете ги јадрото и границите на изолација кај контејнери и виртуелни машини."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "identity",
+      "section": "runtime",
+      "pages": "15–16",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which identifier points to fixed image content?",
+        "mk": "Кој идентификатор упатува на непроменлива содржина на сликата?"
+      },
+      "answer": {
+        "en": "A content digest identifies that image content even when a tag moves.",
+        "mk": "Дигестот ја идентификува конкретната содржина дури и кога ознаката се менува."
+      },
+      "options": [
+        {
+          "en": "A project name",
+          "mk": "Име на проект"
+        },
+        {
+          "en": "A content digest",
+          "mk": "Дигест на содржината"
+        },
+        {
+          "en": "A floating tag",
+          "mk": "Променлива ознака"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "storage",
+      "section": "compose",
+      "pages": "32–36, 42",
+      "origin": "authored",
+      "prompt": {
+        "en": "A database container will be replaced. How can records survive?",
+        "mk": "Контејнерот со базата ќе се замени. Како се зачувуваат записите?"
+      },
+      "answer": {
+        "en": "Store the database directory on a named volume and attach the same volume to the replacement.",
+        "mk": "Чувајте го директориумот на именуван волумен и прикачете го истиот волумен на заменскиот контејнер."
+      }
+    },
+    {
+      "id": "layers",
+      "section": "build",
+      "pages": "23–29",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why copy a dependency manifest before source files?",
+        "mk": "Зошто се копира описот на зависностите пред изворниот код?"
+      },
+      "answer": {
+        "en": "Source-only changes then preserve the earlier dependency installation cache.",
+        "mk": "Ако се менува само кодот, претходниот кеш за инсталација на зависностите останува употреблив."
+      }
+    }
+  ]
+}

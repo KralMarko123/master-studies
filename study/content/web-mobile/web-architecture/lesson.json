@@ -1,0 +1,313 @@
+{
+  "id": "web-architecture",
+  "source": "Недела 1 - Модерна веб-архитектура и PWA.pdf",
+  "pages": 52,
+  "title": {
+    "en": "Modern Web Architecture and PWAs",
+    "mk": "Модерна веб-архитектура и PWA"
+  },
+  "description": {
+    "en": "Compare web and mobile architectures, then trace how a progressive web app installs, loads and works offline.",
+    "mk": "Споредете веб и мобилни архитектури и проследете како се инсталира, вчитува и работи офлајн една PWA."
+  },
+  "sections": [
+    {
+      "id": "web",
+      "pages": "1–11"
+    },
+    {
+      "id": "mobile",
+      "pages": "12–20"
+    },
+    {
+      "id": "cross",
+      "pages": "21–27"
+    },
+    {
+      "id": "pwa",
+      "pages": "28–37"
+    },
+    {
+      "id": "offline",
+      "pages": "38–42"
+    },
+    {
+      "id": "install",
+      "pages": "43–46"
+    },
+    {
+      "id": "choice",
+      "pages": "47–52"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "spa",
+      "term": {
+        "en": "Single-page application",
+        "mk": "Апликација со една страница"
+      },
+      "definition": {
+        "en": "A web app that updates views in an already loaded document through client-side navigation.",
+        "mk": "Веб-апликација што со навигација на клиентската страна го менува приказот во веќе вчитан документ."
+      }
+    },
+    {
+      "id": "webview",
+      "term": {
+        "en": "WebView",
+        "mk": "WebView"
+      },
+      "definition": {
+        "en": "A browser rendering component embedded inside a native application.",
+        "mk": "Компонента со прелистувачки механизам вградена во платформска апликација."
+      }
+    },
+    {
+      "id": "pwa",
+      "term": {
+        "en": "Progressive web app",
+        "mk": "Прогресивна веб-апликација"
+      },
+      "definition": {
+        "en": "A web application enhanced with supported platform capabilities such as installation and offline use.",
+        "mk": "Веб-апликација што ги користи поддржаните можности на платформата, како инсталирање и офлајн-работа."
+      }
+    },
+    {
+      "id": "manifest",
+      "term": {
+        "en": "Web app manifest",
+        "mk": "Манифест на веб-апликација"
+      },
+      "definition": {
+        "en": "A JSON document that describes a web app’s identity, icons and preferred launch behavior.",
+        "mk": "JSON-документ што ги опишува идентитетот, иконите и начинот на отворање на веб-апликацијата."
+      }
+    },
+    {
+      "id": "worker",
+      "term": {
+        "en": "Service worker",
+        "mk": "Service worker"
+      },
+      "definition": {
+        "en": "An event-driven worker that can handle requests from controlled pages independently of their UI thread.",
+        "mk": "Worker што реагира на настани и може да обработува барања од контролираните страници независно од нишката на интерфејсот."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "cross",
+      "url": "https://docs.flutter.dev/resources/architectural-overview",
+      "language": "en",
+      "title": {
+        "en": "Flutter architecture diagrams",
+        "mk": "Дијаграми на архитектурата на Flutter"
+      },
+      "description": {
+        "en": "Follow the path from a widget to the pixels drawn by the rendering engine.",
+        "mk": "Проследете го патот од widget до пикселите што ги исцртува механизмот на Flutter."
+      }
+    },
+    {
+      "section": "offline",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers",
+      "language": "en",
+      "title": {
+        "en": "Inside the service worker lifecycle",
+        "mk": "Животниот циклус на service worker"
+      },
+      "description": {
+        "en": "Trace registration, installation and fetch events in MDN’s worked example.",
+        "mk": "Проследете ги регистрацијата, инсталирањето и настаните fetch во примерот на MDN."
+      }
+    },
+    {
+      "section": "install",
+      "url": "https://squoosh.app/",
+      "language": "en",
+      "title": {
+        "en": "Squoosh interactive demo",
+        "mk": "Интерактивна демонстрација со Squoosh"
+      },
+      "description": {
+        "en": "Choose a sample image, inspect the application in DevTools and compare online and offline reloads.",
+        "mk": "Изберете пример-слика, разгледајте ја апликацијата во DevTools и споредете го превчитувањето со и без мрежа."
+      }
+    },
+    {
+      "section": "pwa",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable",
+      "language": "en",
+      "title": {
+        "en": "Making a PWA installable",
+        "mk": "Инсталирање на PWA"
+      },
+      "description": {
+        "en": "Compare the manifest fields and browser-specific ways to install a web app.",
+        "mk": "Споредете ги полињата на манифестот и начините на инсталирање во различни прелистувачи."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "nav",
+      "section": "web",
+      "pages": "7–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which response is typical when a client-rendered SPA opens another course from an API?",
+        "mk": "Каков одговор е вообичаен кога SPA отвора друг предмет преку API?"
+      },
+      "answer": {
+        "en": "The server returns course data and the client updates the view while retaining the document.",
+        "mk": "Серверот ги враќа податоците за предметот, а клиентот го ажурира приказот во истиот документ."
+      },
+      "options": [
+        {
+          "en": "A full replacement HTML page",
+          "mk": "Целосно нова HTML-страница"
+        },
+        {
+          "en": "Course data in JSON",
+          "mk": "Податоци за предметот во JSON"
+        },
+        {
+          "en": "A new signed mobile package",
+          "mk": "Нов потпишан мобилен пакет"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "static",
+      "section": "web",
+      "pages": "6–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "Explain how a static host can deliver an interactive single-page app.",
+        "mk": "Објаснете како статички сервер може да испорачува интерактивна SPA."
+      },
+      "answer": {
+        "en": "The host serves prebuilt files. After loading them, the browser runs JavaScript to handle input and switch views locally.",
+        "mk": "Серверот испорачува однапред изградени датотеки. Потоа прелистувачот го извршува JavaScript за обработка на внесот и локално менување на приказите."
+      }
+    },
+    {
+      "id": "camera",
+      "section": "mobile",
+      "pages": "14–19",
+      "origin": "authored",
+      "prompt": {
+        "en": "Trace a hybrid app’s camera request and one failure it must handle.",
+        "mk": "Проследете барање за камера од хибридна апликација и наведете еден можен неуспех."
+      },
+      "answer": {
+        "en": "JavaScript calls a plugin through the bridge. Native code requests permission and opens the camera. A result or error returns asynchronously, including when permission is denied.",
+        "mk": "JavaScript повикува приклучок преку мостот. Платформскиот код бара дозвола и ја отвора камерата. Резултатот или грешката се враќа асинхроно, меѓу другото и при одбиена дозвола."
+      }
+    },
+    {
+      "id": "render",
+      "section": "cross",
+      "pages": "21–26",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which pairing matches the mobile rendering approaches in the lecture?",
+        "mk": "Кој пар одговара на начините на исцртување од предавањето?"
+      },
+      "answer": {
+        "en": "React Native can use platform views; Flutter generally draws its widgets with its engine.",
+        "mk": "React Native може да користи системски контроли. Flutter вообичаено ги исцртува своите widgets со сопствен механизам."
+      },
+      "options": [
+        {
+          "en": "Both use a WebView for all UI",
+          "mk": "И двата користат WebView за целиот интерфејс"
+        },
+        {
+          "en": "Flutter uses HTML and React Native uses Dart",
+          "mk": "Flutter користи HTML, а React Native користи Dart"
+        },
+        {
+          "en": "React Native uses native views and Flutter draws widgets",
+          "mk": "React Native користи системски контроли, а Flutter исцртува widgets"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "identity",
+      "section": "pwa",
+      "pages": "35–37",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where should an app declare the icon and initial URL used at launch?",
+        "mk": "Каде се задаваат иконата и почетната адреса при отворање на апликацијата?"
+      },
+      "answer": {
+        "en": "The web app manifest contains icons and start_url. These identify the launcher asset and entry point.",
+        "mk": "Манифестот содржи icons и start_url. Тие ја задаваат иконата и влезната адреса."
+      },
+      "options": [
+        {
+          "en": "Web app manifest",
+          "mk": "Манифест на апликацијата"
+        },
+        {
+          "en": "Service worker cache entries",
+          "mk": "Записи во кешот на service worker"
+        },
+        {
+          "en": "A native camera plugin",
+          "mk": "Платформски приклучок за камера"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "shell",
+      "section": "offline",
+      "pages": "39–42",
+      "origin": "authored",
+      "prompt": {
+        "en": "An offline student sees the menu but cannot open a new lesson. Explain both observations.",
+        "mk": "Студент без мрежа го гледа менито, но не може да отвори нова лекција. Објаснете зошто."
+      },
+      "answer": {
+        "en": "The shell was cached, so the menu renders. The lesson data was never cached, and no network response is available. Save the lesson content in advance or provide a clear fallback.",
+        "mk": "Школката била кеширана, па менито се прикажува. Податоците за лекцијата не биле зачувани, а без мрежа нема одговор. Содржината треба однапред да се зачува или да се прикаже соодветна замена."
+      }
+    },
+    {
+      "id": "inspect",
+      "section": "install",
+      "pages": "43–46",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why is a home-screen icon insufficient evidence of offline support? How would you test it?",
+        "mk": "Зошто иконата на почетниот екран не е доволна потврда за офлајн-работа? Како би ја тестирале?"
+      },
+      "answer": {
+        "en": "Installation concerns launching. After one online visit, inspect cached assets, switch the network offline, reload, and try opening both cached and previously unseen content.",
+        "mk": "Инсталацијата го уредува отворањето. По една посета со мрежа проверете ги кешираните ресурси, исклучете ја мрежата, превчитајте и отворете претходно зачувана и нова содржина."
+      }
+    },
+    {
+      "id": "tradeoff",
+      "section": "choice",
+      "pages": "29–32, 47–51",
+      "origin": "authored",
+      "prompt": {
+        "en": "Choose an architecture for a linked course reader and name a requirement that could change your choice.",
+        "mk": "Изберете архитектура за читач на лекции што се споделува со линк. Кое барање би го сменило изборот?"
+      },
+      "answer": {
+        "en": "A web app or PWA offers link sharing and quick updates, with caching for offline reading. Required hardware integration unavailable in the target browser could favor a native or cross-platform app.",
+        "mk": "Веб-апликација или PWA овозможува линкови и брзи ажурирања, а кеширањето овозможува офлајн-читање. Задолжителна хардверска интеграција што недостига во целниот прелистувач може да бара платформска или cross-platform апликација."
+      }
+    }
+  ]
+}

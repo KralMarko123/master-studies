@@ -1,0 +1,114 @@
+{
+  "id": "strategy",
+  "title": {
+    "en": "Strategy",
+    "mk": "Strategy — стратегија"
+  },
+  "description": {
+    "en": "Encapsulate an algorithm and choose a policy for each context.",
+    "mk": "Издвојте алгоритам и изберете политика за конкретен контекст."
+  },
+  "source": "SDS26-04-2.BehavioralPatterns-Strategy.pdf",
+  "pages": 39,
+  "sections": [
+    {
+      "id": "policy",
+      "pages": "1–11"
+    },
+    {
+      "id": "pricing",
+      "pages": "12–21"
+    },
+    {
+      "id": "switch",
+      "pages": "22–39"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "context",
+      "term": {
+        "en": "Context",
+        "mk": "Контекст"
+      },
+      "definition": {
+        "en": "The participant that delegates a variable operation through the strategy interface.",
+        "mk": "Учесникот што делегира променлива операција преку интерфејсот на стратегијата."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "delegate",
+      "section": "policy",
+      "pages": "1–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "Who executes the chosen algorithm?",
+        "mk": "Кој го извршува избраниот алгоритам?"
+      },
+      "answer": {
+        "en": "The concrete strategy implements the algorithm requested by the context.",
+        "mk": "Конкретната стратегија го извршува алгоритмот побаран од контекстот."
+      },
+      "options": [
+        {
+          "en": "Concrete strategy",
+          "mk": "Конкретната стратегија"
+        },
+        {
+          "en": "Abstract interface",
+          "mk": "Апстрактниот интерфејс"
+        },
+        {
+          "en": "Every client",
+          "mk": "Секој клиент"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "params",
+      "section": "pricing",
+      "pages": "12–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "Give a cost of passing the whole sale to a pricing strategy.",
+        "mk": "Наведете недостаток од предавање на целата продажба на ценовната стратегија."
+      },
+      "answer": {
+        "en": "The strategy can depend on many sale details and becomes harder to reuse or test independently.",
+        "mk": "Стратегијата може да зависи од многу детали на продажбата и потешко се користи или тестира самостојно."
+      }
+    },
+    {
+      "id": "align",
+      "section": "switch",
+      "pages": "22–39",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can the formatter change from left to centered alignment during execution?",
+        "mk": "Како форматирањето може да премине од лево на средишно порамнување при извршување?"
+      },
+      "answer": {
+        "en": "Replace the alignment strategy referenced by the context and call the same formatting operation.",
+        "mk": "Заменете ја стратегијата за порамнување што ја чува контекстот и повикајте ја истата операција за форматирање."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "switch",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Comparator.html",
+      "language": "en",
+      "title": {
+        "en": "Java Comparator",
+        "mk": "Comparator во Java"
+      },
+      "description": {
+        "en": "Compare how different comparator implementations order the same elements.",
+        "mk": "Споредете како различни компаратори ги подредуваат истите елементи."
+      }
+    }
+  ]
+}

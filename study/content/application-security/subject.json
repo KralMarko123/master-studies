@@ -1,0 +1,11 @@
+{
+  "id": "application-security",
+  "title": {
+    "en": "Mobile and Web Application Security",
+    "mk": "Безбедност на мобилни и веб-апликации"
+  },
+  "overview": {
+    "en": "Follow a request from a browser or phone through the application to its data. Start by identifying assets and trust boundaries. The next lessons examine how data access, browser controls, secure design, authentication and authorization enforce those boundaries.\n\nThe final three lectures move from code to delivery and the device. Study dependency and configuration decisions, the protection offered by mobile operating systems, and the evidence a team needs before releasing an app that communicates over a network.\n\nAssessment (Lecture 1, PDF pp. 5–6): individual quizzes accompany lectures 1–9, primarily with multiple-choice and drag-and-drop questions and occasional essays. Teams of two or three report weekly progress, contribute equally and present their project in session 10. The individual final exam draws on the quizzes, problems and self-assessments from the lecture notes.",
+    "mk": "Проследи едно барање од прелистувач или телефон преку апликацијата до нејзините податоци. Започни со средствата што треба да се заштитат и границите на доверба. Потоа разгледај како пристапот до податоци, заштитите во прелистувачот, безбедниот дизајн, автентикацијата и авторизацијата ги спроведуваат тие ограничувања.\n\nПоследните три предавања го следат патот од кодот до испораката и мобилниот уред. Разгледај го изборот на зависности и поставки, заштитата што ја овозможува мобилниот оперативен систем и доказите што му се потребни на тимот пред да објави апликација која комуницира преку мрежа.\n\nОценување (прво предавање, стр. 5–6 во PDF): предавањата 1–9 се придружени со индивидуални квизови со избор на одговор, задачи со влечење и поставување и повремени есејски прашања. Тимови од двајца или тројца студенти покажуваат неделен напредок, придонесуваат подеднакво и го претставуваат проектот на десеттиот час. Индивидуалниот завршен испит ги опфаќа квизовите, задачите и прашањата за самооценување од предавањата."
+  }
+}

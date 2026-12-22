@@ -1,0 +1,114 @@
+{
+  "id": "chain-of-responsibility",
+  "title": {
+    "en": "Chain of Responsibility",
+    "mk": "Chain of Responsibility — синџир на одговорност"
+  },
+  "description": {
+    "en": "Decouple a request sender from the handler that eventually responds.",
+    "mk": "Одвојте го испраќачот на барање од обработувачот кој конечно одговара."
+  },
+  "source": "SDS26-04-3.BehavioralPatterns-ChainOfResponsibility.pdf",
+  "pages": 33,
+  "sections": [
+    {
+      "id": "route",
+      "pages": "1–12"
+    },
+    {
+      "id": "contract",
+      "pages": "13–19"
+    },
+    {
+      "id": "dispatch",
+      "pages": "20–33"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "successor",
+      "term": {
+        "en": "Successor",
+        "mk": "Следбеник"
+      },
+      "definition": {
+        "en": "The next handler to which a request may be forwarded.",
+        "mk": "Следниот обработувач до кој може да се препрати барањето."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "help",
+      "section": "route",
+      "pages": "1–12",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where can context-sensitive help start for a selected button?",
+        "mk": "Од каде може да започне контекстната помош за избрано копче?"
+      },
+      "answer": {
+        "en": "Start at the button and forward outward when local help is unavailable.",
+        "mk": "Започнува кај копчето и се препраќа нанадвор ако нема локална помош."
+      },
+      "options": [
+        {
+          "en": "At the button",
+          "mk": "Кај копчето"
+        },
+        {
+          "en": "Only at the final handler",
+          "mk": "Само кај последниот обработувач"
+        },
+        {
+          "en": "At all handlers simultaneously",
+          "mk": "Кај сите обработувачи истовремено"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "end",
+      "section": "contract",
+      "pages": "13–19",
+      "origin": "authored",
+      "prompt": {
+        "en": "What must the design decide when no handler accepts a request?",
+        "mk": "Што треба да се одлучи ако ниеден обработувач не прифати барање?"
+      },
+      "answer": {
+        "en": "Choose the terminal behavior and make it visible when callers need to distinguish success from an unhandled request.",
+        "mk": "Одредете го крајното однесување и направете го видливо ако клиентите треба да разликуваат успех од необработено барање."
+      }
+    },
+    {
+      "id": "order",
+      "section": "dispatch",
+      "pages": "20–33",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can placing a catch-all dispatcher first change the chain?",
+        "mk": "Како влијае поставувањето диспечер што прифаќа сè на почетокот?"
+      },
+      "answer": {
+        "en": "If it accepts and stops, later specialist handlers never receive matching calls.",
+        "mk": "Ако прифаќа и запира, специјализираните обработувачи понатаму не ги добиваат соодветните повици."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "dispatch",
+      "url": "https://jakarta.ee/specifications/servlet/6.0/apidocs/jakarta.servlet/jakarta/servlet/filterchain",
+      "language": "en",
+      "title": {
+        "en": "Jakarta Servlet FilterChain",
+        "mk": "FilterChain во Jakarta Servlet"
+      },
+      "description": {
+        "en": "Read doFilter and identify the explicit continuation to the next filter or resource.",
+        "mk": "Во doFilter пронајдете го експлицитното продолжување кон следниот филтер или ресурс."
+      }
+    }
+  ]
+}

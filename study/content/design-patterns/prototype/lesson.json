@@ -1,0 +1,154 @@
+{
+  "id": "prototype",
+  "title": {
+    "en": "Prototype",
+    "mk": "Prototype — прототип"
+  },
+  "description": {
+    "en": "Create independent objects from configured examples and reason about what a copy shares.",
+    "mk": "Создавајте објекти од конфигурирани примероци и утврдете кои делови ги споделува копијата."
+  },
+  "source": "SDS26-02-3.Creational Patterns-Prototype.pdf",
+  "pages": 24,
+  "sections": [
+    {
+      "id": "intent",
+      "pages": "1–8"
+    },
+    {
+      "id": "copy",
+      "pages": "9–17"
+    },
+    {
+      "id": "registry",
+      "pages": "18–24"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "prototype",
+      "term": {
+        "en": "Prototype",
+        "mk": "Прототип"
+      },
+      "definition": {
+        "en": "A configured instance that can create a copy through a common operation.",
+        "mk": "Конфигурирана инстанција која може да создаде копија преку заедничка операција."
+      }
+    },
+    {
+      "id": "shallow-copy",
+      "term": {
+        "en": "Shallow copy",
+        "mk": "Плитка копија"
+      },
+      "definition": {
+        "en": "A copy whose reference fields still point to the original referenced objects.",
+        "mk": "Копија чии референтни полиња и понатаму покажуваат кон истите објекти."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "copy",
+      "url": "https://docs.python.org/3/library/copy.html",
+      "language": "en",
+      "title": {
+        "en": "Python’s copying guide",
+        "mk": "Водич за копирање во Python"
+      },
+      "description": {
+        "en": "Compare how shallow and deep copies handle objects inside a container.",
+        "mk": "Споредете како плиткото и длабокото копирање ги обработуваат објектите во колекција."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "owner",
+      "section": "intent",
+      "pages": "4–8",
+      "origin": "authored",
+      "prompt": {
+        "en": "Who implements the copying rules for a particular product?",
+        "mk": "Кој ги имплементира правилата за копирање на конкретен производ?"
+      },
+      "answer": {
+        "en": "The concrete prototype knows its representation and implements the common clone operation.",
+        "mk": "Конкретниот прототип го познава своето претставување и ја имплементира заедничката операција за клонирање."
+      },
+      "options": [
+        {
+          "en": "The calling tool",
+          "mk": "Алатката што повикува"
+        },
+        {
+          "en": "The concrete prototype",
+          "mk": "Конкретниот прототип"
+        },
+        {
+          "en": "Every registry client",
+          "mk": "Секој клиент на регистарот"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "identity",
+      "section": "copy",
+      "pages": "9–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "How would you check that a circle clone has independent color state?",
+        "mk": "Како би провериле дека бојата на клониран круг е независна?"
+      },
+      "answer": {
+        "en": "Confirm the starting values match, change the clone’s color, and check both the changed clone and unchanged original.",
+        "mk": "Проверете ги почетните вредности, сменете ја бојата на клонот и проверете ги новата боја на клонот и старата боја на оригиналот."
+      }
+    },
+    {
+      "id": "defaults",
+      "section": "registry",
+      "pages": "18–20",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why should the record registry return a clone for a requested key?",
+        "mk": "Зошто регистарот на записи враќа клон за побараниот клуч?"
+      },
+      "answer": {
+        "en": "The caller gets a separate record and the registered example remains available with its intended starting state.",
+        "mk": "Повикувачот добива посебен запис, а примерокот во регистарот ги задржува предвидените почетни вредности."
+      }
+    },
+    {
+      "id": "pool",
+      "section": "registry",
+      "pages": "20–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "A caller borrows an initialized connection and returns it after use. Which mechanism does this illustrate?",
+        "mk": "Клиент позајмува иницијализирана врска и ја враќа по употреба. Кој механизам го илустрира ова?"
+      },
+      "answer": {
+        "en": "A pool reuses the borrowed instance. A prototype would supply a copy of a configured object.",
+        "mk": "Базенот повторно ја користи позајмената инстанција. Прототип би испорачал копија на конфигуриран објект."
+      },
+      "options": [
+        {
+          "en": "Object pool",
+          "mk": "Базен на објекти"
+        },
+        {
+          "en": "Prototype cloning",
+          "mk": "Клонирање прототип"
+        },
+        {
+          "en": "Copy constructor",
+          "mk": "Копирачки конструктор"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

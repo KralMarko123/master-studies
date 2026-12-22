@@ -1,0 +1,185 @@
+{
+  "id": "mobile-platform-and-data-protection",
+  "source": "L08_Mobile_Platform_Security_and_Data_Protection.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Mobile platform security and data protection",
+    "mk": "Безбедност на мобилните платформи и заштита на податоците"
+  },
+  "description": {
+    "en": "Compare Android and iOS isolation, choose protection for local data and bind sensitive operations to a key.",
+    "mk": "Спореди ја изолацијата кај Android и iOS, избери заштита за локалните податоци и поврзи ги чувствителните операции со клуч."
+  },
+  "sections": [
+    {
+      "id": "threat-model",
+      "pages": "4–7"
+    },
+    {
+      "id": "platform",
+      "pages": "8–18"
+    },
+    {
+      "id": "storage",
+      "pages": "19–23"
+    },
+    {
+      "id": "keys",
+      "pages": "24–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sandbox",
+      "term": {
+        "en": "Application sandbox",
+        "mk": "Изолирана околина на апликација"
+      },
+      "definition": {
+        "en": "An operating-system boundary that limits which data and resources an application may access.",
+        "mk": "Граница поставена од оперативниот систем што одредува до кои податоци и ресурси смее да пристапи апликацијата."
+      }
+    },
+    {
+      "id": "attestation",
+      "term": {
+        "en": "App or device attestation",
+        "mk": "Потврда за интегритет на апликација или уред"
+      },
+      "definition": {
+        "en": "Platform evidence a server can verify about an application instance or device state.",
+        "mk": "Доказ од платформата што серверот може да го провери за инстанца на апликација или за состојба на уредот."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "storage",
+      "url": "https://developer.android.com/privacy-and-security/keystore",
+      "language": "en",
+      "title": {
+        "en": "Android Keystore",
+        "mk": "Android Keystore"
+      },
+      "description": {
+        "en": "Look for the distinction between a protected key and the application data encrypted with it.",
+        "mk": "Забележи ја разликата меѓу заштитениот клуч и апликациските податоци шифрирани со него."
+      }
+    },
+    {
+      "section": "keys",
+      "url": "https://developer.apple.com/documentation/security/keychain-services",
+      "language": "en",
+      "title": {
+        "en": "Apple Keychain services",
+        "mk": "Услуги на Apple Keychain"
+      },
+      "description": {
+        "en": "Review the purpose of keychain items when choosing a place for a small credential.",
+        "mk": "Разгледај ја намената на записите во Keychain при избор на место за чување акредитив."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "lost-phone",
+      "section": "threat-model",
+      "pages": "5–7",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which control most directly protects sensitive local files on a locked, lost phone?",
+        "mk": "Која контрола најдиректно ги штити чувствителните локални датотеки на изгубен, заклучен телефон?"
+      },
+      "answer": {
+        "en": "Choose encryption with keys whose availability depends on device unlock. Other threats require separate controls.",
+        "mk": "Избери шифрирање со клучеви чија достапност зависи од отклучувањето. За другите закани се потребни други контроли."
+      },
+      "correct": 0,
+      "options": [
+        {
+          "en": "Lock-bound file protection",
+          "mk": "Заштита на датотеки врзана за отклучување"
+        },
+        {
+          "en": "API rate limiting",
+          "mk": "Ограничување на зачестеноста на API-барања"
+        },
+        {
+          "en": "Server pagination",
+          "mk": "Страничење на серверот"
+        }
+      ]
+    },
+    {
+      "id": "attestation-role",
+      "section": "platform",
+      "pages": "14–18",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why must a service still check permission after accepting an attestation?",
+        "mk": "Зошто сервисот и по прифатена потврда за интегритет мора да ја провери дозволата?"
+      },
+      "answer": {
+        "en": "Attestation provides information about the app or device. The service must identify the user and determine their rights to the requested resource.",
+        "mk": "Потврдата дава информации за апликацијата или уредот. Сервисот мора да го утврди идентитетот на корисникот и неговите права врз побараниот ресурс."
+      }
+    },
+    {
+      "id": "ios-access",
+      "section": "platform",
+      "pages": "15",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which class suits a sensitive iOS file needed only during an unlocked session?",
+        "mk": "Која класа одговара за чувствителна датотека во iOS потребна само додека уредот е отклучен?"
+      },
+      "answer": {
+        "en": "Class A uses complete protection and makes the file unavailable after lock protection takes effect.",
+        "mk": "Класата A применува целосна заштита и датотеката станува недостапна откако ќе се примени заштитата при заклучување."
+      },
+      "correct": 2,
+      "options": [
+        {
+          "en": "Class D",
+          "mk": "Класа D"
+        },
+        {
+          "en": "Class C",
+          "mk": "Класа C"
+        },
+        {
+          "en": "Class A",
+          "mk": "Класа A"
+        }
+      ]
+    },
+    {
+      "id": "secondary-copies",
+      "section": "storage",
+      "pages": "20–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "A private health note is in an encrypted file. Name two other places to review and a suitable control for each.",
+        "mk": "Приватна здравствена белешка е во шифрирана датотека. Наведи уште две места за проверка и соодветна контрола за секое."
+      },
+      "answer": {
+        "en": "For example, keep the note text out of notifications and crash reports. Review backup eligibility and hide sensitive previews on the app-switcher screen.",
+        "mk": "На пример, изостави го текстот од известувањата и извештаите за падови. Провери дали белешката смее да влезе во резервна копија и сокриј го чувствителниот преглед при менување апликации."
+      }
+    },
+    {
+      "id": "key-use",
+      "section": "keys",
+      "pages": "25–27",
+      "origin": "authored",
+      "prompt": {
+        "en": "What evidence can a biometric-gated signing key give that a local success flag cannot?",
+        "mk": "Каков доказ може да даде клуч за потпишување врзан за биометриска потврда, за разлика од локална ознака за успех?"
+      },
+      "answer": {
+        "en": "If platform policy requires authentication for use, a signature over a fresh challenge lets the server verify that the registered key performed the operation. The server also checks account and action permissions.",
+        "mk": "Ако платформата бара автентикација при употреба на клучот, серверот преку потпис на нов предизвик проверува дека операцијата ја извршил регистрираниот клуч. Серверот дополнително ги проверува сметката и дозволата за дејството."
+      }
+    }
+  ]
+}

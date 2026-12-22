@@ -1,0 +1,5 @@
+{
+  "id": "devops",
+  "title": {"en": "DevOps and Software Development", "mk": "DevOps и развој на софтвер"},
+  "overview": {"en": "Follow a change from source control to a running service. Start with delivery practices and team responsibilities, then package a service with Docker, operate it on Kubernetes and describe its cloud infrastructure with Terraform.", "mk": "Проследете промена од контрола на верзии до активен сервис. Почнете со практиките за испорака и одговорностите на тимот, па спакувајте сервис со Docker, управувајте со него во Kubernetes и опишете ја облачната инфраструктура со Terraform."}
+}

@@ -1,0 +1,240 @@
+{
+  "id": "agile-software-development",
+  "title": {
+    "en": "Agile software development",
+    "mk": "Агилен развој на софтвер"
+  },
+  "description": {
+    "en": "Compare agile planning, XP engineering, Scrum and Kanban, then assess how the process performs at scale.",
+    "mk": "Спореди ги агилното планирање, инженерските практики на XP, Scrum и Kanban, а потоа оцени ја работата на повеќе тимови."
+  },
+  "source": "SDLCM26-04.AgileSoftwareDevelopment.pptx",
+  "pages": 107,
+  "sections": [
+    {
+      "id": "agile-principles",
+      "pages": "3–20"
+    },
+    {
+      "id": "xp",
+      "pages": "21–44"
+    },
+    {
+      "id": "scrum",
+      "pages": "45–77"
+    },
+    {
+      "id": "scale-flow",
+      "pages": "78–91"
+    },
+    {
+      "id": "assessment",
+      "pages": "92–106"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "timebox",
+      "term": {
+        "en": "Timebox",
+        "mk": "Временски ограничен период"
+      },
+      "definition": {
+        "en": "A fixed period allotted to an activity.",
+        "mk": "Однапред утврден временски период за активност."
+      }
+    },
+    {
+      "id": "refactor",
+      "term": {
+        "en": "Refactoring",
+        "mk": "Рефакторирање"
+      },
+      "definition": {
+        "en": "Improving internal code structure while preserving observable behavior.",
+        "mk": "Подобрување на внатрешната структура на кодот со зачувување на видливото однесување."
+      }
+    },
+    {
+      "id": "done",
+      "term": {
+        "en": "Definition of Done",
+        "mk": "Дефиниција за завршена работа"
+      },
+      "definition": {
+        "en": "Shared quality requirements an Increment must satisfy.",
+        "mk": "Заеднички барања за квалитет што мора да ги исполни прирастот."
+      }
+    },
+    {
+      "id": "wip",
+      "term": {
+        "en": "Work in progress",
+        "mk": "Работа во тек"
+      },
+      "definition": {
+        "en": "Items started but still awaiting completion.",
+        "mk": "Започнати ставки што сè уште не се завршени."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "agile-principles",
+      "url": "https://agilemanifesto.org/",
+      "language": "en",
+      "title": {
+        "en": "Agile Manifesto",
+        "mk": "Манифест за агилен развој"
+      },
+      "description": {
+        "en": "Read the four value choices alongside the linked principles.",
+        "mk": "Прочитај ги четирите вредносни определби и поврзаните принципи."
+      }
+    },
+    {
+      "section": "scrum",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "language": "en",
+      "title": {
+        "en": "Scrum Guide",
+        "mk": "Водич за Scrum"
+      },
+      "description": {
+        "en": "Compare the purposes of the Sprint Review and Retrospective.",
+        "mk": "Спореди ги целите на прегледот на спринтот и ретроспективата."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "fixed-capacity",
+      "section": "agile-principles",
+      "pages": "5–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "Time and staffing are fixed. Which decision protects the delivery date and quality?",
+        "mk": "Времето и составот на тимот се фиксни. Која одлука ги штити рокот и квалитетот?"
+      },
+      "answer": {
+        "en": "Agree on lower-value scope to defer and deliver a usable increment.",
+        "mk": "Договорете кои помалку важни функции да се одложат и испорачајте употреблив прираст."
+      },
+      "correct": 1,
+      "options": [
+        {
+          "en": "Remove acceptance checks",
+          "mk": "Отстранување на проверките за прифаќање"
+        },
+        {
+          "en": "Prioritize and reduce scope",
+          "mk": "Подредување и намалување на опфатот"
+        },
+        {
+          "en": "Add all requested features",
+          "mk": "Додавање на сите побарани функции"
+        }
+      ]
+    },
+    {
+      "id": "xp-tests",
+      "section": "xp",
+      "pages": "29–38",
+      "origin": "authored",
+      "prompt": {
+        "en": "How do test-first development and refactoring support one another?",
+        "mk": "Како меѓусебно се поддржуваат развојот со однапред напишани тестови и рефакторирањето?"
+      },
+      "answer": {
+        "en": "An executable expectation guides implementation. Once it passes, the team improves structure and reruns the suite to detect changes to existing behavior.",
+        "mk": "Извршливото очекување ја води имплементацијата. Потоа тимот ја подобрува структурата и повторно ги извршува тестовите за да открие несакани промени во однесувањето."
+      }
+    },
+    {
+      "id": "review-purpose",
+      "section": "scrum",
+      "pages": "60, 69–70",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where do stakeholders inspect the increment and discuss future product changes?",
+        "mk": "Каде засегнатите страни го разгледуваат прирастот и разговараат за идни промени во производот?"
+      },
+      "answer": {
+        "en": "The Sprint Review inspects the outcome with stakeholders. The Retrospective examines team practices.",
+        "mk": "На прегледот на спринтот се разгледува резултатот со засегнатите страни. Ретроспективата се посветува на тимските практики."
+      },
+      "correct": 2,
+      "options": [
+        {
+          "en": "Daily Scrum",
+          "mk": "Дневен Scrum"
+        },
+        {
+          "en": "Sprint Retrospective",
+          "mk": "Ретроспектива"
+        },
+        {
+          "en": "Sprint Review",
+          "mk": "Преглед на спринтот"
+        }
+      ]
+    },
+    {
+      "id": "scaling",
+      "section": "scale-flow",
+      "pages": "78–84",
+      "origin": "authored",
+      "prompt": {
+        "en": "Distinguish scaling up from scaling out and identify a difficulty for each.",
+        "mk": "Разграничи зголемување на обемот од ширење на агилните практики и наведи тешкотија за секое."
+      },
+      "answer": {
+        "en": "Scaling up coordinates several teams on one system, including integration and shared interfaces. Scaling out spreads the approach across an organization, where incentives or quality procedures may need adjustment.",
+        "mk": "Кај зголемувањето на обемот повеќе тимови усогласуваат интеграција и интерфејси на еден систем. При ширењето низ организацијата може да треба приспособување на поттиците или постапките за квалитет."
+      }
+    },
+    {
+      "id": "blocked-board",
+      "section": "scale-flow",
+      "pages": "87–90",
+      "origin": "authored",
+      "prompt": {
+        "en": "The test column on a Kanban board has reached its limit. What should the team do next?",
+        "mk": "Колоната за тестирање го достигнала ограничувањето. Кој е следниот чекор?"
+      },
+      "answer": {
+        "en": "Find what prevents a test item from finishing and help complete it, creating capacity for new work.",
+        "mk": "Откриј што го спречува завршувањето на ставка во тестирање и помогни да се заврши за да се ослободи капацитет."
+      },
+      "correct": 0,
+      "options": [
+        {
+          "en": "Help finish existing work",
+          "mk": "Помош за завршување на започнатата работа"
+        },
+        {
+          "en": "Start more items",
+          "mk": "Започнување повеќе ставки"
+        },
+        {
+          "en": "Hide waiting items",
+          "mk": "Сокривање на ставките што чекаат"
+        }
+      ]
+    },
+    {
+      "id": "measure-change",
+      "section": "assessment",
+      "pages": "92–104",
+      "origin": "authored",
+      "prompt": {
+        "en": "How could a team check whether a process change reduced waiting for review?",
+        "mk": "Како тимот би проверил дали промена на процесот го скратила чекањето за преглед?"
+      },
+      "answer": {
+        "en": "Define comparable start and end events, collect waiting times before and after the change, and inspect changes alongside workload and quality.",
+        "mk": "Определи споредливи почетни и завршни настани, собери времиња на чекање пред и по промената и разгледај ги заедно со обемот на работа и квалитетот."
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "secure-by-design",
+  "source": "L04_Secure_by_Design.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Secure by Design",
+    "mk": "Безбедност преку дизајн"
+  },
+  "description": {
+    "en": "Give business rules a home in domain types, state transitions and failure handling.",
+    "mk": "Вградете ги деловните правила во доменските типови, премините меѓу состојби и обработката на грешки."
+  },
+  "sections": [
+    {
+      "id": "domain",
+      "pages": "5–11"
+    },
+    {
+      "id": "validation",
+      "pages": "12–18"
+    },
+    {
+      "id": "state",
+      "pages": "19–23"
+    },
+    {
+      "id": "boundaries",
+      "pages": "24–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "primitive",
+      "term": {
+        "en": "Domain primitive",
+        "mk": "Доменски примитив"
+      },
+      "definition": {
+        "en": "A type that captures one domain concept and validates its rules on creation.",
+        "mk": "Тип што претставува еден доменски поим и ги проверува неговите правила при создавање."
+      }
+    },
+    {
+      "id": "rule",
+      "term": {
+        "en": "State invariant",
+        "mk": "Инваријанта на состојбата"
+      },
+      "definition": {
+        "en": "A condition that every valid state of an object must satisfy.",
+        "mk": "Услов што мора да го задоволи секоја валидна состојба на објектот."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "validation",
+      "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html",
+      "language": "en",
+      "title": {
+        "en": "Immutable objects in Java",
+        "mk": "Непроменливи објекти во Java"
+      },
+      "description": {
+        "en": "Relate the definition of immutability to a validated Quantity shared by two order operations.",
+        "mk": "Поврзете ја непроменливоста со проверен Quantity што го користат две операции за нарачка."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "quantity",
+      "section": "domain",
+      "pages": "10, 16",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where should the permitted range of Quantity be enforced to protect every caller?",
+        "mk": "Каде треба да се спроведе опсегот на Quantity за да се заштити секој повикувач?"
+      },
+      "answer": {
+        "en": "Validate during construction of Quantity and require it at domain entry points.",
+        "mk": "Проверете ја вредноста при создавање Quantity и користете го типот во доменските операции."
+      },
+      "options": [
+        {
+          "en": "Only in the checkout view",
+          "mk": "Само во приказот за наплата"
+        },
+        {
+          "en": "When constructing Quantity",
+          "mk": "При создавање Quantity"
+        },
+        {
+          "en": "Only when printing a receipt",
+          "mk": "Само при печатење сметка"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "lookup",
+      "section": "validation",
+      "pages": "14–15",
+      "origin": "authored",
+      "prompt": {
+        "en": "What should happen before a lookup for a submitted product ID?",
+        "mk": "Што треба да се случи пред пребарување на внесен идентификатор за производ?"
+      },
+      "answer": {
+        "en": "Check basic limits and syntax before issuing the more expensive semantic lookup.",
+        "mk": "Проверете ги основните ограничувања и синтаксата пред поскапата семантичка проверка."
+      },
+      "options": [
+        {
+          "en": "Size and format checks",
+          "mk": "Проверки на големина и формат"
+        },
+        {
+          "en": "A database write",
+          "mk": "Запис во база"
+        },
+        {
+          "en": "Confirmation of shipment",
+          "mk": "Потврда за испорака"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "shipping",
+      "section": "state",
+      "pages": "19–21",
+      "origin": "authored",
+      "prompt": {
+        "en": "Give one positive and one negative test for the rule that only a paid order can ship.",
+        "mk": "Наведете по еден позитивен и негативен тест за правилото дека се испраќа само платена нарачка."
+      },
+      "answer": {
+        "en": "A paid order can transition to shipped. A new unpaid order must reject shipping and retain its previous state.",
+        "mk": "Платена нарачка може да премине во испратена. Нова неплатена нарачка мора да одбие испраќање и да ја задржи претходната состојба."
+      }
+    },
+    {
+      "id": "customer",
+      "section": "boundaries",
+      "pages": "11, 26",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why explicitly map a checkout customer into the billing context?",
+        "mk": "Зошто купувачот од контекстот на нарачување изречно се пресликува во контекстот на фактурирање?"
+      },
+      "answer": {
+        "en": "The buyer and payer can have different roles and constraints. Validate the billing meaning instead of assuming one identifier proves both roles.",
+        "mk": "Купувачот и плаќачот може да имаат различни улоги и ограничувања. Проверете го значењето во фактурирањето, бидејќи еден идентификатор сам по себе не ги докажува двете улоги."
+      }
+    }
+  ]
+}

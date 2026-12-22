@@ -1,0 +1,254 @@
+{
+  "id": "factory-method",
+  "title": {
+    "en": "Factory Method",
+    "mk": "Фабрички метод (Factory Method)"
+  },
+  "description": {
+    "en": "Trace a document framework, compare a subclass hook with a selector, and refactor payment gateway creation.",
+    "mk": "Проследете го создавањето документ во рамка, споредете редефинирање со избор според параметар и преработете го изборот на давател за наплата."
+  },
+  "source": "SDS26-02-1.Creational Patterns-Factory method.pdf",
+  "pages": 49,
+  "sections": [
+    {
+      "id": "document",
+      "pages": "1–8"
+    },
+    {
+      "id": "roles",
+      "pages": "9–14"
+    },
+    {
+      "id": "selection",
+      "pages": "15–29"
+    },
+    {
+      "id": "checkout",
+      "pages": "30–47"
+    },
+    {
+      "id": "choice",
+      "pages": "9–14, 48"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "factory-method",
+      "term": {
+        "en": "Factory Method",
+        "mk": "Фабрички метод"
+      },
+      "definition": {
+        "en": "An overridable creation operation through which a creator lets subclasses choose the concrete product.",
+        "mk": "Операција за создавање што поткласите на создавачот можат да ја редефинираат за да го изберат конкретниот производ."
+      }
+    },
+    {
+      "id": "product",
+      "term": {
+        "en": "Product",
+        "mk": "Производ"
+      },
+      "definition": {
+        "en": "The common type returned to the caller, specifying the operations expected of each concrete result.",
+        "mk": "Заеднички тип на резултатот што ги задава операциите достапни за секој конкретен производ."
+      }
+    },
+    {
+      "id": "parallel-hierarchies",
+      "term": {
+        "en": "Parallel hierarchies",
+        "mk": "Паралелни хиерархии"
+      },
+      "definition": {
+        "en": "Two class families whose corresponding members collaborate, such as figures and their manipulators.",
+        "mk": "Две хиерархии на класи чии соодветни членови соработуваат, како фигурите и нивните манипулатори."
+      }
+    },
+    {
+      "id": "simple-factory",
+      "term": {
+        "en": "Simple Factory",
+        "mk": "Едноставна фабрика"
+      },
+      "definition": {
+        "en": "A helper that selects and constructs a concrete product behind a common creation operation.",
+        "mk": "Помошен објект или класа што преку заедничка операција избира и создава конкретен производ."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "roles",
+      "url": "https://refactoring.guru/design-patterns/factory-method",
+      "language": "en",
+      "title": {
+        "en": "Creator and product diagrams",
+        "mk": "Дијаграми на создавачи и производи"
+      },
+      "description": {
+        "en": "Follow the logistics diagram from a creator to its matching transport implementation.",
+        "mk": "Проследете ја врската од создавачот до соодветната имплементација за транспорт на дијаграмот за логистика."
+      }
+    },
+    {
+      "section": "document",
+      "url": "https://refactoring.guru/design-patterns/factory-method/java/example",
+      "language": "en",
+      "title": {
+        "en": "Trace a dialog factory in Java",
+        "mk": "Проследете фабрика за дијалози во Java"
+      },
+      "description": {
+        "en": "Find the shared dialog workflow and the two overrides that supply different buttons.",
+        "mk": "Најдете ја заедничката постапка за прикажување дијалог и двата редефинирани метода што создаваат различни копчиња."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "document-dispatch",
+      "section": "document",
+      "pages": "6–8",
+      "origin": "authored",
+      "prompt": {
+        "en": "A drawing app inherits NewDocument. Which operation must it specialize to produce its drawing document?",
+        "mk": "Апликација за цртање наследува NewDocument. Која операција треба да ја приспособи за да го добие својот документ?"
+      },
+      "answer": {
+        "en": "Override CreateDocument. The inherited workflow uses the returned Document to register and open it.",
+        "mk": "Го редефинира CreateDocument. Наследената постапка го додава и отвора добиениот Document."
+      },
+      "options": [
+        {
+          "en": "Reimplement the entire NewDocument workflow",
+          "mk": "Повторно да го имплементира целиот NewDocument"
+        },
+        {
+          "en": "Override CreateDocument",
+          "mk": "Да го редефинира CreateDocument"
+        },
+        {
+          "en": "Override the collection that stores documents",
+          "mk": "Да ја редефинира збирката во која се чуваат документите"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "figure-roles",
+      "section": "roles",
+      "pages": "12–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "Trace a drag on a text figure. Which class chooses the helper, and which operations remain shared?",
+        "mk": "Проследете влечење на текстуална фигура. Која класа го избира помошниот објект и кои операции се заеднички?"
+      },
+      "answer": {
+        "en": "TextFigure creates its TextManipulator. The event-handling client uses the Manipulator operations for press, drag and release.",
+        "mk": "TextFigure го создава TextManipulator. Клиентот ги користи операциите на Manipulator за притискање, влечење и отпуштање."
+      }
+    },
+    {
+      "id": "format-selection",
+      "section": "selection",
+      "pages": "15–20",
+      "origin": "authored",
+      "prompt": {
+        "en": "What makes the illustrated BookFactory a Simple Factory?",
+        "mk": "По што се препознава дека BookFactory од примерот е едноставна фабрика?"
+      },
+      "answer": {
+        "en": "The format argument is examined by one selector that calls the appropriate constructor. The shown design needs no creator subclasses.",
+        "mk": "Еден метод го проверува форматот и го повикува соодветниот конструктор. Во прикажаниот дизајн не се потребни поткласи на создавачот."
+      },
+      "options": [
+        {
+          "en": "A selector branches on the requested format",
+          "mk": "Еден метод се разгранува според бараниот формат"
+        },
+        {
+          "en": "Every book overrides the creation method",
+          "mk": "Секоја книга го редефинира методот за создавање"
+        },
+        {
+          "en": "It returns multiple compatible products as a set",
+          "mk": "Враќа повеќе усогласени производи како група"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "image-source",
+      "section": "selection",
+      "pages": "26–29",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can the image client decode both GIF and JPEG without choosing a reader itself?",
+        "mk": "Како може клиентот да декодира GIF и JPEG без сам да избере читач?"
+      },
+      "answer": {
+        "en": "The factory inspects the stream and instantiates the matching reader. The client requests the decoded image through ImageReader.",
+        "mk": "Фабриката го испитува текот и создава соодветен читач. Клиентот ја бара декодираната слика преку ImageReader."
+      }
+    },
+    {
+      "id": "new-gateway",
+      "section": "checkout",
+      "pages": "32–42",
+      "origin": "authored",
+      "prompt": {
+        "en": "A third payment provider is introduced. Where should its constructor choice be added?",
+        "mk": "Се воведува трет давател за наплата. Каде треба да се додаде изборот на неговиот конструктор?"
+      },
+      "answer": {
+        "en": "Implement IPaymentGateway for that provider and add the mapping to the existing selector. Checkout continues to use the same contract.",
+        "mk": "За давателот се имплементира IPaymentGateway и се додава правило во постојниот метод за избор. Наплатата продолжува преку истиот договор."
+      },
+      "options": [
+        {
+          "en": "Inside every checkout and renewal flow",
+          "mk": "Во секоја постапка за наплата и обновување"
+        },
+        {
+          "en": "Inside both existing gateway implementations",
+          "mk": "Во двете постојни имплементации за наплата"
+        },
+        {
+          "en": "In the central provider selector",
+          "mk": "Во централниот метод за избор на давател"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "invalid-gateway",
+      "section": "checkout",
+      "pages": "39–41, 46–47",
+      "origin": "authored",
+      "prompt": {
+        "en": "The selector throws on an unknown provider. Why does the location of ProcessPayment matter?",
+        "mk": "Методот за избор фрла исклучок при непознат давател. Зошто е важно каде се повикува ProcessPayment?"
+      },
+      "answer": {
+        "en": "A failing selector leaves no usable gateway. Only process payment on the successful path, or exit the attempt when handling the error.",
+        "mk": "По неуспешен избор нема употреблив објект за наплата. Повикајте плаќање само при успешен избор или прекинете го обидот при обработка на грешката."
+      }
+    },
+    {
+      "id": "creator-cost",
+      "section": "choice",
+      "pages": "9–14, 48",
+      "origin": "authored",
+      "prompt": {
+        "en": "What is a benefit and a cost of using a creator subclass per product?",
+        "mk": "Кои се една предност и една цена кога секој производ има своја поткласа на создавачот?"
+      },
+      "answer": {
+        "en": "The workflow can use new products through an override while its base code stays stable. More product variants may require more creator subclasses to maintain.",
+        "mk": "Основниот тек на работа останува стабилен и користи нови производи преку редефинирање. Повеќе варијанти може да значат повеќе поткласи на создавачот за одржување."
+      }
+    }
+  ]
+}

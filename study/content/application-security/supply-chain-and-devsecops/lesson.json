@@ -1,0 +1,196 @@
+{
+  "id": "supply-chain-and-devsecops",
+  "source": "L07_Supply_Chain_Configuration_and_DevSecOps.pdf",
+  "pages": 35,
+  "title": {
+    "en": "Supply chain, configuration and DevSecOps",
+    "mk": "Синџир на снабдување, конфигурација и DevSecOps"
+  },
+  "description": {
+    "en": "Trace a release to its ingredients, protect its build and turn security events into decisions.",
+    "mk": "Проследи ги компонентите на изданието, заштити ја изградбата и искористи ги безбедносните настани за носење одлуки."
+  },
+  "sections": [
+    {
+      "id": "components",
+      "pages": "4–11"
+    },
+    {
+      "id": "release",
+      "pages": "12–17"
+    },
+    {
+      "id": "observability",
+      "pages": "18–23"
+    },
+    {
+      "id": "pipeline",
+      "pages": "24–34"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sbom",
+      "term": {
+        "en": "Software bill of materials (SBOM)",
+        "mk": "Попис на софтверски компоненти (SBOM)"
+      },
+      "definition": {
+        "en": "A machine-readable inventory of components and their relationships in a release.",
+        "mk": "Машински читлив попис на компонентите и нивните врски во едно издание."
+      }
+    },
+    {
+      "id": "provenance",
+      "term": {
+        "en": "Build provenance",
+        "mk": "Потекло на изградбата"
+      },
+      "definition": {
+        "en": "Verifiable information linking an artifact to the source, inputs and process that produced it.",
+        "mk": "Проверливи информации што го поврзуваат артефактот со изворот, влезовите и процесот на негово создавање."
+      }
+    },
+    {
+      "id": "correlation",
+      "term": {
+        "en": "Correlation ID",
+        "mk": "Корелациски идентификатор"
+      },
+      "definition": {
+        "en": "A value carried across related events to connect them during diagnosis.",
+        "mk": "Вредност што се пренесува низ поврзани настани за тие да се следат при дијагностика."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "components",
+      "url": "https://cyclonedx.org/capabilities/sbom/",
+      "language": "en",
+      "title": {
+        "en": "CycloneDX component inventories",
+        "mk": "Пописи на компоненти со CycloneDX"
+      },
+      "description": {
+        "en": "See which relationships can connect a direct dependency to components it includes.",
+        "mk": "Види преку кои врски директната зависност се поврзува со компонентите што ги вклучува."
+      }
+    },
+    {
+      "section": "release",
+      "url": "https://slsa.dev/spec/v1.2/provenance",
+      "language": "en",
+      "title": {
+        "en": "SLSA provenance",
+        "mk": "Потекло според SLSA"
+      },
+      "description": {
+        "en": "Compare evidence about a build with evidence about changes to its source.",
+        "mk": "Спореди ги доказите за изградбата со доказите за промените на изворниот код."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "inventory-choice",
+      "section": "components",
+      "pages": "7–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which artifact helps identify every release containing a named library version?",
+        "mk": "Кој артефакт помага да се најде секое издание што содржи конкретна верзија на библиотека?"
+      },
+      "answer": {
+        "en": "Generate a component inventory for each release and query it by library identity and version.",
+        "mk": "Направи попис на компонентите за секое издание и пребарај по идентитет и верзија на библиотеката."
+      },
+      "correct": 1,
+      "options": [
+        {
+          "en": "A signing certificate",
+          "mk": "Сертификат за потпишување"
+        },
+        {
+          "en": "A release SBOM",
+          "mk": "SBOM за изданието"
+        },
+        {
+          "en": "A runtime request ID",
+          "mk": "Идентификатор на барање"
+        }
+      ]
+    },
+    {
+      "id": "new-components",
+      "section": "components",
+      "pages": "6–11",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why should teams review a new transitive dependency even when a scanner reports no known defects?",
+        "mk": "Зошто треба да се прегледа нова транзитивна зависност ако скенерот не пријавил познати дефекти?"
+      },
+      "answer": {
+        "en": "Advisories cover known issues. Verify the need, publisher, registry and pinned version, and track it in the inventory for future updates.",
+        "mk": "Предупредувањата опфаќаат познати проблеми. Провери ги потребата, издавачот, регистарот и фиксираната верзија и следи ја зависноста во пописот."
+      }
+    },
+    {
+      "id": "secret-response",
+      "section": "release",
+      "pages": "12",
+      "origin": "authored",
+      "prompt": {
+        "en": "A production credential appeared in a commit. Which step directly limits future use of that value?",
+        "mk": "Продукциски акредитив бил запишан во историјата на кодот. Со кој чекор директно се ограничува неговата понатамошна употреба?"
+      },
+      "answer": {
+        "en": "Revoke or rotate the credential at the issuing service. Then investigate use and correct the storage practice.",
+        "mk": "Поништи го или замени го акредитивот кај издавачот. Потоа провери ја употребата и исправи го начинот на чување."
+      },
+      "correct": 0,
+      "options": [
+        {
+          "en": "Revoking the old credential",
+          "mk": "Поништување на стариот акредитив"
+        },
+        {
+          "en": "Renaming the file",
+          "mk": "Преименување на датотеката"
+        },
+        {
+          "en": "Adding a comment",
+          "mk": "Додавање коментар"
+        }
+      ]
+    },
+    {
+      "id": "useful-event",
+      "section": "observability",
+      "pages": "19–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "What should a supportable permission-check failure leave behind?",
+        "mk": "Што треба да остане забележано при неуспешна проверка на дозвола?"
+      },
+      "answer": {
+        "en": "Deny the protected operation, return a consistent client error, and record a structured event and correlation ID in protected logs. Exclude tokens and passwords.",
+        "mk": "Одбиј ја операцијата, врати доследна грешка и запиши структуриран настан со корелациски идентификатор во заштитен дневник. Изостави ги токените и лозинките."
+      }
+    },
+    {
+      "id": "pipeline-gate",
+      "section": "pipeline",
+      "pages": "24–26, 30–32",
+      "origin": "authored",
+      "prompt": {
+        "en": "How would you distinguish a release blocker from an issue for later triage?",
+        "mk": "Како би разликувал пречка за издание од наод за дополнителна процена?"
+      },
+      "answer": {
+        "en": "Consider confidence, impact, exposure and an available remedy. Block a confirmed material risk. Assign the rest to an owner with a deadline and document exceptions with an expiry.",
+        "mk": "Процени ги доверливоста на наодот, влијанието, изложеноста и достапната исправка. Запри го изданието за потврден значаен ризик. За останатите наоди назначи лице и рок, а за исклучоците забележи датум на истекување."
+      }
+    }
+  ]
+}

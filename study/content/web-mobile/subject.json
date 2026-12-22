@@ -1,0 +1,11 @@
+{
+  "id": "web-mobile",
+  "title": {
+    "en": "Advanced Web and Mobile Applications",
+    "mk": "Напредни мобилни и веб апликации"
+  },
+  "overview": {
+    "en": "Explore how web and mobile applications are built, delivered and used. Week 1 follows a request from the browser to the network, compares mobile architectures, and examines what makes a web application work offline.",
+    "mk": "Истражете како се градат, испорачуваат и користат веб и мобилни апликации. Во првата недела следиме барање од прелистувачот до мрежата, споредуваме мобилни архитектури и разгледуваме како веб-апликација може да работи офлајн."
+  }
+}

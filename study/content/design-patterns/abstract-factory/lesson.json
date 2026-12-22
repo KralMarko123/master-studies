@@ -1,0 +1,243 @@
+{
+  "id": "abstract-factory",
+  "title": {
+    "en": "Abstract Factory",
+    "mk": "Апстрактна фабрика (Abstract Factory)"
+  },
+  "description": {
+    "en": "Use a family-by-product matrix to design compatible widgets and shapes, then port an operating-system client.",
+    "mk": "Со матрица на семејства и производи проектирајте усогласени контроли и форми, па приспособете клиент за повеќе оперативни системи."
+  },
+  "source": "SDS26-02-2.Creational Patterns-Abstract Factory.pdf",
+  "pages": 43,
+  "sections": [
+    {
+      "id": "families",
+      "pages": "1–13"
+    },
+    {
+      "id": "widgets",
+      "pages": "14–22"
+    },
+    {
+      "id": "matrix",
+      "pages": "17, 23–29"
+    },
+    {
+      "id": "porting",
+      "pages": "30–36"
+    },
+    {
+      "id": "cars",
+      "pages": "37–42"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "family",
+      "term": {
+        "en": "Product family",
+        "mk": "Семејство производи"
+      },
+      "definition": {
+        "en": "A set of related product implementations intended to be used together for one platform, style or configuration.",
+        "mk": "Група сродни имплементации на производи наменети за заедничка употреба во иста платформа, стил или конфигурација."
+      }
+    },
+    {
+      "id": "factory",
+      "term": {
+        "en": "Concrete factory",
+        "mk": "Конкретна фабрика"
+      },
+      "definition": {
+        "en": "An implementation of the shared factory interface that creates products belonging to one family.",
+        "mk": "Имплементација на заедничкиот фабрички интерфејс што ги создава производите од едно семејство."
+      }
+    },
+    {
+      "id": "matrix",
+      "term": {
+        "en": "Family-by-product matrix",
+        "mk": "Матрица на семејства и производи"
+      },
+      "definition": {
+        "en": "A table with families in rows and product roles in columns. Each cell identifies the corresponding implementation.",
+        "mk": "Табела со семејства во редовите и улоги на производи во колоните. Секое поле ја означува соодветната имплементација."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "matrix",
+      "url": "https://refactoring.guru/design-patterns/abstract-factory",
+      "language": "en",
+      "title": {
+        "en": "Furniture family diagrams",
+        "mk": "Дијаграми на семејства мебел"
+      },
+      "description": {
+        "en": "Read the furniture chart by style and by role, then compare those two changes with the shapes matrix.",
+        "mk": "Прочитајте ја табелата на мебел според стил и според улога, па споредете ги двете промени со матрицата на форми."
+      }
+    },
+    {
+      "section": "widgets",
+      "url": "https://refactoring.guru/design-patterns/abstract-factory/java/example",
+      "language": "en",
+      "title": {
+        "en": "Matching GUI controls in Java",
+        "mk": "Усогласени графички контроли во Java"
+      },
+      "description": {
+        "en": "Trace the button and checkbox requests back to a single Mac or Windows factory.",
+        "mk": "Проследете како барањата за копче и поле за избор стигнуваат до иста фабрика за Mac или Windows."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "family-members",
+      "section": "families",
+      "pages": "10–13",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which pair illustrates two product roles in one toolkit family?",
+        "mk": "Кој пар илустрира две улоги на производи од едно семејство на графичка библиотека?"
+      },
+      "answer": {
+        "en": "A Motif window and a Motif scroll bar play different roles in the same toolkit. Two alternative window implementations would be one role across families.",
+        "mk": "Прозорец и лента за лизгање од Motif имаат различни улоги во иста библиотека. Две алтернативни имплементации на прозорец би имале иста улога во различни семејства."
+      },
+      "options": [
+        {
+          "en": "A Motif window and a PM window",
+          "mk": "Прозорец од Motif и прозорец од PM"
+        },
+        {
+          "en": "A Motif window and a Motif scroll bar",
+          "mk": "Прозорец од Motif и лента за лизгање од Motif"
+        },
+        {
+          "en": "The widget factory interface and its implementation",
+          "mk": "Интерфејсот на фабриката за контроли и неговата имплементација"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "widget-selection",
+      "section": "widgets",
+      "pages": "19–22",
+      "origin": "authored",
+      "prompt": {
+        "en": "Where should the choice between MotifFactory and WindowsFactory occur in the example?",
+        "mk": "Каде треба да се избере меѓу MotifFactory и WindowsFactory во примерот?"
+      },
+      "answer": {
+        "en": "Choose the factory once in startup code. Both display functions can request their controls from that same factory.",
+        "mk": "Фабриката се избира еднаш при стартување. Двете функции за приказ потоа бараат контроли од истата фабрика."
+      },
+      "options": [
+        {
+          "en": "In each widget’s draw method",
+          "mk": "Во методот draw на секоја контрола"
+        },
+        {
+          "en": "Before every menu operation",
+          "mk": "Пред секоја операција на мени"
+        },
+        {
+          "en": "At startup when selecting the factory",
+          "mk": "При стартување, кога се избира фабриката"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "shapes-output",
+      "section": "matrix",
+      "pages": "27–29",
+      "origin": "authored",
+      "prompt": {
+        "en": "With RobustShapeFactory, what is created by requests for curved, straight and curved shapes, in that order?",
+        "mk": "Што создава RobustShapeFactory ако по ред се побараат заоблена, праволиниска и заоблена форма?"
+      },
+      "answer": {
+        "en": "Ellipse, Rectangle, Ellipse. Each request uses the operation for one role and all results belong to the robust family.",
+        "mk": "Елипса, правоаголник, елипса. Секое барање ја користи операцијата за една улога, а сите резултати се од семејството Robust."
+      },
+      "options": [
+        {
+          "en": "Ellipse, Rectangle, Ellipse",
+          "mk": "Елипса, правоаголник, елипса"
+        },
+        {
+          "en": "Circle, Square, Circle",
+          "mk": "Круг, квадрат, круг"
+        },
+        {
+          "en": "Ellipse, Square, Circle",
+          "mk": "Елипса, квадрат, круг"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "new-column",
+      "section": "matrix",
+      "pages": "16–17, 24, 27–28",
+      "origin": "authored",
+      "prompt": {
+        "en": "Compare adding a third shape family with adding a third product role to every shape family.",
+        "mk": "Споредете додавање трето семејство форми со додавање трета улога на производ во секое семејство."
+      },
+      "answer": {
+        "en": "A new family implements the existing operations in a new factory. A new role needs a new operation in the shared interface and implementations in every concrete factory.",
+        "mk": "Ново семејство ги имплементира постојните операции во нова фабрика. За нова улога се додава операција во заедничкиот интерфејс и имплементација во секоја конкретна фабрика."
+      }
+    },
+    {
+      "id": "port-to-four",
+      "section": "porting",
+      "pages": "30–36",
+      "origin": "authored",
+      "prompt": {
+        "en": "A fourth OS must support the existing socket, pipe and thread calls. Sketch the change.",
+        "mk": "Четврт оперативен систем треба да ги поддржи постојните повици за сокет, канал и нишка. Каква промена е потребна?"
+      },
+      "answer": {
+        "en": "Implement all three calls in a fourth concrete factory. Extend startup selection to select it and pass it to the existing IPC and processing functions.",
+        "mk": "Имплементирајте ги трите операции во четврта конкретна фабрика. Проширете го изборот при стартување и предадете ја фабриката на постојните функции за меѓупроцесна комуникација и обработка."
+      }
+    },
+    {
+      "id": "regional-pair",
+      "section": "cars",
+      "pages": "37–42",
+      "origin": "authored",
+      "prompt": {
+        "en": "Why request a car and its specification from the same regional factory?",
+        "mk": "Зошто автомобилот и спецификацијата се бараат од иста регионална фабрика?"
+      },
+      "answer": {
+        "en": "Each factory returns the pair chosen for its region. Creating the specification in the client could mix regions even if both objects satisfy their interfaces.",
+        "mk": "Секоја фабрика го враќа парот за својот регион. Ако клиентот ја создава спецификацијата, може да измеша региони иако двата објекта ги исполнуваат своите интерфејси."
+      }
+    },
+    {
+      "id": "two-patterns",
+      "section": "widgets",
+      "pages": "15–18, 21–23",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can Factory Method and Abstract Factory participate in the same widget design?",
+        "mk": "Како можат Factory Method и Abstract Factory да учествуваат во ист дизајн на графички контроли?"
+      },
+      "answer": {
+        "en": "The client receives one factory for a whole toolkit family. Its interface declares creation methods for the controls, and each concrete factory overrides them to supply its own implementations.",
+        "mk": "Клиентот добива една фабрика за цело семејство контроли. Интерфејсот прогласува методи за создавање, а секоја конкретна фабрика ги редефинира за да ги обезбеди своите имплементации."
+      }
+    }
+  ]
+}

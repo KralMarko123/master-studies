@@ -1,0 +1,29 @@
+{
+  "id": "design-patterns",
+  "title": {
+    "en": "Software Design Patterns",
+    "mk": "Шаблони за дизајн на софтвер"
+  },
+  "overview": {
+    "en": "Begin with the vocabulary of object-oriented design, then compare the five creational patterns. Factory Method and Abstract Factory select products; Prototype copies a configured object, Builder controls assembly, and Singleton limits the number of instances. The structural lessons compare seven ways to connect components and explore Composite trees, Facade interfaces, Adapter translations and Decorator layers. The behavioral lessons cover reusable algorithm steps, interchangeable strategies, request routing and change notifications.\n\nThe introductory lecture draws on Design Patterns: Elements of Reusable Object-Oriented Software by Gamma, Helm, Johnson and Vlissides (Introduction, PDF p. 11).",
+    "mk": "Започнете со поимите од објектно ориентираниот дизајн, па споредете ги петте креациони шаблони. Factory Method и Abstract Factory избираат производи, Prototype копира конфигуриран објект, Builder го контролира составувањето, а Singleton го ограничува бројот на инстанции. Лекциите за структурни шаблони споредуваат седум начини за поврзување компоненти и подетално ги разгледуваат дрвјата кај Composite, интерфејсите кај Facade, приспособувањето кај Adapter и слоевите кај Decorator. Шаблоните на однесување опфаќаат заеднички чекори на алгоритам, заменливи стратегии, насочување барања и известување за промени.\n\nВоведното предавање се повикува на Design Patterns: Elements of Reusable Object-Oriented Software од Гама, Хелм, Џонсон и Влисидес (Вовед, стр. 11 во PDF)."
+  },
+  "lessonOrder": [
+    "introduction",
+    "creational-patterns",
+    "factory-method",
+    "abstract-factory",
+    "prototype",
+    "builder",
+    "singleton",
+    "structural-patterns",
+    "composite",
+    "facade",
+    "adapter",
+    "decorator",
+    "template-method",
+    "strategy",
+    "chain-of-responsibility",
+    "observer"
+  ]
+}

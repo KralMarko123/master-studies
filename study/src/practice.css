@@ -1,0 +1,37 @@
+/* Imported into the Tailwind components layer by style.css. */
+.practice { @apply my-6; }
+.practice-heading, .practice-actions, .practice-meta, .practice-results {
+  @apply flex flex-wrap items-center gap-x-4 gap-y-2;
+}
+.practice-heading, .practice-meta { @apply mb-4 justify-between; }
+.practice-heading > span, .practice small, .practice-meta { @apply text-sm text-muted; }
+.practice-question, .practice-card, .practice-results {
+  @apply mb-4 rounded-xl border border-line bg-panel p-5 sm:p-7;
+}
+.practice-results { @apply border-[#59664a] bg-moss; }
+.practice-question fieldset { @apply min-w-0; }
+.practice-question legend, .practice-card h3 {
+  @apply mb-3 text-lg font-semibold leading-snug;
+}
+.practice-option {
+  @apply mt-2 flex cursor-pointer items-baseline gap-3 rounded-lg border border-line bg-night px-3 py-2.5 hover:border-skyline;
+}
+.practice-option.selected { @apply border-leaf bg-moss; }
+.practice-option input { @apply shrink-0 accent-leaf; }
+.practice-write { @apply grid gap-2 text-sm text-muted; }
+.practice-write textarea { @apply w-full resize-y rounded-lg border border-line bg-night p-3 text-base text-ink placeholder:text-muted; }
+.practice-feedback, .practice-card-answer { @apply mt-5 border-t border-line pt-4; }
+.practice-feedback p, .practice-card-answer p { @apply mt-1.5 mb-2 leading-relaxed; }
+.practice-self { @apply mt-4; }
+.practice-actions button, .practice-btn {
+  @apply min-h-11 rounded-lg border border-line bg-raised px-4 py-2 font-semibold text-ink hover:border-skyline;
+}
+.practice button.primary, .practice button[aria-pressed="true"] {
+  @apply border-leaf bg-leaf text-forest hover:bg-[#deebae];
+}
+.practice button:disabled { @apply cursor-default border-line bg-raised text-muted; }
+.practice-card { @apply border-[#52614c] bg-moss p-6 sm:p-10; }
+.practice-card small { @apply text-[#c4ccbc]; }
+.practice-card h3 { @apply mt-4 mb-5 max-w-[60ch] font-serif text-2xl font-normal sm:text-3xl; }
+.practice-card-answer { @apply mb-6 border-[#66735b]; }
+.practice-card-options { @apply mb-5 list-[upper-alpha] pl-6 leading-relaxed; }

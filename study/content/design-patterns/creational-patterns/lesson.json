@@ -1,0 +1,225 @@
+{
+  "id": "creational-patterns",
+  "title": {
+    "en": "Creational Patterns Overview",
+    "mk": "Преглед на креационите шаблони"
+  },
+  "description": {
+    "en": "Compare five ways to manage product selection, assembly, copying and instance lifetime.",
+    "mk": "Споредете пет начини за управување со изборот, составувањето, копирањето и бројот на инстанции."
+  },
+  "source": "SDS26-02-0.Creational Patterns-Intro.pdf",
+  "pages": 12,
+  "sections": [
+    {
+      "id": "creation",
+      "pages": "1–7"
+    },
+    {
+      "id": "factories",
+      "pages": "8–9"
+    },
+    {
+      "id": "build-copy",
+      "pages": "6, 10–11"
+    },
+    {
+      "id": "uniqueness",
+      "pages": "6, 12"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "creational",
+      "term": {
+        "en": "Creational pattern",
+        "mk": "Креационен шаблон"
+      },
+      "definition": {
+        "en": "A pattern that encapsulates a decision about which objects are created or how they are assembled.",
+        "mk": "Шаблон што издвојува одлука за изборот на објектите што се создаваат или за начинот на нивното составување."
+      }
+    },
+    {
+      "id": "family",
+      "term": {
+        "en": "Product family",
+        "mk": "Семејство производи"
+      },
+      "definition": {
+        "en": "A set of related product variants intended to work together, such as controls for one platform.",
+        "mk": "Збир поврзани варијанти на производи предвидени за заедничка употреба, како контроли за една платформа."
+      }
+    },
+    {
+      "id": "prototype",
+      "term": {
+        "en": "Prototype",
+        "mk": "Прототип"
+      },
+      "definition": {
+        "en": "An existing instance that can supply a copy as the starting state for a new instance.",
+        "mk": "Постојна инстанција чија копија служи како почетна состојба за нова инстанција."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "section": "creation",
+      "url": "https://refactoring.guru/design-patterns/creational-patterns",
+      "language": "en",
+      "title": {
+        "en": "Illustrated creational pattern catalog",
+        "mk": "Илустриран каталог на креациони шаблони"
+      },
+      "description": {
+        "en": "Compare the five entries and identify the decision each moves out of client code.",
+        "mk": "Споредете ги петте шаблони и утврдете која одлука ја издвојува секој од клиентскиот код."
+      }
+    },
+    {
+      "section": "build-copy",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#clone()",
+      "language": "en",
+      "title": {
+        "en": "Java’s object copying contract",
+        "mk": "Договор за копирање објекти во Java"
+      },
+      "description": {
+        "en": "Read the clone method description to see why copying a field can preserve a reference to shared mutable state.",
+        "mk": "Прочитајте го описот на clone за да видите зошто со копирање поле може да се зачува референца кон заедничка променлива состојба."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "configuration",
+      "section": "creation",
+      "pages": "3–5",
+      "origin": "authored",
+      "prompt": {
+        "en": "Which creation decision can an object creational pattern move to runtime?",
+        "mk": "Која одлука за создавање може објектен креационен шаблон да ја премести во време на извршување?"
+      },
+      "answer": {
+        "en": "A client can receive a collaborator chosen at runtime and ask it to supply products through a stable interface.",
+        "mk": "Клиентот може да добие соработник избран при извршување и да побара производи преку стабилен интерфејс."
+      },
+      "options": [
+        {
+          "en": "The source language used to compile the client",
+          "mk": "Изворниот јазик за компилирање на клиентот"
+        },
+        {
+          "en": "The creation collaborator supplied to the client",
+          "mk": "Соработникот за создавање што го добива клиентот"
+        },
+        {
+          "en": "The inheritance list in a compiled class definition",
+          "mk": "Списокот на надкласи во компилираната дефиниција на класата"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "hook",
+      "section": "factories",
+      "pages": "8",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can a document workflow remain reusable while a subclass supplies a spreadsheet document?",
+        "mk": "Како текот за работа со документи останува употреблив кога поткласата создава табеларен документ?"
+      },
+      "answer": {
+        "en": "The workflow calls a factory method returning the document interface. The subclass overrides creation, and the remaining workflow uses shared document operations.",
+        "mk": "Текот повикува фабрички метод што враќа интерфејс за документ. Поткласата го приспособува создавањето, а останатите чекори ги користат заедничките операции."
+      }
+    },
+    {
+      "id": "family-swap",
+      "section": "factories",
+      "pages": "9",
+      "origin": "authored",
+      "prompt": {
+        "en": "One setting must select matching buttons and checkboxes. Which pattern expresses the requirement directly?",
+        "mk": "Една поставка треба да избере усогласени копчиња и полиња за штиклирање. Кој шаблон непосредно го изразува барањето?"
+      },
+      "answer": {
+        "en": "Abstract Factory groups operations for related product kinds. Supplying one family’s factory selects compatible variants together.",
+        "mk": "Abstract Factory ги групира операциите за сродни видови производи. Со една фабрика се избираат усогласени варијанти од исто семејство."
+      },
+      "options": [
+        {
+          "en": "Builder",
+          "mk": "Builder"
+        },
+        {
+          "en": "Singleton",
+          "mk": "Singleton"
+        },
+        {
+          "en": "Abstract Factory",
+          "mk": "Abstract Factory"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "steps",
+      "section": "build-copy",
+      "pages": "6, 10",
+      "origin": "authored",
+      "prompt": {
+        "en": "How can a Builder and a factory cooperate when creating a report?",
+        "mk": "Како можат Builder и фабрика да соработуваат при создавање извештај?"
+      },
+      "answer": {
+        "en": "The builder assembles the report in steps and determines its representation. It can request individual components from the factory during a step.",
+        "mk": "Градителот го составува извештајот во чекори и ја одредува неговата претстава. Во одреден чекор може да побара посебна компонента од фабриката."
+      }
+    },
+    {
+      "id": "registry",
+      "section": "build-copy",
+      "pages": "11",
+      "origin": "authored",
+      "prompt": {
+        "en": "An editor must duplicate a configured shape without knowing its class. Which operation fits?",
+        "mk": "Уредувач треба да умножи конфигурирана форма без да ја знае нејзината класа. Која операција одговара?"
+      },
+      "answer": {
+        "en": "Ask the prototype to clone itself and update the new copy’s state. A registry can locate a suitable prototype by name.",
+        "mk": "Побарајте прототипот да се клонира и ажурирајте ја состојбата на новата копија. Регистар може да го пронајде соодветниот прототип по име."
+      },
+      "options": [
+        {
+          "en": "Clone a registered prototype",
+          "mk": "Клонирање регистриран прототип"
+        },
+        {
+          "en": "Return the shared shape unchanged",
+          "mk": "Враќање на истата непроменета форма"
+        },
+        {
+          "en": "Make the drawing canvas a singleton",
+          "mk": "Претворање на платното во Singleton"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "single",
+      "section": "uniqueness",
+      "pages": "6, 12",
+      "origin": "authored",
+      "prompt": {
+        "en": "If two threads first request a singleton at the same time, what must initialization guarantee?",
+        "mk": "Што мора да гарантира иницијализацијата ако две нишки истовремено првпат побараат Singleton?"
+      },
+      "answer": {
+        "en": "Both callers must receive the same fully initialized instance. Controlling access to its later mutable state is a separate concern.",
+        "mk": "Двата повикувачи треба да ја добијат истата целосно иницијализирана инстанција. Контролата врз нејзината подоцнежна променлива состојба е посебно прашање."
+      }
+    }
+  ]
+}
